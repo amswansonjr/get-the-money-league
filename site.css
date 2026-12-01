@@ -179,3 +179,7 @@ tbody tr:nth-child(even) { background: var(--league-surface); }
 .movement-down { color: #ff7575; }
 
 .review-banner { padding:12px 20px; background:#f5d77a; color:#101820; font-weight:750; text-align:center; } .review-banner a { color:#101820; }
+
+.postseason-badge{display:inline-block;border:1px solid currentColor;border-radius:5px;padding:1px 5px;margin-left:3px;font-size:.72rem;font-weight:800;line-height:1.5;white-space:nowrap;background:#101827}
+.postseason-playoffs{color:#86efac}.postseason-bye{color:#bae6fd}.postseason-first{color:#f5d77a}.postseason-loser-bye{color:#d8b4fe}.postseason-eliminated{color:#fda4af}
+.postseason-legend{display:flex;flex-wrap:wrap;gap:8px 14px}.postseason-legend>span{white-space:nowrap}

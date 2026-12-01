@@ -30,3 +30,31 @@ document.addEventListener('DOMContentLoaded',()=>{
   });
   observer.observe(document.body,{childList:true,subtree:true});
 });
+
+// Conservative record-based guarantees: treat every unresolved record tie
+// against the team, so unknown future Points For cannot create a false clinch.
+function postseasonStatus(teams,team,throughWeek){
+  if(!Number.isInteger(throughWeek)||throughWeek<1||throughWeek>14||teams.length!==12||teams.some(t=>!['wins','losses','ties'].every(k=>Number.isInteger(t[k])&&t[k]>=0)||t.wins+t.losses+t.ties!==throughWeek))return [];
+  const remaining=14-throughWeek,units=t=>2*t.wins+t.ties,others=teams.filter(t=>t.managerId!==team.managerId);
+  const canCatch=others.filter(t=>units(t)+2*remaining>=units(team)).length;
+  const certainlyAbove=others.filter(t=>units(t)>units(team)+2*remaining).length;
+  const final=remaining===0&&Number.isInteger(team.rank),rank=team.rank;
+  const flags=[];
+  if(final?rank<=6:canCatch<6)flags.push('playoffs');
+  if(final?rank<=2:canCatch<2)flags.push('bye');
+  if(final?rank===1:canCatch===0)flags.push('first');
+  if(final?rank>=11:certainlyAbove>=10)flags.push('loser-bye');
+  if(final?rank>6:certainlyAbove>=6)flags.push('eliminated');
+  return flags;
+}
+const postseasonLabels={playoffs:['P','Clinched Playoffs'],bye:['B','Clinched Playoff Bye'],first:['1','Clinched No. 1 Seed'],'loser-bye':['LB',"Clinched Loser's Bracket Bye"],eliminated:['OUT',"Eliminated From Winners' Bracket"]};
+function appendPostseasonBadges(cell,teams,team,week){
+  for(const key of postseasonStatus(teams,team,week)){const badge=document.createElement('span');badge.className='postseason-badge postseason-'+key;badge.textContent=postseasonLabels[key][0];badge.title=postseasonLabels[key][1];badge.setAttribute('aria-label',postseasonLabels[key][1]);cell.appendChild(document.createTextNode(' '));cell.appendChild(badge)}
+}
+function showPostseasonLegend(after,id){
+  if(document.getElementById(id))return;
+  const legend=document.createElement('p');legend.id=id;legend.className='subtext postseason-legend';
+  for(const [key,[short,label]] of Object.entries(postseasonLabels)){const span=document.createElement('span'),badge=document.createElement('span');badge.className='postseason-badge postseason-'+key;badge.textContent=short;span.appendChild(badge);span.appendChild(document.createTextNode(' '+label+'  '));legend.appendChild(span)}
+  legend.appendChild(document.createTextNode('Indicators reflect secured positions from this saved week; unmarked teams are not declared eliminated.'));
+  after.insertAdjacentElement('afterend',legend);
+}

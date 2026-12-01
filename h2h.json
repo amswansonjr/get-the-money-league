@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "sourceWorkbook": "Review - Private Master.xlsx",
-  "sourceSha256": "bcd96317437bfaf44cb9b602e82f3136fecb928c6adbea4fe013a309ec68cbd5",
-  "sourceUpdatedAt": "2026-11-24 06:39 CST",
+  "sourceSha256": "351fbd1e979af0d77ac72c7d08af0fe0f48d5a267dc1997ac928d9798a8fdfaa",
+  "sourceUpdatedAt": "2026-12-01 12:07 UTC",
   "currentSeason": 2026,
   "currentManagerIds": [
     "MGR-001",
@@ -18542,6 +18542,90 @@
       "source": "Sleeper 2026 snapshot"
     },
     {
+      "season": 2026,
+      "week": 12,
+      "phase": "Regular season",
+      "managerA": "MGR-008",
+      "managerB": "MGR-005",
+      "scoreA": 76.72,
+      "scoreB": 97.74,
+      "winner": "MGR-005",
+      "awardedWinner": false,
+      "championshipFinal": false,
+      "sackoFinal": false,
+      "source": "Sleeper 2026 snapshot"
+    },
+    {
+      "season": 2026,
+      "week": 12,
+      "phase": "Regular season",
+      "managerA": "MGR-003",
+      "managerB": "MGR-004",
+      "scoreA": 160.82,
+      "scoreB": 119.32,
+      "winner": "MGR-003",
+      "awardedWinner": false,
+      "championshipFinal": false,
+      "sackoFinal": false,
+      "source": "Sleeper 2026 snapshot"
+    },
+    {
+      "season": 2026,
+      "week": 12,
+      "phase": "Regular season",
+      "managerA": "MGR-009",
+      "managerB": "MGR-001",
+      "scoreA": 118.72,
+      "scoreB": 130.5,
+      "winner": "MGR-001",
+      "awardedWinner": false,
+      "championshipFinal": false,
+      "sackoFinal": false,
+      "source": "Sleeper 2026 snapshot"
+    },
+    {
+      "season": 2026,
+      "week": 12,
+      "phase": "Regular season",
+      "managerA": "MGR-010",
+      "managerB": "MGR-006",
+      "scoreA": 110.1,
+      "scoreB": 105.12,
+      "winner": "MGR-010",
+      "awardedWinner": false,
+      "championshipFinal": false,
+      "sackoFinal": false,
+      "source": "Sleeper 2026 snapshot"
+    },
+    {
+      "season": 2026,
+      "week": 12,
+      "phase": "Regular season",
+      "managerA": "MGR-012",
+      "managerB": "MGR-007",
+      "scoreA": 92.16,
+      "scoreB": 93.2,
+      "winner": "MGR-007",
+      "awardedWinner": false,
+      "championshipFinal": false,
+      "sackoFinal": false,
+      "source": "Sleeper 2026 snapshot"
+    },
+    {
+      "season": 2026,
+      "week": 12,
+      "phase": "Regular season",
+      "managerA": "MGR-002",
+      "managerB": "MGR-011",
+      "scoreA": 110.14,
+      "scoreB": 86.94,
+      "winner": "MGR-002",
+      "awardedWinner": false,
+      "championshipFinal": false,
+      "sackoFinal": false,
+      "source": "Sleeper 2026 snapshot"
+    },
+    {
       "season": 2010,
       "week": 15,
       "phase": "Championship playoffs",
@@ -18903,5 +18987,5 @@
       "source": "User confirmation; export-only correction, original workbook unchanged."
     }
   ],
-  "coverage": "2010–2012: recovered postseason only; regular-season H2H begins in 2013. 2026 through Week 11."
+  "coverage": "2010–2012: recovered postseason only; regular-season H2H begins in 2013. 2026 through Week 12."
 }

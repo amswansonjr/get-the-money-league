@@ -47,13 +47,13 @@ async function loadRecaps() {
       const editorial=recapEditorials[`${r.season}-${r.week}`];
       const priorEditorial=editorial?.ordering==='standings'?null:recapEditorials[`${r.season}-${r.week-1}`];
       get('banter-heading').textContent=editorial?.title||'Some Disrespectful Dispatches';
-      get('banter-description').textContent=editorial?(editorial.subtitle+(!priorEditorial&&editorial.ordering!=='standings'?' This is the first archived ranked edition; editorial movement begins once a previous edition exists.':'')):'Twelve teams. Six receipts. Nobody gets a bye from the group chat. Score-based league banter for the selected week.';
+      get('banter-description').textContent=editorial?(editorial.subtitle+(!priorEditorial&&editorial.ordering!=='standings'?' This is the first archived ranked edition; editorial movement begins once a previous edition exists.':'')):'Twelve teams. Six matchups. Nobody gets a bye from the group chat. Score-based league banter for the selected week.';
       const dispatchesForWeek=editorial?editorial.entries.map(entry=>{
         const team=r.standings.find(t=>t.managerId===entry.managerId);
         const game=r.games.find(g=>g.managerA===entry.managerId||g.managerB===entry.managerId);
         const isA=game.managerA===entry.managerId,score=isA?game.scoreA:game.scoreB,opponentScore=isA?game.scoreB:game.scoreA;
         const opponent=names.get(isA?game.managerB:game.managerA);
-        return {headline:`${String(entry.rank).padStart(2,'0')} · ${team.team} — ${names.get(entry.managerId)}`,tagline:entry.headline,body:entry.body,lines:[
+        return {headline:`${String(entry.rank).padStart(2,'0')} · ${entry.teamName||team.team} — ${names.get(entry.managerId)}`,tagline:entry.headline,body:entry.body,lines:[
           `Record: ${team.wins}–${team.losses}${team.ties?`–${team.ties}`:''} · Streak: ${entry.streak}`,
           `Week ${r.week}: ${number.format(score)}–${number.format(opponentScore)} vs. ${opponent}`,
           `Season Points For: ${rankedPoints(r.standings,team,'pointsFor')} · Points Against: ${rankedPoints(r.standings,team,'pointsAgainst')}`,
@@ -83,6 +83,7 @@ async function loadRecaps() {
       get('standings-caption').textContent=`Regular-season records through Week ${r.week}`;
       const previous=recaps.find(p=>p.season===r.season&&p.week===r.week-1),priorTeams=previous?recapOrder(previous.standings):[];
       tableRows('recap-standings',recapOrder(r.standings).map(t=>[{text:t.rank},{text:rankMovement(t,priorTeams.find(p=>p.managerId===t.managerId))},{text:t.manager,href:`./managers.html?manager=${t.managerId}`},{text:`${t.wins}–${t.losses}–${t.ties}`},{text:rankedPoints(r.standings,t,'pointsFor')},{text:rankedPoints(r.standings,t,'pointsAgainst')}]));
+      if(r.season===2026){const ordered=recapOrder(r.standings);[...get('recap-standings').rows].forEach((row,i)=>appendPostseasonBadges(row.cells[2],r.standings,ordered[i],r.week));showPostseasonLegend(get('recap-standings').closest('.scroll'),'recap-postseason-legend');}
       renderTransactionLedger(get('transaction-ledger'),transactions[`${r.season}-${r.week}`]);
       get('art-figure').hidden=!r.artwork;get('art-unavailable').hidden=Boolean(r.artwork);
       get('art-unavailable').textContent=r.season===2026&&r.week<7?'Illustrated editions began with Week 7 of 2026. Written results are available for this week.':'No illustrated cover is attached to this archived week. Written results are available.';

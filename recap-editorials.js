@@ -179,5 +179,98 @@ const recapEditorials = {
       }
     ],
     "ordering": "standings"
+  },
+  "2026-12": {
+    "headline": "Four Seats Reserved. Two Still Open.",
+    "subtitle": "Week 12 · The adults’ table has a guest list. The kids’ table has a Dumpster Bowl.",
+    "ordering": "standings",
+    "entries": [
+      {
+        "rank": 1,
+        "managerId": "MGR-002",
+        "headline": "THE SPEECH SURVIVED THE FOOTBALL.",
+        "body": "Ryan gave his Thanksgiving acceptance speech before playing DJ. Then he won 110.14–86.94, moved to 11–1, and secured the No. 1 seed and a playoff bye. Annoyingly, the man brought supporting results. He has claimed the head of the adults’ table, carved himself the largest portion, and begun thanking everyone for their contributions to his success. We were hoping to roast the speech. DJ apparently thought it was a testimonial.",
+        "streak": "W7"
+      },
+      {
+        "rank": 2,
+        "managerId": "MGR-006",
+        "headline": "A RESERVED SEAT. AN EMPTY PLATE.",
+        "body": "Aniwar lost 110.10–105.12 to Bryan, who arrived accompanied by an entire Jahmyr Gibbs. Emeka Egbuka’s 16.90 sat on Aniwar’s bench while the final margin was 4.98—a wonderful combination for a quiet, relaxing Tuesday. The playoff seat is secured at 8–4. The bear is still being served teddy-sized portions after a second straight loss. At least nobody can take his chair. They have already taken his appetite.",
+        "streak": "L2"
+      },
+      {
+        "rank": 3,
+        "managerId": "MGR-010",
+        "headline": "GIBBS CARVED THE TURKEY. BRYAN TOOK THE CREDIT.",
+        "body": "Bryan clinched a playoff spot with 110.10 points. Jahmyr Gibbs supplied 45.70 of them—41.5% of the entire meal. Everyone else combined for 64.40, and the winning margin over Aniwar was only 4.98. Gibbs carried the chair, fixed the plate, cut the turkey, and apparently signed Bryan’s playoff paperwork. Bryan is now 8–4 and seated with the adults. Somebody get Jahmyr a place card before Bryan thanks himself.",
+        "streak": "W3"
+      },
+      {
+        "rank": 4,
+        "managerId": "MGR-001",
+        "headline": "THE BIRD FOUGHT BACK.",
+        "body": "Terrance arrived with the carving knife. Swanson left with a 130.50–118.72 win, an 8–4 record, and a reserved playoff seat. Caleb Williams’s 29.30 earned QB of the Week, and 96.31% lineup efficiency earned Best Manager. The Thanksgiving bird survived the snake and has become absolutely intolerable about it. There were still five points left between the actual and optimal lineup, so please limit the victory speech to one plate.",
+        "streak": "W2"
+      },
+      {
+        "rank": 5,
+        "managerId": "MGR-009",
+        "headline": "BROUGHT THE KNIFE. LEFT WITH LEFTOVERS.",
+        "body": "Terrance scored 118.72, got 26.00 from Washington’s DEF-of-the-Week performance, and still lost to the bird by 11.78. All that defensive production and nobody could protect him from Swanson’s group-chat confidence. GreenMamba slips to 7–5 and fifth place, with two adult-table chairs still available. Put down the carving knife, Terrance. You need to secure your own dinner reservation first.",
+        "streak": "L1"
+      },
+      {
+        "rank": 6,
+        "managerId": "MGR-005",
+        "headline": "FOUND THE SIXTH CHAIR.",
+        "body": "Blank beat Mike 97.74–76.72 and jumped two places to sixth at 6–6. This was not a culinary masterpiece. Mike simply served a plate so bad that 97.74 looked catered. Blank currently occupies the last playoff position with two weeks left. Keep the chair close. Several people behind you have suddenly remembered how to stand up.",
+        "streak": "W1"
+      },
+      {
+        "rank": 7,
+        "managerId": "MGR-008",
+        "headline": "TWO TROPHIES. ONE MICROWAVED DISASTER.",
+        "body": "Mike scored 76.72: Lowest Scorer and 26.51% below his 104.40 projection. Blank won by 21.02 while the Trade Federation’s impressive black-and-gold armor supervised absolutely nothing. Mike still ranks second in season Points For, which makes 5–7 and seventh place an especially expensive-looking disappointment. The two trophies have been repurposed as napkin weights. Someone check whether the offense was accidentally packed away with last year’s decorations.",
+        "streak": "L2"
+      },
+      {
+        "rank": 8,
+        "managerId": "MGR-004",
+        "headline": "THIRD-BEST DINNER. STILL STUCK WITH THE BILL.",
+        "body": "Rhea scored 119.32—the third-highest total of the week—and lost by 41.50 because Henry chose this matchup to become a natural disaster. Her league-high season Points Against total is now 1,512.66. This is not a wine mixer. It is a weekly appointment with somebody else’s best performance. At 5–7, she is still fighting for a chair while the schedule keeps pulling it away. Pour something stronger. The opponent certainly will.",
+        "streak": "L1"
+      },
+      {
+        "rank": 9,
+        "managerId": "MGR-011",
+        "headline": "RYAN’S SPEECH FOUND ITS FACT-CHECKER.",
+        "body": "DJ had a chance to turn Ryan’s Thanksgiving victory speech into the funniest message of the season. Instead, he scored 86.94, lost by 23.20, and effectively approved every word. The mask appears to be hiding back tears. At 5–7, Free R Kelly is back in the fight for an unreserved chair, while Ryan gets a No. 1 seed and another reason to talk. This was supposed to be sabotage, DJ. You submitted a reference letter.",
+        "streak": "L1"
+      },
+      {
+        "rank": 10,
+        "managerId": "MGR-003",
+        "headline": "PHILLY CAME BACK. HENRY BROUGHT SECONDS.",
+        "body": "The Eagles staged their Thanksgiving comeback, and Henry followed the theme. Our earlier saved snapshot had him behind Rhea 15.40–40.52. He finished with 160.82 and a 41.50-point win: Highest Scorer, Biggest Blowout, and 55.07% above projection. DeVonta Smith’s 37.50 earned WR of the Week. Rhamondre Stevenson’s 40.00 was still on the bench. You benched forty and won by forty-one and a half. That is either depth or a personal attack on Rhea. At 4–8, tenth place has never been this loud.",
+        "streak": "W1"
+      },
+      {
+        "rank": 11,
+        "managerId": "MGR-007",
+        "headline": "WON THE DUMPSTER. LOST THE RESERVATION.",
+        "body": "Ely won the self-branded Dumpster Bowl 93.20–92.16. A 1.04-point victory, proudly delivered while Pittsburgh’s 31.00 watched from the bench. The NEW Purple Reign improves to 3–9, but playoff elimination means the kids’ table assignment is permanent. Enjoy the win. It comes with a juice box, a paper plate, and absolutely no upgrade to the adults’ section. Securing the naming rights was still his most decisive move of the week.",
+        "streak": "W1",
+        "teamName": "The NEW Purple Reign"
+      },
+      {
+        "rank": 12,
+        "managerId": "MGR-012",
+        "headline": "THE JUICE BOX COMES WITH A STRAW. USE IT.",
+        "body": "Craig lost the Dumpster Bowl by 1.04 and earned Worst Manager: 92.16 points from a legal optimal lineup worth 129.24, or 71.31% efficiency. C.J. Stroud’s 28.54 led the benched quarterbacks. There were 37.08 available points left unused, and he needed just over one to beat Ely. At 2–10 and eliminated, Craig is seated beside the man who named the event and then beat him in it. Dallas fans had a rough Thanksgiving. Craig decided to make it a full weekend.",
+        "streak": "L3"
+      }
+    ],
+    "title": "The Thanksgiving Table"
   }
 };

@@ -358,11 +358,11 @@ const sleeperWeeklyAwards = {
       "title": "Below Expectation 💀",
       "managerId": "MGR-012",
       "points": 86.94,
-      "description": "-25.21% versus 116.25 projected points.",
+      "description": "-25.22% versus 116.26 projected points.",
       "group": "team",
       "source": "calculated_projection",
-      "projectedPoints": 116.25,
-      "projectionChangePercent": -25.212903225806453
+      "projectedPoints": 116.26,
+      "projectionChangePercent": -25.21933597109926
     },
     {
       "title": "QB of the Week ⭐",
@@ -1641,6 +1641,164 @@ const sleeperWeeklyAwards = {
       "managerId": "MGR-012",
       "points": 6.0,
       "description": "Philadelphia Eagles",
+      "group": "bench",
+      "source": "saved_lineup"
+    }
+  ],
+  "2026-12": [
+    {
+      "title": "Highest Scorer 😎",
+      "points": 160.82,
+      "ids": [
+        "MGR-003"
+      ],
+      "description": "Calculated from saved team scores.",
+      "group": "team",
+      "source": "saved_scores"
+    },
+    {
+      "title": "Lowest Scorer 💩",
+      "points": 76.72,
+      "ids": [
+        "MGR-008"
+      ],
+      "description": "Calculated from saved team scores.",
+      "group": "team",
+      "source": "saved_scores"
+    },
+    {
+      "title": "Biggest Blowout 😂",
+      "managerId": "MGR-003",
+      "points": 160.82,
+      "description": "Over Rhea Nelson by 41.50 points.",
+      "group": "team",
+      "source": "saved_scores"
+    },
+    {
+      "title": "Narrow Victory 😱",
+      "managerId": "MGR-007",
+      "points": 93.2,
+      "description": "Over Craig Lyons by 1.04 points.",
+      "group": "team",
+      "source": "saved_scores"
+    },
+    {
+      "title": "Best Manager 🔥",
+      "managerId": "MGR-001",
+      "points": 130.5,
+      "description": "96.31% lineup efficiency; 135.50 possible points.",
+      "group": "team",
+      "source": "calculated_lineup",
+      "optimalPoints": 135.5,
+      "efficiencyPercent": 96.30996309963099
+    },
+    {
+      "title": "Worst Manager 🤔",
+      "managerId": "MGR-012",
+      "points": 92.16,
+      "description": "71.31% lineup efficiency; 129.24 possible points.",
+      "group": "team",
+      "source": "calculated_lineup",
+      "optimalPoints": 129.24,
+      "efficiencyPercent": 71.3091922005571
+    },
+    {
+      "title": "Overachiever 🤓",
+      "managerId": "MGR-003",
+      "points": 160.82,
+      "description": "+55.07% versus 103.71 projected points.",
+      "group": "team",
+      "source": "calculated_projection",
+      "projectedPoints": 103.71,
+      "projectionChangePercent": 55.067013788448556
+    },
+    {
+      "title": "Below Expectation 💀",
+      "managerId": "MGR-008",
+      "points": 76.72,
+      "description": "-26.51% versus 104.40 projected points.",
+      "group": "team",
+      "source": "calculated_projection",
+      "projectedPoints": 104.4,
+      "projectionChangePercent": -26.513409961685824
+    },
+    {
+      "title": "QB of the Week ⭐",
+      "managerId": "MGR-001",
+      "points": 29.3,
+      "description": "Caleb Williams",
+      "group": "starter",
+      "source": "saved_lineup"
+    },
+    {
+      "title": "RB of the Week ⭐",
+      "managerId": "MGR-010",
+      "points": 45.7,
+      "description": "Jahmyr Gibbs",
+      "group": "starter",
+      "source": "saved_lineup"
+    },
+    {
+      "title": "WR of the Week ⭐",
+      "managerId": "MGR-003",
+      "points": 37.5,
+      "description": "DeVonta Smith",
+      "group": "starter",
+      "source": "saved_lineup"
+    },
+    {
+      "title": "TE of the Week ⭐",
+      "managerId": "MGR-002",
+      "points": 15.8,
+      "description": "T.J. Hockenson",
+      "group": "starter",
+      "source": "saved_lineup"
+    },
+    {
+      "title": "DEF of the Week ⭐",
+      "managerId": "MGR-009",
+      "points": 26.0,
+      "description": "Washington Commanders",
+      "group": "starter",
+      "source": "saved_lineup"
+    },
+    {
+      "title": "QB Benchwarmer of the Week 👀",
+      "managerId": "MGR-012",
+      "points": 28.54,
+      "description": "C.J. Stroud",
+      "group": "bench",
+      "source": "saved_lineup"
+    },
+    {
+      "title": "RB Benchwarmer of the Week 👀",
+      "managerId": "MGR-003",
+      "points": 40.0,
+      "description": "Rhamondre Stevenson",
+      "group": "bench",
+      "source": "saved_lineup"
+    },
+    {
+      "title": "WR Benchwarmer of the Week 👀",
+      "managerId": "MGR-006",
+      "points": 16.9,
+      "description": "Emeka Egbuka",
+      "group": "bench",
+      "source": "saved_lineup"
+    },
+    {
+      "title": "TE Benchwarmer of the Week 👀",
+      "managerId": "MGR-009",
+      "points": 9.1,
+      "description": "Travis Kelce",
+      "group": "bench",
+      "source": "saved_lineup"
+    },
+    {
+      "title": "DEF Benchwarmer of the Week 👀",
+      "managerId": "MGR-007",
+      "points": 31.0,
+      "description": "Pittsburgh Steelers",
       "group": "bench",
       "source": "saved_lineup"
     }
