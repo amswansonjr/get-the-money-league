@@ -33,12 +33,14 @@ async function loadStandings() {
         // textContent displays names literally, including apostrophes and emoji.
         cell.textContent = value;
         if(index===1){const link=document.createElement('a');link.href=`./managers.html?manager=${team.managerId}`;link.textContent=value;cell.textContent='';cell.appendChild(link);}
+        if(index===1)appendPostseasonBadges(cell,teams,team,data.throughWeek);
         if (index>=4) cell.className='number';
         row.appendChild(cell);
       });
       fragment.appendChild(row);
     }
     document.getElementById('standings-body').replaceChildren(fragment);
+    showPostseasonLegend(document.getElementById('table-region'),'standings-postseason-legend');
     status.textContent = `Through Week ${data.throughWeek} · Workbook updated ${data.sourceUpdatedAt}`;
     document.getElementById('table-region').hidden = false;
     const search = document.getElementById('manager-search');

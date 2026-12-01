@@ -83,6 +83,7 @@ async function loadRecaps() {
       get('standings-caption').textContent=`Regular-season records through Week ${r.week}`;
       const previous=recaps.find(p=>p.season===r.season&&p.week===r.week-1),priorTeams=previous?recapOrder(previous.standings):[];
       tableRows('recap-standings',recapOrder(r.standings).map(t=>[{text:t.rank},{text:rankMovement(t,priorTeams.find(p=>p.managerId===t.managerId))},{text:t.manager,href:`./managers.html?manager=${t.managerId}`},{text:`${t.wins}–${t.losses}–${t.ties}`},{text:rankedPoints(r.standings,t,'pointsFor')},{text:rankedPoints(r.standings,t,'pointsAgainst')}]));
+      if(r.season===2026){const ordered=recapOrder(r.standings);[...get('recap-standings').rows].forEach((row,i)=>appendPostseasonBadges(row.cells[2],r.standings,ordered[i],r.week));showPostseasonLegend(get('recap-standings').closest('.scroll'),'recap-postseason-legend');}
       renderTransactionLedger(get('transaction-ledger'),transactions[`${r.season}-${r.week}`]);
       get('art-figure').hidden=!r.artwork;get('art-unavailable').hidden=Boolean(r.artwork);
       get('art-unavailable').textContent=r.season===2026&&r.week<7?'Illustrated editions began with Week 7 of 2026. Written results are available for this week.':'No illustrated cover is attached to this archived week. Written results are available.';
