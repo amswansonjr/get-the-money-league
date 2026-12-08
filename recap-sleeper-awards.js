@@ -358,11 +358,11 @@ const sleeperWeeklyAwards = {
       "title": "Below Expectation 💀",
       "managerId": "MGR-012",
       "points": 86.94,
-      "description": "-25.22% versus 116.26 projected points.",
+      "description": "-25.21% versus 116.25 projected points.",
       "group": "team",
       "source": "calculated_projection",
-      "projectedPoints": 116.26,
-      "projectionChangePercent": -25.21933597109926
+      "projectedPoints": 116.25,
+      "projectionChangePercent": -25.212903225806453
     },
     {
       "title": "QB of the Week ⭐",
@@ -1799,6 +1799,164 @@ const sleeperWeeklyAwards = {
       "managerId": "MGR-007",
       "points": 31.0,
       "description": "Pittsburgh Steelers",
+      "group": "bench",
+      "source": "saved_lineup"
+    }
+  ],
+  "2026-13": [
+    {
+      "title": "Highest Scorer 😎",
+      "points": 121.08,
+      "ids": [
+        "MGR-007"
+      ],
+      "description": "Calculated from saved team scores.",
+      "group": "team",
+      "source": "saved_scores"
+    },
+    {
+      "title": "Lowest Scorer 💩",
+      "points": 69.42,
+      "ids": [
+        "MGR-011"
+      ],
+      "description": "Calculated from saved team scores.",
+      "group": "team",
+      "source": "saved_scores"
+    },
+    {
+      "title": "Biggest Blowout 😂",
+      "managerId": "MGR-007",
+      "points": 121.08,
+      "description": "Over DJ Searcy by 51.66 points.",
+      "group": "team",
+      "source": "saved_scores"
+    },
+    {
+      "title": "Narrow Victory 😱",
+      "managerId": "MGR-005",
+      "points": 119.68,
+      "description": "Over Henry Omehe by 1.52 points.",
+      "group": "team",
+      "source": "saved_scores"
+    },
+    {
+      "title": "Best Manager 🔥",
+      "managerId": "MGR-003",
+      "points": 118.16,
+      "description": "99.24% lineup efficiency; 119.06 possible points.",
+      "group": "team",
+      "source": "calculated_lineup",
+      "optimalPoints": 119.06,
+      "efficiencyPercent": 99.24407861582395
+    },
+    {
+      "title": "Worst Manager 🤔",
+      "managerId": "MGR-010",
+      "points": 100.9,
+      "description": "76.09% lineup efficiency; 132.60 possible points.",
+      "group": "team",
+      "source": "calculated_lineup",
+      "optimalPoints": 132.6,
+      "efficiencyPercent": 76.09351432880845
+    },
+    {
+      "title": "Overachiever 🤓",
+      "managerId": "MGR-012",
+      "points": 117.7,
+      "description": "+26.91% versus 92.74 projected points.",
+      "group": "team",
+      "source": "calculated_projection",
+      "projectedPoints": 92.74,
+      "projectionChangePercent": 26.913952986844944
+    },
+    {
+      "title": "Below Expectation 💀",
+      "managerId": "MGR-002",
+      "points": 69.54,
+      "description": "-36.82% versus 110.06 projected points.",
+      "group": "team",
+      "source": "calculated_projection",
+      "projectedPoints": 110.06,
+      "projectionChangePercent": -36.816282027984734
+    },
+    {
+      "title": "QB of the Week ⭐",
+      "managerId": "MGR-006",
+      "points": 37.32,
+      "description": "Brock Purdy",
+      "group": "starter",
+      "source": "saved_lineup"
+    },
+    {
+      "title": "RB of the Week ⭐",
+      "managerId": "MGR-007",
+      "points": 25.5,
+      "description": "Zach Charbonnet",
+      "group": "starter",
+      "source": "saved_lineup"
+    },
+    {
+      "title": "WR of the Week ⭐",
+      "managerId": "MGR-007",
+      "points": 34.4,
+      "description": "Justin Jefferson",
+      "group": "starter",
+      "source": "saved_lineup"
+    },
+    {
+      "title": "TE of the Week ⭐",
+      "managerId": "MGR-008",
+      "points": 15.2,
+      "description": "Isaiah Likely",
+      "group": "starter",
+      "source": "saved_lineup"
+    },
+    {
+      "title": "DEF of the Week ⭐",
+      "managerId": "MGR-005",
+      "points": 14.0,
+      "description": "Green Bay Packers",
+      "group": "starter",
+      "source": "saved_lineup"
+    },
+    {
+      "title": "QB Benchwarmer of the Week 👀",
+      "managerId": "MGR-010",
+      "points": 30.1,
+      "description": "Cam Ward",
+      "group": "bench",
+      "source": "saved_lineup"
+    },
+    {
+      "title": "RB Benchwarmer of the Week 👀",
+      "managerId": "MGR-006",
+      "points": 15.1,
+      "description": "RJ Harvey",
+      "group": "bench",
+      "source": "saved_lineup"
+    },
+    {
+      "title": "WR Benchwarmer of the Week 👀",
+      "managerId": "MGR-004",
+      "points": 27.5,
+      "description": "Pat Bryant",
+      "group": "bench",
+      "source": "saved_lineup"
+    },
+    {
+      "title": "TE Benchwarmer of the Week 👀",
+      "managerId": "MGR-002",
+      "points": 12.1,
+      "description": "Dalton Kincaid",
+      "group": "bench",
+      "source": "saved_lineup"
+    },
+    {
+      "title": "DEF Benchwarmer of the Week 👀",
+      "managerId": "MGR-005",
+      "points": 18.0,
+      "description": "Chicago Bears",
       "group": "bench",
       "source": "saved_lineup"
     }

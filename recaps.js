@@ -45,6 +45,7 @@ async function loadRecaps() {
       get('headline').textContent=r.headline;get('story').textContent=r.story;
       const dispatches=document.createDocumentFragment();
       const editorial=recapEditorials[`${r.season}-${r.week}`];
+      renderClinchScenarios(r.season,r.week);
       const priorEditorial=editorial?.ordering==='standings'?null:recapEditorials[`${r.season}-${r.week-1}`];
       get('banter-heading').textContent=editorial?.title||'Some Disrespectful Dispatches';
       get('banter-description').textContent=editorial?(editorial.subtitle+(!priorEditorial&&editorial.ordering!=='standings'?' This is the first archived ranked edition; editorial movement begins once a previous edition exists.':'')):'Twelve teams. Six matchups. Nobody gets a bye from the group chat. Score-based league banter for the selected week.';

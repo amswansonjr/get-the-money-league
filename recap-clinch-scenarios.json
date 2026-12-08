@@ -1,0 +1,111 @@
+{
+  "2026-13": {
+    "season": 2026,
+    "week": 13,
+    "title": "The Gate Was Open. The Conditions Were Not.",
+    "source": "Owner-supplied Sleeper Clinch Scenarios screenshot, entering Week 13; transcribed conditions, not independently generated Sleeper scenarios.",
+    "timing": "Scenarios entering Week 13 compared with completed Week 13 results. Do not display these as Week 14 scenarios.",
+    "entries": [
+      {
+        "managerId": "MGR-009",
+        "manager": "Terrance Green",
+        "team": "GreenMamba",
+        "enteringRecord": "7–5",
+        "clinchWith": {
+          "anyOf": [
+            {
+              "win": "MGR-009"
+            },
+            {
+              "allLose": [
+                "MGR-008",
+                "MGR-011",
+                "MGR-004"
+              ]
+            }
+          ]
+        },
+        "plainLanguage": "Win, OR losses by Mike, DJ and Rhea.",
+        "whatHappened": "Lost to Craig; DJ lost, but Mike and Rhea won.",
+        "outcome": "Did not clinch; remains in contention at 7–6.",
+        "banter": "Terrance had a win-and-in invitation. Craig appears to have read it as a challenge. The backup plan required three other teams to lose; only DJ cooperated."
+      },
+      {
+        "managerId": "MGR-005",
+        "manager": "Aaron Blank",
+        "team": "Pukakke",
+        "enteringRecord": "6–6",
+        "clinchWith": {
+          "allOf": [
+            {
+              "win": "MGR-005"
+            },
+            {
+              "allLose": [
+                "MGR-008",
+                "MGR-011",
+                "MGR-004"
+              ]
+            }
+          ]
+        },
+        "plainLanguage": "Win AND losses by Mike, DJ and Rhea.",
+        "whatHappened": "Beat Henry by 1.52; DJ lost, but Mike and Rhea won.",
+        "outcome": "Did not clinch; remains in contention at 7–6.",
+        "banter": "Blank did his part by 1.52 points. Mike and Rhea declined to do theirs. Apparently the playoff gate requires signatures from people who also want your seat."
+      }
+    ],
+    "afterWeek13": {
+      "clinched": [
+        "MGR-002",
+        "MGR-010",
+        "MGR-006",
+        "MGR-001"
+      ],
+      "inContention": [
+        "MGR-009",
+        "MGR-005",
+        "MGR-008",
+        "MGR-004"
+      ],
+      "eliminated": [
+        "MGR-011",
+        "MGR-003",
+        "MGR-007",
+        "MGR-012"
+      ],
+      "playoffPlacesUnclaimed": 2
+    },
+    "futureGeneration": "For Week 14, derive new conditions from the final Week 13 standings, actual remaining matchups and validated league tiebreakers. Enumerate possible matchup outcomes, handle ties, and label unresolved PF/PA dependencies. Distinguish league-calculated scenarios from supplied Sleeper scenarios.",
+    "status": "DRAFT_FOR_REVIEW_NOT_PUBLISHED",
+    "week14Paths": {
+      "title": "Two Places. Four Contenders. One Week.",
+      "timing": "Entering Week 14; distinct from preceding Week 13 screenshot scenarios",
+      "mike": {
+        "opponent": "Craig",
+        "record": "6–7",
+        "required": "Win, at least one loss by Terrance or Blank, then finish high enough among tied seven-win teams on final PF/PA.",
+        "pointsFor": 1494.6,
+        "pfLeads": {
+          "Terrance": 79.7,
+          "Blank": 93.9,
+          "Rhea": 59.52
+        }
+      },
+      "rhea": {
+        "opponent": "Ryan",
+        "record": "6–7",
+        "required": "Win, at least one loss by Terrance or Blank, then finish high enough among tied seven-win teams on final PF/PA.",
+        "pointsFor": 1435.08,
+        "pfLeads": {
+          "Terrance": 20.18,
+          "Blank": 34.38
+        },
+        "pfDeficitToMike": 59.52
+      },
+      "caveat": "No automatic win-and-help clinch without final PF tiebreak. If both Terrance and Blank avoid a loss, Mike and Rhea are out. Exact PF ties go to higher PA.",
+      "banter": "Mike brought the biggest points cushion to the gate. Rhea brought a chance to make her brother explain why his No. 1 seed came with a welcome mat.",
+      "method": "81 outcome combinations; unresolved future PF/PA not assumed."
+    }
+  }
+}

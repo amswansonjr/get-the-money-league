@@ -272,5 +272,97 @@ const recapEditorials = {
       }
     ],
     "title": "The Thanksgiving Table"
+  },
+  "2026-13": {
+    "title": "Winter Is Coming",
+    "subtitle": "Four safe. Four hunting. Four frozen out. One regular-season week remains.",
+    "ordering": "standings",
+    "entries": [
+      {
+        "managerId": "MGR-002",
+        "rank": 1,
+        "headline": "THE THRONE HAS CENTRAL HEATING. THE OFFENSE DOES NOT.",
+        "body": "Ryan arrived at the wall with the No. 1 seed, a bye, and enough self-confidence to warm the entire North. Then he scored 69.54 and lost to Bryan by 31.36. That is 36.82% below his 110.06 projection. The crown stays. The speech needs editing. He still leads the league in season Points For and has the lowest Points Against, so this has been a very comfortable road to the playoffs. Apparently he mistook the bye for permission to start resting immediately. DJ spared him Lowest Scorer by 0.12. Even Ryan’s humiliation came with favorable scheduling.",
+        "streak": "L1"
+      },
+      {
+        "managerId": "MGR-010",
+        "rank": 2,
+        "headline": "WORST MANAGER. BETTER THAN RYAN.",
+        "body": "Bryan scored 100.90, beat Ryan by 31.36, and climbed into second at 9–4. He also earned Worst Manager: 76.09% efficiency from a legal optimal lineup worth 132.60. There were 31.70 points left unused—slightly more than the entire winning margin. Bryan could have furnished a second offense with the leftovers and still had time to laugh at Ryan. The saved rivalry is now 11–7 in Ryan’s favor. Bryan is not catching the lifetime record this morning. He is absolutely catching the group chat.",
+        "streak": "W4"
+      },
+      {
+        "managerId": "MGR-006",
+        "rank": 3,
+        "headline": "THE BEAR HAS ENTERED HIBERNATION EARLY.",
+        "body": "Aniwar got 37.32 from Brock Purdy, the week’s top starting quarterback, and finished with 94.82. Everybody else combined contributed 57.50 to this winter survival exercise. Rhea won by 19.14, sending the bear to a third straight loss and third place at 8–5. The playoff seat is safe. The recent form belongs in a missing-person report. That fur coat is doing more work than most of the lineup. At least Purdy brought a torch. The rest of the team appears to be waiting for spring.",
+        "streak": "L3"
+      },
+      {
+        "managerId": "MGR-001",
+        "rank": 4,
+        "headline": "A RESERVED ROOM. NO HOT WATER.",
+        "body": "Swanson scored 84.26 and lost to Mike by 12.70. The swan has already secured a playoff place, which is fortunate because this performance would not have secured a parking space outside the fortress. Mike now leads their saved series 11–7. Familiar opponent, familiar problem, fresh opportunity for somebody else to talk. At 8–5, Swanson remains fourth. The sunglasses are useful: nobody needs to see the expression underneath them when the man with two trophies starts explaining the history again.",
+        "streak": "L1"
+      },
+      {
+        "managerId": "MGR-009",
+        "rank": 5,
+        "headline": "CRAIG OWNS A SNAKE. APPARENTLY IT IS YOU.",
+        "body": "Terrance scored 91.32 and lost to Craig by 26.38. Craig. The man already stationed outside the playoff wall with a phone tripod and a punishment warning. The saved head-to-head record is now 5–0 to Craig. This is no longer an upset; it is a recurring appointment. GreenMamba stays fifth at 7–6, but a chance to strengthen his playoff position became another chapter in somebody else’s favorite rivalry. A snake is supposed to survive in the wild. This one keeps getting domesticated by the same owner.",
+        "streak": "L2"
+      },
+      {
+        "managerId": "MGR-005",
+        "rank": 6,
+        "headline": "PLEASE KEEP YOUR HANDS INSIDE THE GATE.",
+        "body": "Blank beat Henry 119.68–118.16, taking Narrow Victory by 1.52 and moving to 7–6. Green Bay’s 14.00 earned DEF of the Week, while Chicago’s 18.00 watched from his bench. Fortunately, the spare defense remained a discussion topic rather than a crime scene. Henry still leads the saved series 7–6, but Blank won the meeting that kept him sixth and in control of a very valuable current position. Four managers are chasing two unclaimed playoff places. Blank has a hand on the gate. It would be a terrible time to stop pulling.",
+        "streak": "W2"
+      },
+      {
+        "managerId": "MGR-008",
+        "rank": 7,
+        "headline": "THE FEDERATION HAS FILED AN APPEAL FOR ENTRY.",
+        "body": "Mike beat Swanson 96.96–84.26 and improved to 6–7. Isaiah Likely’s 15.20 earned TE of the Week, and the saved rivalry with Swanson now stands at 11–7 in Mike’s favor. Second in season Points For, seventh in the standings, still outside the playoff places: the Trade Federation continues to operate like a luxury airline that cannot find its own departure gate. The two trophies are valid identification. They are not admission tickets. One regular-season week remains to give the current team something useful to put beside them.",
+        "streak": "W1"
+      },
+      {
+        "managerId": "MGR-004",
+        "rank": 8,
+        "headline": "THE WINE WAS SERVED AT ROOM TEMPERATURE. THE BEAR WAS NOT.",
+        "body": "Rhea beat Aniwar 113.96–94.82 and moved to 6–7. After spending so much of the season hosting somebody else’s offensive breakthrough, she finally had a guest arrive with a reasonable gift: 94.82 points. She even left Pat Bryant’s WR-bench-leading 27.50 unused and still won by 19.14. Her season Points Against total remains a league-high 1,607.48, which explains the size of the wine glass. Eighth place is still outside the playoff field. The toast can wait. There is one more week to make somebody else choke on theirs.",
+        "streak": "W1"
+      },
+      {
+        "managerId": "MGR-011",
+        "rank": 9,
+        "headline": "THE MASK IS NOW WEATHERPROOF GRIEF PROTECTION.",
+        "body": "DJ scored 69.42 and lost to Ely by 51.66. Lowest Scorer, the week’s biggest defeat, and playoff elimination: an impressively complete winter package. Ryan scored just 0.12 more, so the league nearly needed a photo finish to decide who had embarrassed himself most efficiently. The pink mask may hide the tears. It cannot hide ninth place at 5–8. Ely narrowed their saved series to 7–5 in DJ’s favor, then escorted him outside the wall. Matching your outfit to the season does not count as preparing for it.",
+        "streak": "L2"
+      },
+      {
+        "managerId": "MGR-003",
+        "rank": 10,
+        "headline": "BEST MANAGER. WORST DOORMAN.",
+        "body": "Henry earned Best Manager with 118.16 from a legal maximum of 119.06: 99.24% efficiency. Blank scored 119.68. Even a perfect lineup would have lost by 0.62; the actual loss was 1.52. Henry did nearly everything available to him correctly, and the reward was playoff elimination at 4–9. That is passing every exam and discovering the building has been demolished. He still leads Blank 7–6 in the saved rivalry. Excellent historical context. Unfortunately, the gatekeeper is checking this week’s ticket, and Henry’s is short.",
+        "streak": "L1"
+      },
+      {
+        "managerId": "MGR-007",
+        "rank": 11,
+        "headline": "THE BEST SCORE IN THE LEAGUE HAS TERRIBLE SEATING.",
+        "body": "Ely scored a league-high 121.08 and beat DJ by 51.66, collecting Highest Scorer and Biggest Blowout. Justin Jefferson’s 34.40 and Zach Charbonnet’s 25.50 also earned their starting-position awards. The NEW Purple Reign finally brought an offense worthy of the lighting budget. Unfortunately, playoff elimination was already settled, so the performance upgrades the noise outside the wall rather than the address. At 4–9, Ely has become an extremely enthusiastic spoiler. The saved series still favors DJ 7–5. Today’s conversation will not be discussing the other meetings.",
+        "teamName": "The NEW Purple Reign",
+        "streak": "W2"
+      },
+      {
+        "managerId": "MGR-012",
+        "rank": 12,
+        "headline": "THE LAST-PLACE MAN HAS A VERY SPECIFIC CUSTOMER.",
+        "body": "Craig scored 117.70, beat Terrance by 26.38, and earned Overachiever at 26.91% above his 92.74 projection. He is still last at 3–10. He is also 5–0 against Terrance in the saved head-to-head history. There are twelve teams in this league, and somehow the man at the bottom has found one he can operate by remote control. No playoff invitation is coming. The TikTok punishment remains a future risk, not a sentence handed down today. In the meantime, Craig has borrowed the phone tripod to record another episode of How to Handle Your Mamba.",
+        "streak": "W1"
+      }
+    ]
   }
 };
