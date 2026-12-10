@@ -232,7 +232,7 @@ def prepare(root,fixture=None,no_open=False,saved=False):
         enrich_matchups(active,data,directory)
         write(site/'in-progress.json',active)
         status.update(completedThroughWeek=last,currentWeek=current,currentWeekStatus=active['status'],collectedAt=metadata['collectedAtCentral'],statCorrections=corrections,headerEdits=header_counts,workbookValidation={'master':master_check,'viewingCopy':view_check},warnings=warnings)
-        warnings.append('Playoff clinch and bye indicators are not assigned until their rule/data source is validated.')
+        # Displayed clinches use the separately validated conservative record-bound renderer.
         if not any(r['season']==config['season'] and r['week']==last and r['artwork'] for r in recaps['recaps']):warnings.append('Latest completed week has no illustrated cover attached.')
         builder=site/'scripts/build-recap-fallback.py'
         builder_text=builder.read_text().replace("names[a['managerId']]","names[a['managerId']] if a.get('managerId') else ' / '.join(names[i] for i in a['ids'])")
@@ -248,10 +248,16 @@ def prepare(root,fixture=None,no_open=False,saved=False):
             if path.name in ('index.html','standings.html','recaps.html'):
                 if path.name=='index.html':position=text.index('<div class="cards">');panel='<div id="current-week-snapshot" data-compact="true"></div>'
                 else:position=text.index('</h1>')+len('</h1>');panel='<div id="current-week-snapshot"></div>'
-                text=text[:position]+panel+text[position:]
-                text=text.replace('</head>','<script src="./in-progress.js" defer></script></head>')
+                if 'id="current-week-snapshot"' not in text:text=text[:position]+panel+text[position:]
+                if 'src="./in-progress.js"' not in text:text=text.replace('</head>','<script src="./in-progress.js" defer></script></head>')
             text=text.replace('>THIS WEEK<','>LATEST COMPLETED WEEK<');path.write_text(text)
         (site/'in-progress.html').write_text('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="./site.css"><script src="./in-progress.js" defer></script><title>Current Week | GET THE $$$$</title></head><body><main><nav class="league-nav"><a href="./">Home</a><a href="./standings.html">Current Standings</a><a href="./recaps.html">Weekly Recaps</a></nav><h1>Current Week</h1><div id="current-week-snapshot"></div></main></body></html>')
+        # Public calculator inputs are rebuilt from this same validated snapshot.
+        # Preserve prior years; annual setup supplies the new league/season rules.
+        prior_calculator=repo/'playoff-data.json'
+        if prior_calculator.exists():shutil.copy2(prior_calculator,site/'playoff-data.json')
+        playoff_export=load_module('weekly_playoff_export',tools/'playoff_export.py')
+        playoff_export.export(raw,site,config['season'])
         manifest={p.relative_to(site).as_posix():sha(p) for p in site.rglob('*') if p.is_file()}
         require(not any(Path(n).suffix=='.xlsx' for n in manifest),'Workbook included in public candidate.')
         write(run/'manifest.json',{'files':manifest,'mode':'PREPARED_NOT_PUBLISHED','workbooks':{'master':sha(master),'viewingCopy':sha(view)},'collectionFiles':{p.name:sha(p) for p in raw.glob('*.json')}})

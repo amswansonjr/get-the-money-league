@@ -45,15 +45,16 @@ async function loadRecaps() {
       get('headline').textContent=r.headline;get('story').textContent=r.story;
       const dispatches=document.createDocumentFragment();
       const editorial=recapEditorials[`${r.season}-${r.week}`];
+      renderClinchScenarios(r.season,r.week);
       const priorEditorial=editorial?.ordering==='standings'?null:recapEditorials[`${r.season}-${r.week-1}`];
       get('banter-heading').textContent=editorial?.title||'Some Disrespectful Dispatches';
-      get('banter-description').textContent=editorial?(editorial.subtitle+(!priorEditorial&&editorial.ordering!=='standings'?' This is the first archived ranked edition; editorial movement begins once a previous edition exists.':'')):'Twelve teams. Six receipts. Nobody gets a bye from the group chat. Score-based league banter for the selected week.';
+      get('banter-description').textContent=editorial?(editorial.subtitle+(!priorEditorial&&editorial.ordering!=='standings'?' This is the first archived ranked edition; editorial movement begins once a previous edition exists.':'')):'Twelve teams. Six matchups. Nobody gets a bye from the group chat. Score-based league banter for the selected week.';
       const dispatchesForWeek=editorial?editorial.entries.map(entry=>{
         const team=r.standings.find(t=>t.managerId===entry.managerId);
         const game=r.games.find(g=>g.managerA===entry.managerId||g.managerB===entry.managerId);
         const isA=game.managerA===entry.managerId,score=isA?game.scoreA:game.scoreB,opponentScore=isA?game.scoreB:game.scoreA;
         const opponent=names.get(isA?game.managerB:game.managerA);
-        return {headline:`${String(entry.rank).padStart(2,'0')} · ${team.team} — ${names.get(entry.managerId)}`,tagline:entry.headline,body:entry.body,lines:[
+        return {headline:`${String(entry.rank).padStart(2,'0')} · ${entry.teamName||team.team} — ${names.get(entry.managerId)}`,tagline:entry.headline,body:entry.body,lines:[
           `Record: ${team.wins}–${team.losses}${team.ties?`–${team.ties}`:''} · Streak: ${entry.streak}`,
           `Week ${r.week}: ${number.format(score)}–${number.format(opponentScore)} vs. ${opponent}`,
           `Season Points For: ${rankedPoints(r.standings,team,'pointsFor')} · Points Against: ${rankedPoints(r.standings,team,'pointsAgainst')}`,

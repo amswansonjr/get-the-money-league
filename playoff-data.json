@@ -1,0 +1,2541 @@
+{
+  "schemaVersion": 1,
+  "seasons": {
+    "2026": {
+      "season": 2026,
+      "rules": {
+        "weeks": 14,
+        "playoffTeams": 6,
+        "byes": 2,
+        "teamCount": 12,
+        "tiebreakers": [
+          "record",
+          "higherPF",
+          "higherPA",
+          "randomIfStillTied"
+        ]
+      },
+      "throughWeek": 13,
+      "sourceSha256": "777df45a89fd244704b6663fe6aeda511ead232849282078a168971dc86c5bff",
+      "schedule": [
+        {
+          "key": "1-1",
+          "week": 1,
+          "a": "MGR-008",
+          "b": "MGR-005"
+        },
+        {
+          "key": "1-2",
+          "week": 1,
+          "a": "MGR-003",
+          "b": "MGR-004"
+        },
+        {
+          "key": "1-3",
+          "week": 1,
+          "a": "MGR-009",
+          "b": "MGR-001"
+        },
+        {
+          "key": "1-4",
+          "week": 1,
+          "a": "MGR-010",
+          "b": "MGR-006"
+        },
+        {
+          "key": "1-5",
+          "week": 1,
+          "a": "MGR-012",
+          "b": "MGR-007"
+        },
+        {
+          "key": "1-6",
+          "week": 1,
+          "a": "MGR-002",
+          "b": "MGR-011"
+        },
+        {
+          "key": "2-1",
+          "week": 2,
+          "a": "MGR-005",
+          "b": "MGR-003"
+        },
+        {
+          "key": "2-2",
+          "week": 2,
+          "a": "MGR-008",
+          "b": "MGR-001"
+        },
+        {
+          "key": "2-3",
+          "week": 2,
+          "a": "MGR-006",
+          "b": "MGR-004"
+        },
+        {
+          "key": "2-4",
+          "week": 2,
+          "a": "MGR-012",
+          "b": "MGR-009"
+        },
+        {
+          "key": "2-5",
+          "week": 2,
+          "a": "MGR-002",
+          "b": "MGR-010"
+        },
+        {
+          "key": "2-6",
+          "week": 2,
+          "a": "MGR-007",
+          "b": "MGR-011"
+        },
+        {
+          "key": "3-1",
+          "week": 3,
+          "a": "MGR-005",
+          "b": "MGR-001"
+        },
+        {
+          "key": "3-2",
+          "week": 3,
+          "a": "MGR-006",
+          "b": "MGR-003"
+        },
+        {
+          "key": "3-3",
+          "week": 3,
+          "a": "MGR-008",
+          "b": "MGR-012"
+        },
+        {
+          "key": "3-4",
+          "week": 3,
+          "a": "MGR-002",
+          "b": "MGR-004"
+        },
+        {
+          "key": "3-5",
+          "week": 3,
+          "a": "MGR-009",
+          "b": "MGR-011"
+        },
+        {
+          "key": "3-6",
+          "week": 3,
+          "a": "MGR-010",
+          "b": "MGR-007"
+        },
+        {
+          "key": "4-1",
+          "week": 4,
+          "a": "MGR-005",
+          "b": "MGR-006"
+        },
+        {
+          "key": "4-2",
+          "week": 4,
+          "a": "MGR-012",
+          "b": "MGR-001"
+        },
+        {
+          "key": "4-3",
+          "week": 4,
+          "a": "MGR-002",
+          "b": "MGR-003"
+        },
+        {
+          "key": "4-4",
+          "week": 4,
+          "a": "MGR-008",
+          "b": "MGR-011"
+        },
+        {
+          "key": "4-5",
+          "week": 4,
+          "a": "MGR-007",
+          "b": "MGR-004"
+        },
+        {
+          "key": "4-6",
+          "week": 4,
+          "a": "MGR-010",
+          "b": "MGR-009"
+        },
+        {
+          "key": "5-1",
+          "week": 5,
+          "a": "MGR-012",
+          "b": "MGR-005"
+        },
+        {
+          "key": "5-2",
+          "week": 5,
+          "a": "MGR-002",
+          "b": "MGR-006"
+        },
+        {
+          "key": "5-3",
+          "week": 5,
+          "a": "MGR-001",
+          "b": "MGR-011"
+        },
+        {
+          "key": "5-4",
+          "week": 5,
+          "a": "MGR-007",
+          "b": "MGR-003"
+        },
+        {
+          "key": "5-5",
+          "week": 5,
+          "a": "MGR-008",
+          "b": "MGR-010"
+        },
+        {
+          "key": "5-6",
+          "week": 5,
+          "a": "MGR-009",
+          "b": "MGR-004"
+        },
+        {
+          "key": "6-1",
+          "week": 6,
+          "a": "MGR-002",
+          "b": "MGR-005"
+        },
+        {
+          "key": "6-2",
+          "week": 6,
+          "a": "MGR-012",
+          "b": "MGR-011"
+        },
+        {
+          "key": "6-3",
+          "week": 6,
+          "a": "MGR-007",
+          "b": "MGR-006"
+        },
+        {
+          "key": "6-4",
+          "week": 6,
+          "a": "MGR-010",
+          "b": "MGR-001"
+        },
+        {
+          "key": "6-5",
+          "week": 6,
+          "a": "MGR-009",
+          "b": "MGR-003"
+        },
+        {
+          "key": "6-6",
+          "week": 6,
+          "a": "MGR-008",
+          "b": "MGR-004"
+        },
+        {
+          "key": "7-1",
+          "week": 7,
+          "a": "MGR-005",
+          "b": "MGR-011"
+        },
+        {
+          "key": "7-2",
+          "week": 7,
+          "a": "MGR-002",
+          "b": "MGR-007"
+        },
+        {
+          "key": "7-3",
+          "week": 7,
+          "a": "MGR-010",
+          "b": "MGR-012"
+        },
+        {
+          "key": "7-4",
+          "week": 7,
+          "a": "MGR-009",
+          "b": "MGR-006"
+        },
+        {
+          "key": "7-5",
+          "week": 7,
+          "a": "MGR-001",
+          "b": "MGR-004"
+        },
+        {
+          "key": "7-6",
+          "week": 7,
+          "a": "MGR-008",
+          "b": "MGR-003"
+        },
+        {
+          "key": "8-1",
+          "week": 8,
+          "a": "MGR-007",
+          "b": "MGR-005"
+        },
+        {
+          "key": "8-2",
+          "week": 8,
+          "a": "MGR-010",
+          "b": "MGR-011"
+        },
+        {
+          "key": "8-3",
+          "week": 8,
+          "a": "MGR-002",
+          "b": "MGR-009"
+        },
+        {
+          "key": "8-4",
+          "week": 8,
+          "a": "MGR-012",
+          "b": "MGR-004"
+        },
+        {
+          "key": "8-5",
+          "week": 8,
+          "a": "MGR-008",
+          "b": "MGR-006"
+        },
+        {
+          "key": "8-6",
+          "week": 8,
+          "a": "MGR-003",
+          "b": "MGR-001"
+        },
+        {
+          "key": "9-1",
+          "week": 9,
+          "a": "MGR-010",
+          "b": "MGR-005"
+        },
+        {
+          "key": "9-2",
+          "week": 9,
+          "a": "MGR-009",
+          "b": "MGR-007"
+        },
+        {
+          "key": "9-3",
+          "week": 9,
+          "a": "MGR-004",
+          "b": "MGR-011"
+        },
+        {
+          "key": "9-4",
+          "week": 9,
+          "a": "MGR-002",
+          "b": "MGR-008"
+        },
+        {
+          "key": "9-5",
+          "week": 9,
+          "a": "MGR-012",
+          "b": "MGR-003"
+        },
+        {
+          "key": "9-6",
+          "week": 9,
+          "a": "MGR-006",
+          "b": "MGR-001"
+        },
+        {
+          "key": "10-1",
+          "week": 10,
+          "a": "MGR-009",
+          "b": "MGR-005"
+        },
+        {
+          "key": "10-2",
+          "week": 10,
+          "a": "MGR-010",
+          "b": "MGR-004"
+        },
+        {
+          "key": "10-3",
+          "week": 10,
+          "a": "MGR-008",
+          "b": "MGR-007"
+        },
+        {
+          "key": "10-4",
+          "week": 10,
+          "a": "MGR-003",
+          "b": "MGR-011"
+        },
+        {
+          "key": "10-5",
+          "week": 10,
+          "a": "MGR-002",
+          "b": "MGR-001"
+        },
+        {
+          "key": "10-6",
+          "week": 10,
+          "a": "MGR-012",
+          "b": "MGR-006"
+        },
+        {
+          "key": "11-1",
+          "week": 11,
+          "a": "MGR-005",
+          "b": "MGR-004"
+        },
+        {
+          "key": "11-2",
+          "week": 11,
+          "a": "MGR-008",
+          "b": "MGR-009"
+        },
+        {
+          "key": "11-3",
+          "week": 11,
+          "a": "MGR-010",
+          "b": "MGR-003"
+        },
+        {
+          "key": "11-4",
+          "week": 11,
+          "a": "MGR-007",
+          "b": "MGR-001"
+        },
+        {
+          "key": "11-5",
+          "week": 11,
+          "a": "MGR-006",
+          "b": "MGR-011"
+        },
+        {
+          "key": "11-6",
+          "week": 11,
+          "a": "MGR-002",
+          "b": "MGR-012"
+        },
+        {
+          "key": "12-1",
+          "week": 12,
+          "a": "MGR-008",
+          "b": "MGR-005"
+        },
+        {
+          "key": "12-2",
+          "week": 12,
+          "a": "MGR-003",
+          "b": "MGR-004"
+        },
+        {
+          "key": "12-3",
+          "week": 12,
+          "a": "MGR-009",
+          "b": "MGR-001"
+        },
+        {
+          "key": "12-4",
+          "week": 12,
+          "a": "MGR-010",
+          "b": "MGR-006"
+        },
+        {
+          "key": "12-5",
+          "week": 12,
+          "a": "MGR-012",
+          "b": "MGR-007"
+        },
+        {
+          "key": "12-6",
+          "week": 12,
+          "a": "MGR-002",
+          "b": "MGR-011"
+        },
+        {
+          "key": "13-1",
+          "week": 13,
+          "a": "MGR-005",
+          "b": "MGR-003"
+        },
+        {
+          "key": "13-2",
+          "week": 13,
+          "a": "MGR-008",
+          "b": "MGR-001"
+        },
+        {
+          "key": "13-3",
+          "week": 13,
+          "a": "MGR-006",
+          "b": "MGR-004"
+        },
+        {
+          "key": "13-4",
+          "week": 13,
+          "a": "MGR-012",
+          "b": "MGR-009"
+        },
+        {
+          "key": "13-5",
+          "week": 13,
+          "a": "MGR-002",
+          "b": "MGR-010"
+        },
+        {
+          "key": "13-6",
+          "week": 13,
+          "a": "MGR-007",
+          "b": "MGR-011"
+        },
+        {
+          "key": "14-1",
+          "week": 14,
+          "a": "MGR-005",
+          "b": "MGR-001"
+        },
+        {
+          "key": "14-2",
+          "week": 14,
+          "a": "MGR-006",
+          "b": "MGR-003"
+        },
+        {
+          "key": "14-3",
+          "week": 14,
+          "a": "MGR-008",
+          "b": "MGR-012"
+        },
+        {
+          "key": "14-4",
+          "week": 14,
+          "a": "MGR-002",
+          "b": "MGR-004"
+        },
+        {
+          "key": "14-5",
+          "week": 14,
+          "a": "MGR-009",
+          "b": "MGR-011"
+        },
+        {
+          "key": "14-6",
+          "week": 14,
+          "a": "MGR-010",
+          "b": "MGR-007"
+        }
+      ],
+      "snapshots": [
+        {
+          "throughWeek": 0,
+          "teams": [
+            {
+              "rank": 1,
+              "rosterId": 1,
+              "managerId": "MGR-002",
+              "manager": "Ryan Nelson",
+              "team": "400 DEGREEZ",
+              "wins": 0,
+              "losses": 0,
+              "ties": 0,
+              "pointsFor": 0,
+              "pointsAgainst": 0
+            },
+            {
+              "rank": 2,
+              "rosterId": 3,
+              "managerId": "MGR-010",
+              "manager": "Bryan Norman",
+              "team": "The Struggle is Real",
+              "wins": 0,
+              "losses": 0,
+              "ties": 0,
+              "pointsFor": 0,
+              "pointsAgainst": 0
+            },
+            {
+              "rank": 3,
+              "rosterId": 8,
+              "managerId": "MGR-006",
+              "manager": "Aniwar Ibrahim",
+              "team": "W's in spite of Marv",
+              "wins": 0,
+              "losses": 0,
+              "ties": 0,
+              "pointsFor": 0,
+              "pointsAgainst": 0
+            },
+            {
+              "rank": 4,
+              "rosterId": 10,
+              "managerId": "MGR-001",
+              "manager": "Andrew Swanson",
+              "team": "Son of a Swan",
+              "wins": 0,
+              "losses": 0,
+              "ties": 0,
+              "pointsFor": 0,
+              "pointsAgainst": 0
+            },
+            {
+              "rank": 5,
+              "rosterId": 5,
+              "managerId": "MGR-009",
+              "manager": "Terrance Green",
+              "team": "GreenMamba",
+              "wins": 0,
+              "losses": 0,
+              "ties": 0,
+              "pointsFor": 0,
+              "pointsAgainst": 0
+            },
+            {
+              "rank": 6,
+              "rosterId": 7,
+              "managerId": "MGR-005",
+              "manager": "Aaron Blank",
+              "team": "Pukakke",
+              "wins": 0,
+              "losses": 0,
+              "ties": 0,
+              "pointsFor": 0,
+              "pointsAgainst": 0
+            },
+            {
+              "rank": 7,
+              "rosterId": 2,
+              "managerId": "MGR-008",
+              "manager": "Mike Taylor",
+              "team": "The Trade Federation 🏆🏆",
+              "wins": 0,
+              "losses": 0,
+              "ties": 0,
+              "pointsFor": 0,
+              "pointsAgainst": 0
+            },
+            {
+              "rank": 8,
+              "rosterId": 11,
+              "managerId": "MGR-004",
+              "manager": "Rhea Nelson",
+              "team": "Catalina Wine Mixer",
+              "wins": 0,
+              "losses": 0,
+              "ties": 0,
+              "pointsFor": 0,
+              "pointsAgainst": 0
+            },
+            {
+              "rank": 9,
+              "rosterId": 12,
+              "managerId": "MGR-011",
+              "manager": "DJ Searcy",
+              "team": "Free R Kelly",
+              "wins": 0,
+              "losses": 0,
+              "ties": 0,
+              "pointsFor": 0,
+              "pointsAgainst": 0
+            },
+            {
+              "rank": 10,
+              "rosterId": 9,
+              "managerId": "MGR-003",
+              "manager": "Henry Omehe",
+              "team": "The Hurts Locker",
+              "wins": 0,
+              "losses": 0,
+              "ties": 0,
+              "pointsFor": 0,
+              "pointsAgainst": 0
+            },
+            {
+              "rank": 11,
+              "rosterId": 6,
+              "managerId": "MGR-007",
+              "manager": "Ely Ibrahim",
+              "team": "Bi-Polar Boyz",
+              "wins": 0,
+              "losses": 0,
+              "ties": 0,
+              "pointsFor": 0,
+              "pointsAgainst": 0
+            },
+            {
+              "rank": 12,
+              "rosterId": 4,
+              "managerId": "MGR-012",
+              "manager": "Craig Lyons",
+              "team": "Run CMC",
+              "wins": 0,
+              "losses": 0,
+              "ties": 0,
+              "pointsFor": 0,
+              "pointsAgainst": 0
+            }
+          ],
+          "mean": 100,
+          "sd": 25
+        },
+        {
+          "throughWeek": 1,
+          "teams": [
+            {
+              "managerId": "MGR-008",
+              "manager": "Mike Taylor",
+              "team": "The Trade Federation 🏆🏆",
+              "wins": 1,
+              "losses": 0,
+              "ties": 0,
+              "pointsFor": 181.1,
+              "pointsAgainst": 105.96,
+              "rank": 1
+            },
+            {
+              "managerId": "MGR-007",
+              "manager": "Ely Ibrahim",
+              "team": "Bi-Polar Boyz",
+              "wins": 1,
+              "losses": 0,
+              "ties": 0,
+              "pointsFor": 169.86,
+              "pointsAgainst": 117.56,
+              "rank": 2
+            },
+            {
+              "managerId": "MGR-009",
+              "manager": "Terrance Green",
+              "team": "GreenMamba",
+              "wins": 1,
+              "losses": 0,
+              "ties": 0,
+              "pointsFor": 136.94,
+              "pointsAgainst": 122.26,
+              "rank": 3
+            },
+            {
+              "managerId": "MGR-002",
+              "manager": "Ryan Nelson",
+              "team": "400 DEGREEZ",
+              "wins": 1,
+              "losses": 0,
+              "ties": 0,
+              "pointsFor": 124.56,
+              "pointsAgainst": 53.6,
+              "rank": 4
+            },
+            {
+              "managerId": "MGR-006",
+              "manager": "Aniwar Ibrahim",
+              "team": "W's in spite of Marv",
+              "wins": 1,
+              "losses": 0,
+              "ties": 0,
+              "pointsFor": 109.9,
+              "pointsAgainst": 104.06,
+              "rank": 5
+            },
+            {
+              "managerId": "MGR-004",
+              "manager": "Rhea Nelson",
+              "team": "Catalina Wine Mixer",
+              "wins": 1,
+              "losses": 0,
+              "ties": 0,
+              "pointsFor": 96.22,
+              "pointsAgainst": 95.02,
+              "rank": 6
+            },
+            {
+              "managerId": "MGR-001",
+              "manager": "Andrew Swanson",
+              "team": "Son of a Swan",
+              "wins": 0,
+              "losses": 1,
+              "ties": 0,
+              "pointsFor": 122.26,
+              "pointsAgainst": 136.94,
+              "rank": 7
+            },
+            {
+              "managerId": "MGR-012",
+              "manager": "Craig Lyons",
+              "team": "Run CMC",
+              "wins": 0,
+              "losses": 1,
+              "ties": 0,
+              "pointsFor": 117.56,
+              "pointsAgainst": 169.86,
+              "rank": 8
+            },
+            {
+              "managerId": "MGR-005",
+              "manager": "Aaron Blank",
+              "team": "Pukakke",
+              "wins": 0,
+              "losses": 1,
+              "ties": 0,
+              "pointsFor": 105.96,
+              "pointsAgainst": 181.1,
+              "rank": 9
+            },
+            {
+              "managerId": "MGR-010",
+              "manager": "Bryan Norman",
+              "team": "The Struggle is Real",
+              "wins": 0,
+              "losses": 1,
+              "ties": 0,
+              "pointsFor": 104.06,
+              "pointsAgainst": 109.9,
+              "rank": 10
+            },
+            {
+              "managerId": "MGR-003",
+              "manager": "Henry Omehe",
+              "team": "The Hurts Locker",
+              "wins": 0,
+              "losses": 1,
+              "ties": 0,
+              "pointsFor": 95.02,
+              "pointsAgainst": 96.22,
+              "rank": 11
+            },
+            {
+              "managerId": "MGR-011",
+              "manager": "DJ Searcy",
+              "team": "Free R Kelly",
+              "wins": 0,
+              "losses": 1,
+              "ties": 0,
+              "pointsFor": 53.6,
+              "pointsAgainst": 124.56,
+              "rank": 12
+            }
+          ],
+          "mean": 118.0867,
+          "sd": 33.906
+        },
+        {
+          "throughWeek": 2,
+          "teams": [
+            {
+              "managerId": "MGR-002",
+              "manager": "Ryan Nelson",
+              "team": "400 DEGREEZ",
+              "wins": 2,
+              "losses": 0,
+              "ties": 0,
+              "pointsFor": 242.34,
+              "pointsAgainst": 158.84,
+              "rank": 1
+            },
+            {
+              "managerId": "MGR-006",
+              "manager": "Aniwar Ibrahim",
+              "team": "W's in spite of Marv",
+              "wins": 2,
+              "losses": 0,
+              "ties": 0,
+              "pointsFor": 228.78,
+              "pointsAgainst": 200.06,
+              "rank": 2
+            },
+            {
+              "managerId": "MGR-009",
+              "manager": "Terrance Green",
+              "team": "GreenMamba",
+              "wins": 1,
+              "losses": 1,
+              "ties": 0,
+              "pointsFor": 271.82,
+              "pointsAgainst": 267.34,
+              "rank": 3
+            },
+            {
+              "managerId": "MGR-008",
+              "manager": "Mike Taylor",
+              "team": "The Trade Federation 🏆🏆",
+              "wins": 1,
+              "losses": 1,
+              "ties": 0,
+              "pointsFor": 262.9,
+              "pointsAgainst": 195.88,
+              "rank": 4
+            },
+            {
+              "managerId": "MGR-012",
+              "manager": "Craig Lyons",
+              "team": "Run CMC",
+              "wins": 1,
+              "losses": 1,
+              "ties": 0,
+              "pointsFor": 262.64,
+              "pointsAgainst": 304.74,
+              "rank": 5
+            },
+            {
+              "managerId": "MGR-007",
+              "manager": "Ely Ibrahim",
+              "team": "Bi-Polar Boyz",
+              "wins": 1,
+              "losses": 1,
+              "ties": 0,
+              "pointsFor": 244.46,
+              "pointsAgainst": 201.12,
+              "rank": 6
+            },
+            {
+              "managerId": "MGR-001",
+              "manager": "Andrew Swanson",
+              "team": "Son of a Swan",
+              "wins": 1,
+              "losses": 1,
+              "ties": 0,
+              "pointsFor": 212.18,
+              "pointsAgainst": 218.74,
+              "rank": 7
+            },
+            {
+              "managerId": "MGR-003",
+              "manager": "Henry Omehe",
+              "team": "The Hurts Locker",
+              "wins": 1,
+              "losses": 1,
+              "ties": 0,
+              "pointsFor": 210.98,
+              "pointsAgainst": 190.24,
+              "rank": 8
+            },
+            {
+              "managerId": "MGR-004",
+              "manager": "Rhea Nelson",
+              "team": "Catalina Wine Mixer",
+              "wins": 1,
+              "losses": 1,
+              "ties": 0,
+              "pointsFor": 192.22,
+              "pointsAgainst": 213.9,
+              "rank": 9
+            },
+            {
+              "managerId": "MGR-011",
+              "manager": "DJ Searcy",
+              "team": "Free R Kelly",
+              "wins": 1,
+              "losses": 1,
+              "ties": 0,
+              "pointsFor": 137.16,
+              "pointsAgainst": 199.16,
+              "rank": 10
+            },
+            {
+              "managerId": "MGR-010",
+              "manager": "Bryan Norman",
+              "team": "The Struggle is Real",
+              "wins": 0,
+              "losses": 2,
+              "ties": 0,
+              "pointsFor": 209.3,
+              "pointsAgainst": 227.68,
+              "rank": 11
+            },
+            {
+              "managerId": "MGR-005",
+              "manager": "Aaron Blank",
+              "team": "Pukakke",
+              "wins": 0,
+              "losses": 2,
+              "ties": 0,
+              "pointsFor": 199.98,
+              "pointsAgainst": 297.06,
+              "rank": 12
+            }
+          ],
+          "mean": 111.4483,
+          "sd": 28.764
+        },
+        {
+          "throughWeek": 3,
+          "teams": [
+            {
+              "managerId": "MGR-002",
+              "manager": "Ryan Nelson",
+              "team": "400 DEGREEZ",
+              "wins": 3,
+              "losses": 0,
+              "ties": 0,
+              "pointsFor": 383.84,
+              "pointsAgainst": 246.62,
+              "rank": 1
+            },
+            {
+              "managerId": "MGR-006",
+              "manager": "Aniwar Ibrahim",
+              "team": "W's in spite of Marv",
+              "wins": 3,
+              "losses": 0,
+              "ties": 0,
+              "pointsFor": 376.72,
+              "pointsAgainst": 301.28,
+              "rank": 2
+            },
+            {
+              "managerId": "MGR-009",
+              "manager": "Terrance Green",
+              "team": "GreenMamba",
+              "wins": 2,
+              "losses": 1,
+              "ties": 0,
+              "pointsFor": 395.28,
+              "pointsAgainst": 353.98,
+              "rank": 3
+            },
+            {
+              "managerId": "MGR-008",
+              "manager": "Mike Taylor",
+              "team": "The Trade Federation 🏆🏆",
+              "wins": 2,
+              "losses": 1,
+              "ties": 0,
+              "pointsFor": 376.88,
+              "pointsAgainst": 282.82,
+              "rank": 4
+            },
+            {
+              "managerId": "MGR-001",
+              "manager": "Andrew Swanson",
+              "team": "Son of a Swan",
+              "wins": 2,
+              "losses": 1,
+              "ties": 0,
+              "pointsFor": 300.92,
+              "pointsAgainst": 296.3,
+              "rank": 5
+            },
+            {
+              "managerId": "MGR-007",
+              "manager": "Ely Ibrahim",
+              "team": "Bi-Polar Boyz",
+              "wins": 1,
+              "losses": 2,
+              "ties": 0,
+              "pointsFor": 354.6,
+              "pointsAgainst": 315.64,
+              "rank": 6
+            },
+            {
+              "managerId": "MGR-012",
+              "manager": "Craig Lyons",
+              "team": "Run CMC",
+              "wins": 1,
+              "losses": 2,
+              "ties": 0,
+              "pointsFor": 349.58,
+              "pointsAgainst": 418.72,
+              "rank": 7
+            },
+            {
+              "managerId": "MGR-010",
+              "manager": "Bryan Norman",
+              "team": "The Struggle is Real",
+              "wins": 1,
+              "losses": 2,
+              "ties": 0,
+              "pointsFor": 323.82,
+              "pointsAgainst": 337.82,
+              "rank": 8
+            },
+            {
+              "managerId": "MGR-003",
+              "manager": "Henry Omehe",
+              "team": "The Hurts Locker",
+              "wins": 1,
+              "losses": 2,
+              "ties": 0,
+              "pointsFor": 312.2,
+              "pointsAgainst": 338.18,
+              "rank": 9
+            },
+            {
+              "managerId": "MGR-004",
+              "manager": "Rhea Nelson",
+              "team": "Catalina Wine Mixer",
+              "wins": 1,
+              "losses": 2,
+              "ties": 0,
+              "pointsFor": 280.0,
+              "pointsAgainst": 355.4,
+              "rank": 10
+            },
+            {
+              "managerId": "MGR-011",
+              "manager": "DJ Searcy",
+              "team": "Free R Kelly",
+              "wins": 1,
+              "losses": 2,
+              "ties": 0,
+              "pointsFor": 223.8,
+              "pointsAgainst": 322.62,
+              "rank": 11
+            },
+            {
+              "managerId": "MGR-005",
+              "manager": "Aaron Blank",
+              "team": "Pukakke",
+              "wins": 0,
+              "losses": 3,
+              "ties": 0,
+              "pointsFor": 277.54,
+              "pointsAgainst": 385.8,
+              "rank": 12
+            }
+          ],
+          "mean": 109.8661,
+          "sd": 26.6624
+        },
+        {
+          "throughWeek": 4,
+          "teams": [
+            {
+              "managerId": "MGR-002",
+              "manager": "Ryan Nelson",
+              "team": "400 DEGREEZ",
+              "wins": 4,
+              "losses": 0,
+              "ties": 0,
+              "pointsFor": 511.08,
+              "pointsAgainst": 364.74,
+              "rank": 1
+            },
+            {
+              "managerId": "MGR-009",
+              "manager": "Terrance Green",
+              "team": "GreenMamba",
+              "wins": 3,
+              "losses": 1,
+              "ties": 0,
+              "pointsFor": 511.76,
+              "pointsAgainst": 434.1,
+              "rank": 2
+            },
+            {
+              "managerId": "MGR-006",
+              "manager": "Aniwar Ibrahim",
+              "team": "W's in spite of Marv",
+              "wins": 3,
+              "losses": 1,
+              "ties": 0,
+              "pointsFor": 469.44,
+              "pointsAgainst": 428.1,
+              "rank": 3
+            },
+            {
+              "managerId": "MGR-001",
+              "manager": "Andrew Swanson",
+              "team": "Son of a Swan",
+              "wins": 3,
+              "losses": 1,
+              "ties": 0,
+              "pointsFor": 424.08,
+              "pointsAgainst": 382.3,
+              "rank": 4
+            },
+            {
+              "managerId": "MGR-007",
+              "manager": "Ely Ibrahim",
+              "team": "Bi-Polar Boyz",
+              "wins": 2,
+              "losses": 2,
+              "ties": 0,
+              "pointsFor": 507.38,
+              "pointsAgainst": 424.82,
+              "rank": 5
+            },
+            {
+              "managerId": "MGR-008",
+              "manager": "Mike Taylor",
+              "team": "The Trade Federation 🏆🏆",
+              "wins": 2,
+              "losses": 2,
+              "ties": 0,
+              "pointsFor": 470.76,
+              "pointsAgainst": 389.22,
+              "rank": 6
+            },
+            {
+              "managerId": "MGR-011",
+              "manager": "DJ Searcy",
+              "team": "Free R Kelly",
+              "wins": 2,
+              "losses": 2,
+              "ties": 0,
+              "pointsFor": 330.2,
+              "pointsAgainst": 416.5,
+              "rank": 7
+            },
+            {
+              "managerId": "MGR-012",
+              "manager": "Craig Lyons",
+              "team": "Run CMC",
+              "wins": 1,
+              "losses": 3,
+              "ties": 0,
+              "pointsFor": 435.58,
+              "pointsAgainst": 541.88,
+              "rank": 8
+            },
+            {
+              "managerId": "MGR-003",
+              "manager": "Henry Omehe",
+              "team": "The Hurts Locker",
+              "wins": 1,
+              "losses": 3,
+              "ties": 0,
+              "pointsFor": 430.32,
+              "pointsAgainst": 465.42,
+              "rank": 9
+            },
+            {
+              "managerId": "MGR-005",
+              "manager": "Aaron Blank",
+              "team": "Pukakke",
+              "wins": 1,
+              "losses": 3,
+              "ties": 0,
+              "pointsFor": 404.36,
+              "pointsAgainst": 478.52,
+              "rank": 10
+            },
+            {
+              "managerId": "MGR-010",
+              "manager": "Bryan Norman",
+              "team": "The Struggle is Real",
+              "wins": 1,
+              "losses": 3,
+              "ties": 0,
+              "pointsFor": 403.94,
+              "pointsAgainst": 454.3,
+              "rank": 11
+            },
+            {
+              "managerId": "MGR-004",
+              "manager": "Rhea Nelson",
+              "team": "Catalina Wine Mixer",
+              "wins": 1,
+              "losses": 3,
+              "ties": 0,
+              "pointsFor": 389.18,
+              "pointsAgainst": 508.18,
+              "rank": 12
+            }
+          ],
+          "mean": 110.1683,
+          "sd": 25.1008
+        },
+        {
+          "throughWeek": 5,
+          "teams": [
+            {
+              "managerId": "MGR-002",
+              "manager": "Ryan Nelson",
+              "team": "400 DEGREEZ",
+              "wins": 4,
+              "losses": 1,
+              "ties": 0,
+              "pointsFor": 613.08,
+              "pointsAgainst": 490.3,
+              "rank": 1
+            },
+            {
+              "managerId": "MGR-006",
+              "manager": "Aniwar Ibrahim",
+              "team": "W's in spite of Marv",
+              "wins": 4,
+              "losses": 1,
+              "ties": 0,
+              "pointsFor": 595.0,
+              "pointsAgainst": 530.1,
+              "rank": 2
+            },
+            {
+              "managerId": "MGR-001",
+              "manager": "Andrew Swanson",
+              "team": "Son of a Swan",
+              "wins": 4,
+              "losses": 1,
+              "ties": 0,
+              "pointsFor": 556.88,
+              "pointsAgainst": 458.44,
+              "rank": 3
+            },
+            {
+              "managerId": "MGR-009",
+              "manager": "Terrance Green",
+              "team": "GreenMamba",
+              "wins": 3,
+              "losses": 2,
+              "ties": 0,
+              "pointsFor": 629.7,
+              "pointsAgainst": 589.86,
+              "rank": 4
+            },
+            {
+              "managerId": "MGR-008",
+              "manager": "Mike Taylor",
+              "team": "The Trade Federation 🏆🏆",
+              "wins": 2,
+              "losses": 3,
+              "ties": 0,
+              "pointsFor": 601.4,
+              "pointsAgainst": 534.28,
+              "rank": 5
+            },
+            {
+              "managerId": "MGR-007",
+              "manager": "Ely Ibrahim",
+              "team": "Bi-Polar Boyz",
+              "wins": 2,
+              "losses": 3,
+              "ties": 0,
+              "pointsFor": 597.14,
+              "pointsAgainst": 527.52,
+              "rank": 6
+            },
+            {
+              "managerId": "MGR-010",
+              "manager": "Bryan Norman",
+              "team": "The Struggle is Real",
+              "wins": 2,
+              "losses": 3,
+              "ties": 0,
+              "pointsFor": 549.0,
+              "pointsAgainst": 584.94,
+              "rank": 7
+            },
+            {
+              "managerId": "MGR-004",
+              "manager": "Rhea Nelson",
+              "team": "Catalina Wine Mixer",
+              "wins": 2,
+              "losses": 3,
+              "ties": 0,
+              "pointsFor": 544.94,
+              "pointsAgainst": 626.12,
+              "rank": 8
+            },
+            {
+              "managerId": "MGR-005",
+              "manager": "Aaron Blank",
+              "team": "Pukakke",
+              "wins": 2,
+              "losses": 3,
+              "ties": 0,
+              "pointsFor": 541.76,
+              "pointsAgainst": 589.56,
+              "rank": 9
+            },
+            {
+              "managerId": "MGR-003",
+              "manager": "Henry Omehe",
+              "team": "The Hurts Locker",
+              "wins": 2,
+              "losses": 3,
+              "ties": 0,
+              "pointsFor": 533.02,
+              "pointsAgainst": 555.18,
+              "rank": 10
+            },
+            {
+              "managerId": "MGR-011",
+              "manager": "DJ Searcy",
+              "team": "Free R Kelly",
+              "wins": 2,
+              "losses": 3,
+              "ties": 0,
+              "pointsFor": 406.34,
+              "pointsAgainst": 549.3,
+              "rank": 11
+            },
+            {
+              "managerId": "MGR-012",
+              "manager": "Craig Lyons",
+              "team": "Run CMC",
+              "wins": 1,
+              "losses": 4,
+              "ties": 0,
+              "pointsFor": 546.62,
+              "pointsAgainst": 679.28,
+              "rank": 12
+            }
+          ],
+          "mean": 111.9147,
+          "sd": 24.8362
+        },
+        {
+          "throughWeek": 6,
+          "teams": [
+            {
+              "managerId": "MGR-002",
+              "manager": "Ryan Nelson",
+              "team": "400 DEGREEZ",
+              "wins": 5,
+              "losses": 1,
+              "ties": 0,
+              "pointsFor": 732.24,
+              "pointsAgainst": 575.1,
+              "rank": 1
+            },
+            {
+              "managerId": "MGR-006",
+              "manager": "Aniwar Ibrahim",
+              "team": "W's in spite of Marv",
+              "wins": 5,
+              "losses": 1,
+              "ties": 0,
+              "pointsFor": 708.26,
+              "pointsAgainst": 600.22,
+              "rank": 2
+            },
+            {
+              "managerId": "MGR-001",
+              "manager": "Andrew Swanson",
+              "team": "Son of a Swan",
+              "wins": 4,
+              "losses": 2,
+              "ties": 0,
+              "pointsFor": 636.92,
+              "pointsAgainst": 548.84,
+              "rank": 3
+            },
+            {
+              "managerId": "MGR-008",
+              "manager": "Mike Taylor",
+              "team": "The Trade Federation 🏆🏆",
+              "wins": 3,
+              "losses": 3,
+              "ties": 0,
+              "pointsFor": 737.14,
+              "pointsAgainst": 652.22,
+              "rank": 4
+            },
+            {
+              "managerId": "MGR-009",
+              "manager": "Terrance Green",
+              "team": "GreenMamba",
+              "wins": 3,
+              "losses": 3,
+              "ties": 0,
+              "pointsFor": 705.08,
+              "pointsAgainst": 698.16,
+              "rank": 5
+            },
+            {
+              "managerId": "MGR-003",
+              "manager": "Henry Omehe",
+              "team": "The Hurts Locker",
+              "wins": 3,
+              "losses": 3,
+              "ties": 0,
+              "pointsFor": 641.32,
+              "pointsAgainst": 630.56,
+              "rank": 6
+            },
+            {
+              "managerId": "MGR-010",
+              "manager": "Bryan Norman",
+              "team": "The Struggle is Real",
+              "wins": 3,
+              "losses": 3,
+              "ties": 0,
+              "pointsFor": 639.4,
+              "pointsAgainst": 664.98,
+              "rank": 7
+            },
+            {
+              "managerId": "MGR-011",
+              "manager": "DJ Searcy",
+              "team": "Free R Kelly",
+              "wins": 3,
+              "losses": 3,
+              "ties": 0,
+              "pointsFor": 500.02,
+              "pointsAgainst": 642.48,
+              "rank": 8
+            },
+            {
+              "managerId": "MGR-007",
+              "manager": "Ely Ibrahim",
+              "team": "Bi-Polar Boyz",
+              "wins": 2,
+              "losses": 4,
+              "ties": 0,
+              "pointsFor": 667.26,
+              "pointsAgainst": 640.78,
+              "rank": 9
+            },
+            {
+              "managerId": "MGR-004",
+              "manager": "Rhea Nelson",
+              "team": "Catalina Wine Mixer",
+              "wins": 2,
+              "losses": 4,
+              "ties": 0,
+              "pointsFor": 662.88,
+              "pointsAgainst": 761.86,
+              "rank": 10
+            },
+            {
+              "managerId": "MGR-005",
+              "manager": "Aaron Blank",
+              "team": "Pukakke",
+              "wins": 2,
+              "losses": 4,
+              "ties": 0,
+              "pointsFor": 626.56,
+              "pointsAgainst": 708.72,
+              "rank": 11
+            },
+            {
+              "managerId": "MGR-012",
+              "manager": "Craig Lyons",
+              "team": "Run CMC",
+              "wins": 1,
+              "losses": 5,
+              "ties": 0,
+              "pointsFor": 639.8,
+              "pointsAgainst": 772.96,
+              "rank": 12
+            }
+          ],
+          "mean": 109.6789,
+          "sd": 24.519
+        },
+        {
+          "throughWeek": 7,
+          "teams": [
+            {
+              "managerId": "MGR-002",
+              "manager": "Ryan Nelson",
+              "team": "400 DEGREEZ",
+              "wins": 6,
+              "losses": 1,
+              "ties": 0,
+              "pointsFor": 854.92,
+              "pointsAgainst": 677.12,
+              "rank": 1
+            },
+            {
+              "managerId": "MGR-006",
+              "manager": "Aniwar Ibrahim",
+              "team": "W's in spite of Marv",
+              "wins": 5,
+              "losses": 2,
+              "ties": 0,
+              "pointsFor": 811.68,
+              "pointsAgainst": 713.94,
+              "rank": 2
+            },
+            {
+              "managerId": "MGR-001",
+              "manager": "Andrew Swanson",
+              "team": "Son of a Swan",
+              "wins": 5,
+              "losses": 2,
+              "ties": 0,
+              "pointsFor": 779.94,
+              "pointsAgainst": 643.28,
+              "rank": 3
+            },
+            {
+              "managerId": "MGR-008",
+              "manager": "Mike Taylor",
+              "team": "The Trade Federation 🏆🏆",
+              "wins": 4,
+              "losses": 3,
+              "ties": 0,
+              "pointsFor": 836.42,
+              "pointsAgainst": 749.98,
+              "rank": 4
+            },
+            {
+              "managerId": "MGR-009",
+              "manager": "Terrance Green",
+              "team": "GreenMamba",
+              "wins": 4,
+              "losses": 3,
+              "ties": 0,
+              "pointsFor": 818.8,
+              "pointsAgainst": 801.58,
+              "rank": 5
+            },
+            {
+              "managerId": "MGR-010",
+              "manager": "Bryan Norman",
+              "team": "The Struggle is Real",
+              "wins": 4,
+              "losses": 3,
+              "ties": 0,
+              "pointsFor": 732.4,
+              "pointsAgainst": 740.8,
+              "rank": 6
+            },
+            {
+              "managerId": "MGR-005",
+              "manager": "Aaron Blank",
+              "team": "Pukakke",
+              "wins": 3,
+              "losses": 4,
+              "ties": 0,
+              "pointsFor": 748.66,
+              "pointsAgainst": 820.02,
+              "rank": 7
+            },
+            {
+              "managerId": "MGR-003",
+              "manager": "Henry Omehe",
+              "team": "The Hurts Locker",
+              "wins": 3,
+              "losses": 4,
+              "ties": 0,
+              "pointsFor": 739.08,
+              "pointsAgainst": 729.84,
+              "rank": 8
+            },
+            {
+              "managerId": "MGR-011",
+              "manager": "DJ Searcy",
+              "team": "Free R Kelly",
+              "wins": 3,
+              "losses": 4,
+              "ties": 0,
+              "pointsFor": 611.32,
+              "pointsAgainst": 764.58,
+              "rank": 9
+            },
+            {
+              "managerId": "MGR-007",
+              "manager": "Ely Ibrahim",
+              "team": "Bi-Polar Boyz",
+              "wins": 2,
+              "losses": 5,
+              "ties": 0,
+              "pointsFor": 769.28,
+              "pointsAgainst": 763.46,
+              "rank": 10
+            },
+            {
+              "managerId": "MGR-004",
+              "manager": "Rhea Nelson",
+              "team": "Catalina Wine Mixer",
+              "wins": 2,
+              "losses": 5,
+              "ties": 0,
+              "pointsFor": 757.32,
+              "pointsAgainst": 904.88,
+              "rank": 11
+            },
+            {
+              "managerId": "MGR-012",
+              "manager": "Craig Lyons",
+              "team": "Run CMC",
+              "wins": 1,
+              "losses": 6,
+              "ties": 0,
+              "pointsFor": 715.62,
+              "pointsAgainst": 865.96,
+              "rank": 12
+            }
+          ],
+          "mean": 109.2314,
+          "sd": 23.574
+        },
+        {
+          "throughWeek": 8,
+          "teams": [
+            {
+              "managerId": "MGR-002",
+              "manager": "Ryan Nelson",
+              "team": "400 DEGREEZ",
+              "wins": 7,
+              "losses": 1,
+              "ties": 0,
+              "pointsFor": 1009.1,
+              "pointsAgainst": 766.46,
+              "rank": 1
+            },
+            {
+              "managerId": "MGR-006",
+              "manager": "Aniwar Ibrahim",
+              "team": "W's in spite of Marv",
+              "wins": 6,
+              "losses": 2,
+              "ties": 0,
+              "pointsFor": 932.54,
+              "pointsAgainst": 834.44,
+              "rank": 2
+            },
+            {
+              "managerId": "MGR-001",
+              "manager": "Andrew Swanson",
+              "team": "Son of a Swan",
+              "wins": 6,
+              "losses": 2,
+              "ties": 0,
+              "pointsFor": 855.52,
+              "pointsAgainst": 715.88,
+              "rank": 3
+            },
+            {
+              "managerId": "MGR-010",
+              "manager": "Bryan Norman",
+              "team": "The Struggle is Real",
+              "wins": 5,
+              "losses": 3,
+              "ties": 0,
+              "pointsFor": 839.88,
+              "pointsAgainst": 832.1,
+              "rank": 4
+            },
+            {
+              "managerId": "MGR-008",
+              "manager": "Mike Taylor",
+              "team": "The Trade Federation 🏆🏆",
+              "wins": 4,
+              "losses": 4,
+              "ties": 0,
+              "pointsFor": 956.92,
+              "pointsAgainst": 870.84,
+              "rank": 5
+            },
+            {
+              "managerId": "MGR-009",
+              "manager": "Terrance Green",
+              "team": "GreenMamba",
+              "wins": 4,
+              "losses": 4,
+              "ties": 0,
+              "pointsFor": 908.14,
+              "pointsAgainst": 955.76,
+              "rank": 6
+            },
+            {
+              "managerId": "MGR-005",
+              "manager": "Aaron Blank",
+              "team": "Pukakke",
+              "wins": 4,
+              "losses": 4,
+              "ties": 0,
+              "pointsFor": 864.92,
+              "pointsAgainst": 919.22,
+              "rank": 7
+            },
+            {
+              "managerId": "MGR-004",
+              "manager": "Rhea Nelson",
+              "team": "Catalina Wine Mixer",
+              "wins": 3,
+              "losses": 5,
+              "ties": 0,
+              "pointsFor": 882.48,
+              "pointsAgainst": 1017.42,
+              "rank": 8
+            },
+            {
+              "managerId": "MGR-003",
+              "manager": "Henry Omehe",
+              "team": "The Hurts Locker",
+              "wins": 3,
+              "losses": 5,
+              "ties": 0,
+              "pointsFor": 811.68,
+              "pointsAgainst": 805.42,
+              "rank": 9
+            },
+            {
+              "managerId": "MGR-011",
+              "manager": "DJ Searcy",
+              "team": "Free R Kelly",
+              "wins": 3,
+              "losses": 5,
+              "ties": 0,
+              "pointsFor": 702.62,
+              "pointsAgainst": 872.06,
+              "rank": 10
+            },
+            {
+              "managerId": "MGR-007",
+              "manager": "Ely Ibrahim",
+              "team": "Bi-Polar Boyz",
+              "wins": 2,
+              "losses": 6,
+              "ties": 0,
+              "pointsFor": 868.48,
+              "pointsAgainst": 879.72,
+              "rank": 11
+            },
+            {
+              "managerId": "MGR-012",
+              "manager": "Craig Lyons",
+              "team": "Run CMC",
+              "wins": 1,
+              "losses": 7,
+              "ties": 0,
+              "pointsFor": 828.16,
+              "pointsAgainst": 991.12,
+              "rank": 12
+            }
+          ],
+          "mean": 108.9629,
+          "sd": 23.3983
+        },
+        {
+          "throughWeek": 9,
+          "teams": [
+            {
+              "managerId": "MGR-002",
+              "manager": "Ryan Nelson",
+              "team": "400 DEGREEZ",
+              "wins": 8,
+              "losses": 1,
+              "ties": 0,
+              "pointsFor": 1139.34,
+              "pointsAgainst": 885.04,
+              "rank": 1
+            },
+            {
+              "managerId": "MGR-006",
+              "manager": "Aniwar Ibrahim",
+              "team": "W's in spite of Marv",
+              "wins": 7,
+              "losses": 2,
+              "ties": 0,
+              "pointsFor": 1042.42,
+              "pointsAgainst": 910.9,
+              "rank": 2
+            },
+            {
+              "managerId": "MGR-001",
+              "manager": "Andrew Swanson",
+              "team": "Son of a Swan",
+              "wins": 6,
+              "losses": 3,
+              "ties": 0,
+              "pointsFor": 931.98,
+              "pointsAgainst": 825.76,
+              "rank": 3
+            },
+            {
+              "managerId": "MGR-009",
+              "manager": "Terrance Green",
+              "team": "GreenMamba",
+              "wins": 5,
+              "losses": 4,
+              "ties": 0,
+              "pointsFor": 998.94,
+              "pointsAgainst": 1034.16,
+              "rank": 4
+            },
+            {
+              "managerId": "MGR-005",
+              "manager": "Aaron Blank",
+              "team": "Pukakke",
+              "wins": 5,
+              "losses": 4,
+              "ties": 0,
+              "pointsFor": 990.78,
+              "pointsAgainst": 1034.78,
+              "rank": 5
+            },
+            {
+              "managerId": "MGR-010",
+              "manager": "Bryan Norman",
+              "team": "The Struggle is Real",
+              "wins": 5,
+              "losses": 4,
+              "ties": 0,
+              "pointsFor": 955.44,
+              "pointsAgainst": 957.96,
+              "rank": 6
+            },
+            {
+              "managerId": "MGR-008",
+              "manager": "Mike Taylor",
+              "team": "The Trade Federation 🏆🏆",
+              "wins": 4,
+              "losses": 5,
+              "ties": 0,
+              "pointsFor": 1075.5,
+              "pointsAgainst": 1001.08,
+              "rank": 7
+            },
+            {
+              "managerId": "MGR-004",
+              "manager": "Rhea Nelson",
+              "team": "Catalina Wine Mixer",
+              "wins": 4,
+              "losses": 5,
+              "ties": 0,
+              "pointsFor": 1006.56,
+              "pointsAgainst": 1109.72,
+              "rank": 8
+            },
+            {
+              "managerId": "MGR-003",
+              "manager": "Henry Omehe",
+              "team": "The Hurts Locker",
+              "wins": 3,
+              "losses": 6,
+              "ties": 0,
+              "pointsFor": 884.7,
+              "pointsAgainst": 916.1,
+              "rank": 9
+            },
+            {
+              "managerId": "MGR-011",
+              "manager": "DJ Searcy",
+              "team": "Free R Kelly",
+              "wins": 3,
+              "losses": 6,
+              "ties": 0,
+              "pointsFor": 794.92,
+              "pointsAgainst": 996.14,
+              "rank": 10
+            },
+            {
+              "managerId": "MGR-007",
+              "manager": "Ely Ibrahim",
+              "team": "Bi-Polar Boyz",
+              "wins": 2,
+              "losses": 7,
+              "ties": 0,
+              "pointsFor": 946.88,
+              "pointsAgainst": 970.52,
+              "rank": 11
+            },
+            {
+              "managerId": "MGR-012",
+              "manager": "Craig Lyons",
+              "team": "Run CMC",
+              "wins": 2,
+              "losses": 7,
+              "ties": 0,
+              "pointsFor": 938.84,
+              "pointsAgainst": 1064.14,
+              "rank": 12
+            }
+          ],
+          "mean": 108.3917,
+          "sd": 23.0748
+        },
+        {
+          "throughWeek": 10,
+          "teams": [
+            {
+              "managerId": "MGR-002",
+              "manager": "Ryan Nelson",
+              "team": "400 DEGREEZ",
+              "wins": 9,
+              "losses": 1,
+              "ties": 0,
+              "pointsFor": 1272.1,
+              "pointsAgainst": 973.04,
+              "rank": 1
+            },
+            {
+              "managerId": "MGR-006",
+              "manager": "Aniwar Ibrahim",
+              "team": "W's in spite of Marv",
+              "wins": 8,
+              "losses": 2,
+              "ties": 0,
+              "pointsFor": 1158.58,
+              "pointsAgainst": 1013.82,
+              "rank": 2
+            },
+            {
+              "managerId": "MGR-009",
+              "manager": "Terrance Green",
+              "team": "GreenMamba",
+              "wins": 6,
+              "losses": 4,
+              "ties": 0,
+              "pointsFor": 1106.76,
+              "pointsAgainst": 1134.6,
+              "rank": 3
+            },
+            {
+              "managerId": "MGR-010",
+              "manager": "Bryan Norman",
+              "team": "The Struggle is Real",
+              "wins": 6,
+              "losses": 4,
+              "ties": 0,
+              "pointsFor": 1105.5,
+              "pointsAgainst": 1054.88,
+              "rank": 4
+            },
+            {
+              "managerId": "MGR-001",
+              "manager": "Andrew Swanson",
+              "team": "Son of a Swan",
+              "wins": 6,
+              "losses": 4,
+              "ties": 0,
+              "pointsFor": 1019.98,
+              "pointsAgainst": 958.52,
+              "rank": 5
+            },
+            {
+              "managerId": "MGR-008",
+              "manager": "Mike Taylor",
+              "team": "The Trade Federation 🏆🏆",
+              "wins": 5,
+              "losses": 5,
+              "ties": 0,
+              "pointsFor": 1235.88,
+              "pointsAgainst": 1072.68,
+              "rank": 6
+            },
+            {
+              "managerId": "MGR-005",
+              "manager": "Aaron Blank",
+              "team": "Pukakke",
+              "wins": 5,
+              "losses": 5,
+              "ties": 0,
+              "pointsFor": 1091.22,
+              "pointsAgainst": 1142.6,
+              "rank": 7
+            },
+            {
+              "managerId": "MGR-004",
+              "manager": "Rhea Nelson",
+              "team": "Catalina Wine Mixer",
+              "wins": 4,
+              "losses": 6,
+              "ties": 0,
+              "pointsFor": 1103.48,
+              "pointsAgainst": 1259.78,
+              "rank": 8
+            },
+            {
+              "managerId": "MGR-011",
+              "manager": "DJ Searcy",
+              "team": "Free R Kelly",
+              "wins": 4,
+              "losses": 6,
+              "ties": 0,
+              "pointsFor": 955.74,
+              "pointsAgainst": 1083.36,
+              "rank": 9
+            },
+            {
+              "managerId": "MGR-003",
+              "manager": "Henry Omehe",
+              "team": "The Hurts Locker",
+              "wins": 3,
+              "losses": 7,
+              "ties": 0,
+              "pointsFor": 971.92,
+              "pointsAgainst": 1076.92,
+              "rank": 10
+            },
+            {
+              "managerId": "MGR-012",
+              "manager": "Craig Lyons",
+              "team": "Run CMC",
+              "wins": 2,
+              "losses": 8,
+              "ties": 0,
+              "pointsFor": 1041.76,
+              "pointsAgainst": 1180.3,
+              "rank": 11
+            },
+            {
+              "managerId": "MGR-007",
+              "manager": "Ely Ibrahim",
+              "team": "Bi-Polar Boyz",
+              "wins": 2,
+              "losses": 8,
+              "ties": 0,
+              "pointsFor": 1018.48,
+              "pointsAgainst": 1130.9,
+              "rank": 12
+            }
+          ],
+          "mean": 109.0117,
+          "sd": 23.7654
+        },
+        {
+          "throughWeek": 11,
+          "teams": [
+            {
+              "managerId": "MGR-002",
+              "manager": "Ryan Nelson",
+              "team": "400 DEGREEZ",
+              "wins": 10,
+              "losses": 1,
+              "ties": 0,
+              "pointsFor": 1385.5,
+              "pointsAgainst": 1070.8,
+              "rank": 1
+            },
+            {
+              "managerId": "MGR-006",
+              "manager": "Aniwar Ibrahim",
+              "team": "W's in spite of Marv",
+              "wins": 8,
+              "losses": 3,
+              "ties": 0,
+              "pointsFor": 1241.28,
+              "pointsAgainst": 1132.92,
+              "rank": 2
+            },
+            {
+              "managerId": "MGR-010",
+              "manager": "Bryan Norman",
+              "team": "The Struggle is Real",
+              "wins": 7,
+              "losses": 4,
+              "ties": 0,
+              "pointsFor": 1225.66,
+              "pointsAgainst": 1144.56,
+              "rank": 3
+            },
+            {
+              "managerId": "MGR-009",
+              "manager": "Terrance Green",
+              "team": "GreenMamba",
+              "wins": 7,
+              "losses": 4,
+              "ties": 0,
+              "pointsFor": 1204.86,
+              "pointsAgainst": 1219.64,
+              "rank": 4
+            },
+            {
+              "managerId": "MGR-001",
+              "manager": "Andrew Swanson",
+              "team": "Son of a Swan",
+              "wins": 7,
+              "losses": 4,
+              "ties": 0,
+              "pointsFor": 1149.32,
+              "pointsAgainst": 1050.26,
+              "rank": 5
+            },
+            {
+              "managerId": "MGR-008",
+              "manager": "Mike Taylor",
+              "team": "The Trade Federation 🏆🏆",
+              "wins": 5,
+              "losses": 6,
+              "ties": 0,
+              "pointsFor": 1320.92,
+              "pointsAgainst": 1170.78,
+              "rank": 6
+            },
+            {
+              "managerId": "MGR-004",
+              "manager": "Rhea Nelson",
+              "team": "Catalina Wine Mixer",
+              "wins": 5,
+              "losses": 6,
+              "ties": 0,
+              "pointsFor": 1201.8,
+              "pointsAgainst": 1351.84,
+              "rank": 7
+            },
+            {
+              "managerId": "MGR-005",
+              "manager": "Aaron Blank",
+              "team": "Pukakke",
+              "wins": 5,
+              "losses": 6,
+              "ties": 0,
+              "pointsFor": 1183.28,
+              "pointsAgainst": 1240.92,
+              "rank": 8
+            },
+            {
+              "managerId": "MGR-011",
+              "manager": "DJ Searcy",
+              "team": "Free R Kelly",
+              "wins": 5,
+              "losses": 6,
+              "ties": 0,
+              "pointsFor": 1074.84,
+              "pointsAgainst": 1166.06,
+              "rank": 9
+            },
+            {
+              "managerId": "MGR-003",
+              "manager": "Henry Omehe",
+              "team": "The Hurts Locker",
+              "wins": 3,
+              "losses": 8,
+              "ties": 0,
+              "pointsFor": 1061.6,
+              "pointsAgainst": 1197.08,
+              "rank": 10
+            },
+            {
+              "managerId": "MGR-012",
+              "manager": "Craig Lyons",
+              "team": "Run CMC",
+              "wins": 2,
+              "losses": 9,
+              "ties": 0,
+              "pointsFor": 1139.52,
+              "pointsAgainst": 1293.7,
+              "rank": 11
+            },
+            {
+              "managerId": "MGR-007",
+              "manager": "Ely Ibrahim",
+              "team": "Bi-Polar Boyz",
+              "wins": 2,
+              "losses": 9,
+              "ties": 0,
+              "pointsFor": 1110.22,
+              "pointsAgainst": 1260.24,
+              "rank": 12
+            }
+          ],
+          "mean": 108.3242,
+          "sd": 23.1808
+        },
+        {
+          "throughWeek": 12,
+          "teams": [
+            {
+              "managerId": "MGR-002",
+              "manager": "Ryan Nelson",
+              "team": "400 DEGREEZ",
+              "wins": 11,
+              "losses": 1,
+              "ties": 0,
+              "pointsFor": 1495.64,
+              "pointsAgainst": 1157.74,
+              "rank": 1
+            },
+            {
+              "managerId": "MGR-006",
+              "manager": "Aniwar Ibrahim",
+              "team": "W's in spite of Marv",
+              "wins": 8,
+              "losses": 4,
+              "ties": 0,
+              "pointsFor": 1346.4,
+              "pointsAgainst": 1243.02,
+              "rank": 2
+            },
+            {
+              "managerId": "MGR-010",
+              "manager": "Bryan Norman",
+              "team": "The Struggle is Real",
+              "wins": 8,
+              "losses": 4,
+              "ties": 0,
+              "pointsFor": 1335.76,
+              "pointsAgainst": 1249.68,
+              "rank": 3
+            },
+            {
+              "managerId": "MGR-001",
+              "manager": "Andrew Swanson",
+              "team": "Son of a Swan",
+              "wins": 8,
+              "losses": 4,
+              "ties": 0,
+              "pointsFor": 1279.82,
+              "pointsAgainst": 1168.98,
+              "rank": 4
+            },
+            {
+              "managerId": "MGR-009",
+              "manager": "Terrance Green",
+              "team": "GreenMamba",
+              "wins": 7,
+              "losses": 5,
+              "ties": 0,
+              "pointsFor": 1323.58,
+              "pointsAgainst": 1350.14,
+              "rank": 5
+            },
+            {
+              "managerId": "MGR-005",
+              "manager": "Aaron Blank",
+              "team": "Pukakke",
+              "wins": 6,
+              "losses": 6,
+              "ties": 0,
+              "pointsFor": 1281.02,
+              "pointsAgainst": 1317.64,
+              "rank": 6
+            },
+            {
+              "managerId": "MGR-008",
+              "manager": "Mike Taylor",
+              "team": "The Trade Federation 🏆🏆",
+              "wins": 5,
+              "losses": 7,
+              "ties": 0,
+              "pointsFor": 1397.64,
+              "pointsAgainst": 1268.52,
+              "rank": 7
+            },
+            {
+              "managerId": "MGR-004",
+              "manager": "Rhea Nelson",
+              "team": "Catalina Wine Mixer",
+              "wins": 5,
+              "losses": 7,
+              "ties": 0,
+              "pointsFor": 1321.12,
+              "pointsAgainst": 1512.66,
+              "rank": 8
+            },
+            {
+              "managerId": "MGR-011",
+              "manager": "DJ Searcy",
+              "team": "Free R Kelly",
+              "wins": 5,
+              "losses": 7,
+              "ties": 0,
+              "pointsFor": 1161.78,
+              "pointsAgainst": 1276.2,
+              "rank": 9
+            },
+            {
+              "managerId": "MGR-003",
+              "manager": "Henry Omehe",
+              "team": "The Hurts Locker",
+              "wins": 4,
+              "losses": 8,
+              "ties": 0,
+              "pointsFor": 1222.42,
+              "pointsAgainst": 1316.4,
+              "rank": 10
+            },
+            {
+              "managerId": "MGR-007",
+              "manager": "Ely Ibrahim",
+              "team": "Bi-Polar Boyz",
+              "wins": 3,
+              "losses": 9,
+              "ties": 0,
+              "pointsFor": 1203.42,
+              "pointsAgainst": 1352.4,
+              "rank": 11
+            },
+            {
+              "managerId": "MGR-012",
+              "manager": "Craig Lyons",
+              "team": "Run CMC",
+              "wins": 2,
+              "losses": 10,
+              "ties": 0,
+              "pointsFor": 1231.68,
+              "pointsAgainst": 1386.9,
+              "rank": 12
+            }
+          ],
+          "mean": 108.3353,
+          "sd": 23.0452
+        },
+        {
+          "throughWeek": 13,
+          "teams": [
+            {
+              "managerId": "MGR-002",
+              "manager": "Ryan Nelson",
+              "team": "400 DEGREEZ",
+              "wins": 11,
+              "losses": 2,
+              "ties": 0,
+              "pointsFor": 1565.18,
+              "pointsAgainst": 1258.64,
+              "rank": 1
+            },
+            {
+              "managerId": "MGR-010",
+              "manager": "Bryan Norman",
+              "team": "The Struggle is Real",
+              "wins": 9,
+              "losses": 4,
+              "ties": 0,
+              "pointsFor": 1436.66,
+              "pointsAgainst": 1319.22,
+              "rank": 2
+            },
+            {
+              "managerId": "MGR-006",
+              "manager": "Aniwar Ibrahim",
+              "team": "W's in spite of Marv",
+              "wins": 8,
+              "losses": 5,
+              "ties": 0,
+              "pointsFor": 1441.22,
+              "pointsAgainst": 1356.98,
+              "rank": 3
+            },
+            {
+              "managerId": "MGR-001",
+              "manager": "Andrew Swanson",
+              "team": "Son of a Swan",
+              "wins": 8,
+              "losses": 5,
+              "ties": 0,
+              "pointsFor": 1364.08,
+              "pointsAgainst": 1265.94,
+              "rank": 4
+            },
+            {
+              "managerId": "MGR-009",
+              "manager": "Terrance Green",
+              "team": "GreenMamba",
+              "wins": 7,
+              "losses": 6,
+              "ties": 0,
+              "pointsFor": 1414.9,
+              "pointsAgainst": 1467.84,
+              "rank": 5
+            },
+            {
+              "managerId": "MGR-005",
+              "manager": "Aaron Blank",
+              "team": "Pukakke",
+              "wins": 7,
+              "losses": 6,
+              "ties": 0,
+              "pointsFor": 1400.7,
+              "pointsAgainst": 1435.8,
+              "rank": 6
+            },
+            {
+              "managerId": "MGR-008",
+              "manager": "Mike Taylor",
+              "team": "The Trade Federation 🏆🏆",
+              "wins": 6,
+              "losses": 7,
+              "ties": 0,
+              "pointsFor": 1494.6,
+              "pointsAgainst": 1352.78,
+              "rank": 7
+            },
+            {
+              "managerId": "MGR-004",
+              "manager": "Rhea Nelson",
+              "team": "Catalina Wine Mixer",
+              "wins": 6,
+              "losses": 7,
+              "ties": 0,
+              "pointsFor": 1435.08,
+              "pointsAgainst": 1607.48,
+              "rank": 8
+            },
+            {
+              "managerId": "MGR-011",
+              "manager": "DJ Searcy",
+              "team": "Free R Kelly",
+              "wins": 5,
+              "losses": 8,
+              "ties": 0,
+              "pointsFor": 1231.2,
+              "pointsAgainst": 1397.28,
+              "rank": 9
+            },
+            {
+              "managerId": "MGR-003",
+              "manager": "Henry Omehe",
+              "team": "The Hurts Locker",
+              "wins": 4,
+              "losses": 9,
+              "ties": 0,
+              "pointsFor": 1340.58,
+              "pointsAgainst": 1436.08,
+              "rank": 10
+            },
+            {
+              "managerId": "MGR-007",
+              "manager": "Ely Ibrahim",
+              "team": "Bi-Polar Boyz",
+              "wins": 4,
+              "losses": 9,
+              "ties": 0,
+              "pointsFor": 1324.5,
+              "pointsAgainst": 1421.82,
+              "rank": 11
+            },
+            {
+              "managerId": "MGR-012",
+              "manager": "Craig Lyons",
+              "team": "Run CMC",
+              "wins": 3,
+              "losses": 10,
+              "ties": 0,
+              "pointsFor": 1349.38,
+              "pointsAgainst": 1478.22,
+              "rank": 12
+            }
+          ],
+          "mean": 107.68,
+          "sd": 22.8092
+        }
+      ],
+      "teams": [
+        {
+          "managerId": "MGR-002",
+          "manager": "Ryan Nelson"
+        },
+        {
+          "managerId": "MGR-010",
+          "manager": "Bryan Norman"
+        },
+        {
+          "managerId": "MGR-006",
+          "manager": "Aniwar Ibrahim"
+        },
+        {
+          "managerId": "MGR-001",
+          "manager": "Andrew Swanson"
+        },
+        {
+          "managerId": "MGR-009",
+          "manager": "Terrance Green"
+        },
+        {
+          "managerId": "MGR-005",
+          "manager": "Aaron Blank"
+        },
+        {
+          "managerId": "MGR-008",
+          "manager": "Mike Taylor"
+        },
+        {
+          "managerId": "MGR-004",
+          "manager": "Rhea Nelson"
+        },
+        {
+          "managerId": "MGR-011",
+          "manager": "DJ Searcy"
+        },
+        {
+          "managerId": "MGR-003",
+          "manager": "Henry Omehe"
+        },
+        {
+          "managerId": "MGR-007",
+          "manager": "Ely Ibrahim"
+        },
+        {
+          "managerId": "MGR-012",
+          "manager": "Craig Lyons"
+        }
+      ]
+    }
+  },
+  "latestSeason": 2026,
+  "sourceUpdatedAt": "2026-12-08 08:53 CST",
+  "liveRefresh": false
+}

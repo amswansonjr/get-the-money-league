@@ -77,7 +77,7 @@
       "playoffPlacesUnclaimed": 2
     },
     "futureGeneration": "For Week 14, derive new conditions from the final Week 13 standings, actual remaining matchups and validated league tiebreakers. Enumerate possible matchup outcomes, handle ties, and label unresolved PF/PA dependencies. Distinguish league-calculated scenarios from supplied Sleeper scenarios.",
-    "status": "DRAFT_FOR_REVIEW_NOT_PUBLISHED",
+    "status": "UPDATED_SCENARIOS_FOR_REVIEW",
     "week14Paths": {
       "title": "Two Places. Four Contenders. One Week.",
       "timing": "Entering Week 14; distinct from preceding Week 13 screenshot scenarios",
@@ -106,6 +106,71 @@
       "caveat": "No automatic win-and-help clinch without final PF tiebreak. If both Terrance and Blank avoid a loss, Mike and Rhea are out. Exact PF ties go to higher PA.",
       "banter": "Mike brought the biggest points cushion to the gate. Rhea brought a chance to make her brother explain why his No. 1 seed came with a welcome mat.",
       "method": "81 outcome combinations; unresolved future PF/PA not assumed."
-    }
+    },
+    "calculatorPaths": [
+      {
+        "name": "Terrance",
+        "goal": "Playoff Place",
+        "paths": [
+          "Win against DJ.",
+          "Or Mike and Rhea both lose.",
+          "Other loss-and-help paths depend on finishing ahead of enough seven-win teams on PF. Terrance leads Blank by 14.20 but trails Rhea by 20.18."
+        ]
+      },
+      {
+        "name": "Blank",
+        "goal": "Playoff Place",
+        "paths": [
+          "Win against Swanson.",
+          "Or Mike and Rhea both lose.",
+          "Other loss-and-help paths depend on final PF. Blank trails Terrance by 14.20 and Rhea by 34.38."
+        ]
+      },
+      {
+        "name": "Mike",
+        "goal": "Playoff Place",
+        "paths": [
+          "Win against Craig, plus at least one loss by Terrance or Blank, then finish high enough in the seven-win PF tiebreak.",
+          "If Rhea loses, staying ahead of either losing Terrance (PF lead 79.70) or losing Blank (lead 93.90) is sufficient.",
+          "Mike and Rhea can BOTH qualify if both win, both Terrance/Blank lose, and Mike/Rhea take the two highest final PF totals among those four."
+        ]
+      },
+      {
+        "name": "Rhea",
+        "goal": "Playoff Place",
+        "paths": [
+          "Win against Ryan, plus at least one loss by Terrance or Blank, then finish high enough in the seven-win PF tiebreak.",
+          "If Mike loses, staying ahead of either losing Terrance (PF lead 20.18) or losing Blank (lead 34.38) is sufficient.",
+          "If Mike also wins, Rhea can still qualify. One path: Terrance and Blank both lose and she finishes ahead of both on final PF."
+        ]
+      },
+      {
+        "name": "Bryan",
+        "goal": "Second Playoff Bye",
+        "paths": [
+          "Win against Ely. A tie also secures the bye on record.",
+          "If Bryan loses: losses by both Swanson and Aniwar are sufficient.",
+          "If Swanson loses and Aniwar wins: outscore Aniwar by at least 4.57 this week to pass him on PF.",
+          "If Aniwar loses and Swanson wins: stay ahead of Swanson in final PF (current lead 72.58). Other tied-result paths remain subject to record/PF."
+        ]
+      },
+      {
+        "name": "Aniwar",
+        "goal": "Second Playoff Bye",
+        "paths": [
+          "Win against Henry, Bryan loses, Swanson loses, and stay ahead of Bryan in final PF (current lead 4.56).",
+          "If Swanson also wins, Aniwar must additionally finish ahead of Swanson on final PF (current lead 77.14)."
+        ]
+      },
+      {
+        "name": "Swanson",
+        "goal": "Second Playoff Bye",
+        "paths": [
+          "Win against Blank, Bryan loses, and outscore Bryan by at least 72.59 this week.",
+          "An Aniwar loss is sufficient help. If Aniwar also wins, Swanson must additionally pass Aniwar on final PF (current deficit 77.14; needs at least 77.15 more this week)."
+        ]
+      }
+    ],
+    "calculatorLink": "./playoff-calculator.html"
   }
 }

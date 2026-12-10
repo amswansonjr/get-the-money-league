@@ -10,12 +10,11 @@ async function renderClinchScenarios(season,week){
   add('p','Entering Week 14 · Two Places · Four Contenders').className='eyebrow';
   add('p','Terrance faces DJ; Blank faces Swanson; Mike faces Craig; Rhea faces Ryan. Four teams have clinched. Henry, DJ, Ely and Craig are eliminated.').className='subtext';
   const cards=add('div','');cards.className='cards';
-  for(const [name,person] of [['Mike',d.week14Paths.mike],['Rhea',d.week14Paths.rhea]]){
-   const card=add('article','',cards);card.className='card';add('h3',`${name}: Win and Get Help`,card);
-   add('p',`${person.record} · vs. ${person.opponent} · ${person.pointsFor.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})} Points For`,card);
-   add('p','Must win, need at least one loss by Terrance or Blank, then win the necessary final tiebreak.',card);
-   add('p',name==='Mike'?'PF cushion: 79.70 over Terrance, 93.90 over Blank, 59.52 over Rhea.':'PF cushion: 20.18 over Terrance and 34.38 over Blank; trails Mike by 59.52.',card);
+  for(const card of d.calculatorPaths||[]){
+   const article=add('article','',cards);article.className='card';add('h3',card.name+' · '+card.goal,article);
+   for(const line of card.paths)add('p',line,article);
   }
+  const tool=add('p',''),toolLink=add('a','Open the Playoff Calculator',tool);toolLink.href='./playoff-calculator.html';
   add('p','If only one of Terrance or Blank loses, one place enters the seven-win tiebreak pool. If both lose, both places do. Mike and Rhea must each win to join that pool. If Terrance and Blank both avoid a loss, Mike and Rhea are out.');
   add('p','Final season Points For decide record ties, then higher Points Against if PF is exactly tied. Current PF leads can change. A tie by Terrance or Blank leaves that team ahead of a seven-win team. These are conditional paths, not probabilities.').className='subtext';
   add('p','Mike leads the four contenders in PF; Ryan leads the league. Rhea must outscore Mike by more than 59.52 this week to pass him on PF alone. That is a comparison of their team scores, not either matchup’s winning margin.').className='subtext';

@@ -1,0 +1,2 @@
+importScripts('./playoff-engine.js');
+self.onmessage=({data})=>{try{const result=data.kind==='example'?PlayoffMath.startExplorer(data.input):{...PlayoffMath.simulate(data.input),guarantees:PlayoffMath.guarantees(data.input.teams,data.input.games,data.input.rules,data.input.picks),safeWins:PlayoffMath.safeWins(data.input.teams,data.input.games,data.input.rules.playoffTeams)};self.postMessage({id:data.id,result})}catch(error){self.postMessage({id:data.id,error:error.message})}};

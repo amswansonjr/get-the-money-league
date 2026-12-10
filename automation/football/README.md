@@ -13,3 +13,11 @@ Workbook bytes, collected inputs and outputs stay in the temporary runner worksp
 Free-only guards stop on file/storage limits. No paid runner, storage upgrade or subscription is authorized. Scheduling and publication must be connected and rehearsed separately.
 
 The `website` and `workbook` folders reuse the established local updater/exporter. Header edits and website template hashes preserve reviewed presentation changes; upstream template changes stop preparation for reconciliation. Missing projections produce the updater's explicit warnings rather than invented awards. Postseason processing remains outside this validated regular-season workflow.
+
+## Playoff Calculator
+
+The public `playoff-calculator.html` runs entirely in the browser using saved `playoff-data.json`. Equal Strength and Scoring Form produce model estimates; record guarantees and conservative safe-win targets are separate. Hypothetical picks never update saved data. The Early-Season Explorer models a fictional equal-strength league, not historical success rates or Sleeper projections.
+
+Weekly preparation runs `website/playoff_export.py` after validation, retaining prior seasons and exporting the current league schedule, rules and saved-week standings. Annual setup still needs the new league source and rule review. Divisions, median games, best ball and unsupported playoff sizes stop export for review. No schedule or live refresh is enabled by this tool. Original workbooks are unchanged.
+
+Run `node --test automation/football/tests/playoff-engine.test.cjs` to verify scheduling, record guarantees, hypothetical scoring, PF/higher-PA tiebreaks and alternate league settings.
