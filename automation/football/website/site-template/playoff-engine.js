@@ -37,8 +37,8 @@ function simulate(input){
  return{trials,model,seed,teams:teams.map(t=>({...t,...Object.fromEntries(['playoffs','bye','first'].map(k=>[k,hits[t.managerId][k]/trials])),playoffInterval:interval(hits[t.managerId].playoffs,trials),averageSeed:hits[t.managerId].seedSum/trials}))};
 }
 function guarantees(teams,games,rules,picks={}){
- validate(teams,games,rules);let copy=teams.map(t=>({...t})),open=[];
- for(const g of games){const p=picks[g.key];if(p&&typeof p==='object')outcomes(copy,g,p.a,p.b);else if(p){outcomes(copy,g,p==='A'?1:0,p==='B'?1:0)}else open.push(g)}
+ validate(teams,games,rules);let copy=teams.map(t=>({...t,pointsFor:Math.round(t.pointsFor*100),pointsAgainst:Math.round(t.pointsAgainst*100)})),open=[];
+ for(const g of games){const p=picks[g.key];if(p&&typeof p==='object')outcomes(copy,g,Math.round(p.a*100),Math.round(p.b*100));else if(p){outcomes(copy,g,p==='A'?1:0,p==='B'?1:0)}else open.push(g)}
  const limits=Object.fromEntries(copy.map(t=>[t.managerId,{best:Infinity,worst:0}]));
  if(open.length<=8){
   const visit=(i,list)=>{if(i===open.length){for(const t of list){const above=list.filter(x=>units(x)>units(t)).length,tied=list.filter(x=>units(x)===units(t)).length;limits[t.managerId].best=Math.min(limits[t.managerId].best,above+1);limits[t.managerId].worst=Math.max(limits[t.managerId].worst,above+tied)}return}

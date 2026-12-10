@@ -254,9 +254,8 @@ def prepare(root,fixture=None,no_open=False,saved=False):
         (site/'in-progress.html').write_text('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="./site.css"><script src="./in-progress.js" defer></script><title>Current Week | GET THE $$$$</title></head><body><main><nav class="league-nav"><a href="./">Home</a><a href="./standings.html">Current Standings</a><a href="./recaps.html">Weekly Recaps</a></nav><h1>Current Week</h1><div id="current-week-snapshot"></div></main></body></html>')
         # Public calculator inputs are rebuilt from this same validated snapshot.
         # Preserve prior years; annual setup supplies the new league/season rules.
-        prior_calculator=repo/'playoff-data.json'
-        if prior_calculator.exists():shutil.copy2(prior_calculator,site/'playoff-data.json')
         playoff_export=load_module('weekly_playoff_export',tools/'playoff_export.py')
+        playoff_export.preserve_published(repo,site,base)
         playoff_export.export(raw,site,config['season'])
         manifest={p.relative_to(site).as_posix():sha(p) for p in site.rglob('*') if p.is_file()}
         require(not any(Path(n).suffix=='.xlsx' for n in manifest),'Workbook included in public candidate.')

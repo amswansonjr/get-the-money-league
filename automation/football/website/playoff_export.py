@@ -1,6 +1,13 @@
 """Export public, saved playoff inputs. Never writes the workbook or contacts a service."""
-import json,math,statistics,argparse
+import json,math,statistics,argparse,subprocess
 from pathlib import Path
+def preserve_published(repo,site,commit):
+    """Use the exact fetched revision, even when the checkout still points at an older release."""
+    for name in ('playoff-data.json','recap-clinch-scenarios.json'):
+        result=subprocess.run(['git','-C',str(repo),'show',commit+':'+name],capture_output=True)
+        if result.returncode:raise ValueError('Published playoff history could not be read: '+name)
+        json.loads(result.stdout)  # Reject corrupt history before writing a review candidate.
+        (site/name).write_bytes(result.stdout)
 def export(collected,site,season=None):
     league=json.loads((collected/'league.json').read_text());season=season or int(league['season']);settings=league['settings']
     if settings.get('divisions',0) or settings.get('league_average_match',0) or settings.get('best_ball',0):raise ValueError('Calculator needs reviewed rules for this league format')

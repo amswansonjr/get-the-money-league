@@ -1,5 +1,5 @@
 {
-  "baseCommit": "8d6f5faa2e90232849bf23d190658a34bca0ed05",
+  "baseCommit": "ad257858d3e7e22357d2585027b64794d93dcfa2",
   "sourceHashes": {
     "index.html": "4a94a71a14394e439539e00d23cd8bc7254fdda5ea221e1bdd3cb9bf72c15219",
     "standings.html": "8da1734956316d77511a836a46928bac7450bc874448a5a4918a0c2345d6b893",
@@ -21,7 +21,7 @@
     "playoff-worker.js": "43ab8b7a3ef031f75aff6ac15643063eefdff47560cd9165ec26b1646bb9dd25",
     "recap-clinch-scenarios.js": "35ff8ac167771adae7b0bc4b36827c0e96120a9b799baf975aa322fa6dfcfaf5",
     "in-progress.js": "a2050e304194975cd6edfb6967008887552e213a254a2f244b9cf78e94420671",
-    "playoff-engine.js": "9fe0907b4295c3b2e1b7a2a0d3599f6a8f758bf697b3851453de79f536aadef3",
+    "playoff-engine.js": "09a235a79762a238b3912bc3417f524febdf3e6fadabb5f8d7a66a2acd3e9aeb",
     "playoff-calculator.css": "8f01e14f2a0f3cbf0459dbadf3d190c157c6929bcf792528fe36972a5278117f"
   }
 }
