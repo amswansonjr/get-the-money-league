@@ -4,12 +4,12 @@ function leaguePagePath(path) {
   return clean === '' || clean === '/index' ? '/' : clean;
 }
 const currentLeaguePage = leaguePagePath(window.location.pathname);
-// Keep the same six destinations on every page from one shared file.
+// Shared destinations keep every page in sync.
 const leagueDestinations = [
   ['./', 'Home'], ['./standings.html', 'Current Standings'],
   ['./history.html', 'Season History'], ['./managers.html', 'Manager Profiles'],
   ['./h2h.html', 'Head-to-Head'], ['./recaps.html', 'Weekly Recaps'],
-  ['./playoff-calculator.html', 'Playoff Calculator']
+  ['./playoff-calculator.html', 'Playoff Calculator'], ['./postseason.html', 'Postseason']
 ];
 for (const nav of document.querySelectorAll('.league-nav, nav[aria-label="League pages"]')) {
   nav.classList.add('league-nav');

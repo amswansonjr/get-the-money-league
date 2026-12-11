@@ -28,7 +28,7 @@ def collect(root,run,config):
     require(str(state.get('season'))==str(config['season']) and state.get('season_type')=='regular','Season setup does not match Sleeper. Review annual configuration before preparing.')
     current=int(state['week']);require(1<=current<=15,'Postseason preparation needs the validated bracket workflow.')
     base='https://api.sleeper.app/v1/league/'+config['leagueId']
-    urls={'league':base,'rosters':base+'/rosters','scoreboard':f'https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates={config["season"]}&seasontype=2&week={current}'}
+    urls={'winners_bracket':base+'/winners_bracket','losers_bracket':base+'/losers_bracket','league':base,'rosters':base+'/rosters','scoreboard':f'https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates={config["season"]}&seasontype=2&week={current}'}
     urls.update({f'week_{w}':base+f'/matchups/{w}' for w in range(1,19)})
     urls.update({f'transactions_{w:02d}':base+f'/transactions/{w}' for w in range(19)})
     with concurrent.futures.ThreadPoolExecutor(max_workers=5) as pool:data=dict(zip(urls,pool.map(get,urls.values())))
@@ -257,6 +257,8 @@ def prepare(root,fixture=None,no_open=False,saved=False):
         playoff_export=load_module('weekly_playoff_export',tools/'playoff_export.py')
         playoff_export.preserve_published(repo,site,base)
         playoff_export.export(raw,site,config['season'])
+        postseason_export=load_module('weekly_postseason_export',tools/'postseason_export.py')
+        postseason_export.export(raw,site,config['season'])
         manifest={p.relative_to(site).as_posix():sha(p) for p in site.rglob('*') if p.is_file()}
         require(not any(Path(n).suffix=='.xlsx' for n in manifest),'Workbook included in public candidate.')
         write(run/'manifest.json',{'files':manifest,'mode':'PREPARED_NOT_PUBLISHED','workbooks':{'master':sha(master),'viewingCopy':sha(view)},'collectionFiles':{p.name:sha(p) for p in raw.glob('*.json')}})

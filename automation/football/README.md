@@ -21,3 +21,7 @@ The public `playoff-calculator.html` runs entirely in the browser using saved `p
 Weekly preparation runs `website/playoff_export.py` after validation, retaining prior seasons and exporting the current league schedule, rules and saved-week standings. Annual setup still needs the new league source and rule review. Divisions, median games, best ball and unsupported playoff sizes stop export for review. No schedule or live refresh is enabled by this tool. Original workbooks are unchanged.
 
 Run `node --test automation/football/tests/playoff-engine.test.cjs` to verify scheduling, record guarantees, hypothetical scoring, PF/higher-PA tiebreaks and alternate league settings.
+
+## Postseason Page
+
+`postseason.html` uses the saved `postseason-data.json` archive. Before final regular-season standings, it shows bracket structure without predicted participants. The exporter checks six-team membership and championship/top-two versus Loser’s Bracket/bottom-two byes before accepting saved official brackets. Source scores are only included through the confirmed completed week. The regular-season workbook updater still deliberately stops at completed Week 15; postseason workbook/recap ingestion needs its separate validation before that run is enabled.
