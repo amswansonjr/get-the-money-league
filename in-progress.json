@@ -4,7 +4,7 @@
   "week": 14,
   "status": "upcoming",
   "completedThroughWeek": 13,
-  "collectedAt": "2026-12-08 08:53 CST",
+  "collectedAt": "2026-12-10 18:53 CST",
   "liveRefresh": false,
   "matches": [
     {
@@ -15,14 +15,14 @@
           "manager": "Aaron Blank",
           "points": 0.0,
           "record": "7–6",
-          "projectedPoints": 104.38
+          "projectedPoints": 105.15
         },
         {
           "managerId": "MGR-001",
           "manager": "Andrew Swanson",
           "points": 0.0,
           "record": "8–5",
-          "projectedPoints": null
+          "projectedPoints": 100.51
         }
       ]
     },
@@ -34,14 +34,14 @@
           "manager": "Aniwar Ibrahim",
           "points": 0.0,
           "record": "8–5",
-          "projectedPoints": 109.78
+          "projectedPoints": 107.57
         },
         {
           "managerId": "MGR-003",
           "manager": "Henry Omehe",
           "points": 0.0,
           "record": "4–9",
-          "projectedPoints": 114.16
+          "projectedPoints": 111.27
         }
       ]
     },
@@ -53,7 +53,7 @@
           "manager": "Mike Taylor",
           "points": 0.0,
           "record": "6–7",
-          "projectedPoints": 114.31
+          "projectedPoints": 114.24
         },
         {
           "managerId": "MGR-012",
@@ -72,14 +72,14 @@
           "manager": "Ryan Nelson",
           "points": 0.0,
           "record": "11–2",
-          "projectedPoints": 101.36
+          "projectedPoints": 108.65
         },
         {
           "managerId": "MGR-004",
           "manager": "Rhea Nelson",
           "points": 0.0,
           "record": "6–7",
-          "projectedPoints": 108.33
+          "projectedPoints": 109.82
         }
       ]
     },
@@ -91,14 +91,14 @@
           "manager": "Terrance Green",
           "points": 0.0,
           "record": "7–6",
-          "projectedPoints": null
+          "projectedPoints": 93.86
         },
         {
           "managerId": "MGR-011",
           "manager": "DJ Searcy",
           "points": 0.0,
           "record": "5–8",
-          "projectedPoints": null
+          "projectedPoints": 82.69
         }
       ]
     },
@@ -110,14 +110,14 @@
           "manager": "Bryan Norman",
           "points": 0.0,
           "record": "9–4",
-          "projectedPoints": 118.96
+          "projectedPoints": 98.96
         },
         {
           "managerId": "MGR-007",
           "manager": "Ely Ibrahim",
           "points": 0.0,
           "record": "4–9",
-          "projectedPoints": 108.93
+          "projectedPoints": 107.23
         }
       ]
     }

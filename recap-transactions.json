@@ -4,7 +4,7 @@
     "2026-1": {
       "start": "2026-09-08",
       "end": "2026-09-14",
-      "collectedAt": "2026-12-08 08:53 CST",
+      "collectedAt": "2026-12-10 18:53 CST",
       "moves": [
         {
           "id": "1403130690333122560",
@@ -77,7 +77,7 @@
     "2026-2": {
       "start": "2026-09-15",
       "end": "2026-09-21",
-      "collectedAt": "2026-12-08 08:53 CST",
+      "collectedAt": "2026-12-10 18:53 CST",
       "moves": [
         {
           "id": "1405571766918623232",
@@ -370,7 +370,7 @@
     "2026-3": {
       "start": "2026-09-22",
       "end": "2026-09-28",
-      "collectedAt": "2026-12-08 08:53 CST",
+      "collectedAt": "2026-12-10 18:53 CST",
       "moves": [
         {
           "id": "1406474207423991808",
@@ -630,7 +630,7 @@
     "2026-4": {
       "start": "2026-09-29",
       "end": "2026-10-05",
-      "collectedAt": "2026-12-08 08:53 CST",
+      "collectedAt": "2026-12-10 18:53 CST",
       "moves": [
         {
           "id": "1410616928552128512",
@@ -956,7 +956,7 @@
     "2026-5": {
       "start": "2026-10-06",
       "end": "2026-10-12",
-      "collectedAt": "2026-12-08 08:53 CST",
+      "collectedAt": "2026-12-10 18:53 CST",
       "moves": [
         {
           "id": "1413183900896800768",
@@ -1293,7 +1293,7 @@
     "2026-6": {
       "start": "2026-10-13",
       "end": "2026-10-19",
-      "collectedAt": "2026-12-08 08:53 CST",
+      "collectedAt": "2026-12-10 18:53 CST",
       "moves": [
         {
           "id": "1415770437731807232",
@@ -1608,7 +1608,7 @@
     "2026-7": {
       "start": "2026-10-20",
       "end": "2026-10-26",
-      "collectedAt": "2026-12-08 08:53 CST",
+      "collectedAt": "2026-12-10 18:53 CST",
       "moves": [
         {
           "id": "1418234458259095552",
@@ -1945,7 +1945,7 @@
     "2026-8": {
       "start": "2026-10-27",
       "end": "2026-11-02",
-      "collectedAt": "2026-12-08 08:53 CST",
+      "collectedAt": "2026-12-10 18:53 CST",
       "moves": [
         {
           "id": "1420751704801947648",
@@ -2161,7 +2161,7 @@
     "2026-9": {
       "start": "2026-11-03",
       "end": "2026-11-09",
-      "collectedAt": "2026-12-08 08:53 CST",
+      "collectedAt": "2026-12-10 18:53 CST",
       "moves": [
         {
           "id": "1423429941822849024",
@@ -2399,7 +2399,7 @@
     "2026-10": {
       "start": "2026-11-10",
       "end": "2026-11-16",
-      "collectedAt": "2026-12-08 08:53 CST",
+      "collectedAt": "2026-12-10 18:53 CST",
       "moves": [
         {
           "id": "1425839877630476288",
@@ -2604,7 +2604,7 @@
     "2026-11": {
       "start": "2026-11-17",
       "end": "2026-11-23",
-      "collectedAt": "2026-12-08 08:53 CST",
+      "collectedAt": "2026-12-10 18:53 CST",
       "moves": [
         {
           "id": "1428419351031083008",
@@ -2919,7 +2919,7 @@
     "2026-12": {
       "start": "2026-11-24",
       "end": "2026-11-30",
-      "collectedAt": "2026-12-08 08:53 CST",
+      "collectedAt": "2026-12-10 18:53 CST",
       "moves": [
         {
           "id": "1431008216552046592",
@@ -3080,7 +3080,7 @@
     "2026-13": {
       "start": "2026-12-01",
       "end": "2026-12-07",
-      "collectedAt": "2026-12-08 08:53 CST",
+      "collectedAt": "2026-12-10 18:53 CST",
       "moves": [
         {
           "id": "1433578617362722816",
@@ -3472,8 +3472,174 @@
     "2026-14": {
       "start": "2026-12-08",
       "end": "2026-12-14",
-      "collectedAt": "2026-12-08 08:53 CST",
-      "moves": []
+      "collectedAt": "2026-12-10 18:53 CST",
+      "moves": [
+        {
+          "id": "1435879207509954560",
+          "timestamp": "2026-12-09 02:13:30",
+          "manager": "Bryan Norman",
+          "type": "Waiver",
+          "added": "Kirk Cousins",
+          "dropped": "Konata Mumpfield",
+          "bid": 5,
+          "otherManagers": "",
+          "assets": ""
+        },
+        {
+          "id": "1435988832934727680",
+          "timestamp": "2026-12-09 02:13:30",
+          "manager": "Aniwar Ibrahim",
+          "type": "Waiver",
+          "added": "Baltimore Ravens",
+          "dropped": "New Orleans Saints",
+          "bid": 0,
+          "otherManagers": "",
+          "assets": ""
+        },
+        {
+          "id": "1435989845183827968",
+          "timestamp": "2026-12-09 02:13:30",
+          "manager": "Aniwar Ibrahim",
+          "type": "Waiver",
+          "added": "Sione Vaki",
+          "dropped": "Simi Fehoko",
+          "bid": 0,
+          "otherManagers": "",
+          "assets": ""
+        },
+        {
+          "id": "1436066131415678976",
+          "timestamp": "2026-12-09 02:13:30",
+          "manager": "Rhea Nelson",
+          "type": "Waiver",
+          "added": "Cleveland Browns",
+          "dropped": "Romeo Doubs",
+          "bid": 7,
+          "otherManagers": "",
+          "assets": ""
+        },
+        {
+          "id": "1436305125554548736",
+          "timestamp": "2026-12-09 02:18:56",
+          "manager": "Mike Taylor",
+          "type": "Free-agent pickup",
+          "added": "Xavier Hutchinson",
+          "dropped": "Tank Dell",
+          "bid": null,
+          "otherManagers": "",
+          "assets": ""
+        },
+        {
+          "id": "1436375849946324992",
+          "timestamp": "2026-12-09 06:59:58",
+          "manager": "Mike Taylor",
+          "type": "Free-agent pickup",
+          "added": "Audric Estime",
+          "dropped": "Devin Singletary",
+          "bid": null,
+          "otherManagers": "",
+          "assets": ""
+        },
+        {
+          "id": "1436380215906435072",
+          "timestamp": "2026-12-09 07:17:19",
+          "manager": "Ely Ibrahim",
+          "type": "Free-agent pickup",
+          "added": "Jacksonville Jaguars",
+          "dropped": "Andrei Iosivas",
+          "bid": null,
+          "otherManagers": "",
+          "assets": ""
+        },
+        {
+          "id": "1436401801480921088",
+          "timestamp": "2026-12-09 08:43:05",
+          "manager": "Rhea Nelson",
+          "type": "Free-agent pickup",
+          "added": "Pat Freiermuth",
+          "dropped": "Sam Roush",
+          "bid": null,
+          "otherManagers": "",
+          "assets": ""
+        },
+        {
+          "id": "1436417756768505856",
+          "timestamp": "2026-12-09 09:46:29",
+          "manager": "Ryan Nelson",
+          "type": "Free-agent pickup",
+          "added": "Las Vegas Raiders",
+          "dropped": "Antonio Williams",
+          "bid": null,
+          "otherManagers": "",
+          "assets": ""
+        },
+        {
+          "id": "1436420343689404416",
+          "timestamp": "2026-12-09 09:56:46",
+          "manager": "Aaron Blank",
+          "type": "Free-agent pickup",
+          "added": "Isiah Pacheco",
+          "dropped": "Jonathon Brooks",
+          "bid": null,
+          "otherManagers": "",
+          "assets": ""
+        },
+        {
+          "id": "1436434540741537792",
+          "timestamp": "2026-12-09 10:53:11",
+          "manager": "Ely Ibrahim",
+          "type": "Drop only",
+          "added": "",
+          "dropped": "David Montgomery",
+          "bid": null,
+          "otherManagers": "",
+          "assets": ""
+        },
+        {
+          "id": "1436434669166948352",
+          "timestamp": "2026-12-09 10:53:42",
+          "manager": "Ely Ibrahim",
+          "type": "Free-agent pickup",
+          "added": "Xavier Restrepo",
+          "dropped": "",
+          "bid": null,
+          "otherManagers": "",
+          "assets": ""
+        },
+        {
+          "id": "1436439230803881984",
+          "timestamp": "2026-12-09 11:11:49",
+          "manager": "Terrance Green",
+          "type": "Free-agent pickup",
+          "added": "Indianapolis Colts",
+          "dropped": "Washington Commanders",
+          "bid": null,
+          "otherManagers": "",
+          "assets": ""
+        },
+        {
+          "id": "1436565806317064192",
+          "timestamp": "2026-12-09 19:34:47",
+          "manager": "Aniwar Ibrahim",
+          "type": "Free-agent pickup",
+          "added": "AJ Barner",
+          "dropped": "Dalton Schultz",
+          "bid": null,
+          "otherManagers": "",
+          "assets": ""
+        },
+        {
+          "id": "1436433334203842561",
+          "timestamp": "2026-12-10 01:23:13",
+          "manager": "Ryan Nelson",
+          "type": "Waiver",
+          "added": "Konata Mumpfield",
+          "dropped": "Sean Tucker",
+          "bid": 6,
+          "otherManagers": "",
+          "assets": ""
+        }
+      ]
     }
   }
 }

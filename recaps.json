@@ -3,8 +3,8 @@
   "season": 2026,
   "throughWeek": 13,
   "sourceWorkbook": "Review - Private Master.xlsx",
-  "sourceSha256": "777df45a89fd244704b6663fe6aeda511ead232849282078a168971dc86c5bff",
-  "sourceUpdatedAt": "2026-12-08 08:53 CST",
+  "sourceSha256": "dbd9416183dcc39716f5b50b11bb8aecb25f4669aca5c13905608f30e5e49dad",
+  "sourceUpdatedAt": "2026-12-11 00:53 UTC",
   "editorialStatus": "Published weekly recap archive; saved workbook results.",
   "managers": [
     {
@@ -3319,8 +3319,7 @@
         }
       ],
       "artwork": "recap-week-12-2026.png",
-      "artworkAlt": "Week 12 Thanksgiving Table: four playoff-bound managers, six contenders, two eliminated managers, saved standings and eight weekly awards.",
-      "artworkNotes": []
+      "artworkAlt": "Week 12 Thanksgiving Table: four playoff-bound managers, six contenders, two eliminated managers, saved standings and eight weekly awards."
     },
     {
       "season": 2026,
@@ -3588,8 +3587,7 @@
         }
       ],
       "artwork": "recap-week-13-2026.png",
-      "artworkAlt": "Week 13 Winter Is Coming: four playoff-bound managers, four contenders and four eliminated managers; final saved standings and eight weekly awards.",
-      "artworkNotes": []
+      "artworkAlt": "Week 13 Winter Is Coming: four playoff-bound managers, four contenders and four eliminated managers; final saved standings and eight weekly awards."
     }
   ]
 }

@@ -358,11 +358,11 @@ const sleeperWeeklyAwards = {
       "title": "Below Expectation 💀",
       "managerId": "MGR-012",
       "points": 86.94,
-      "description": "-25.21% versus 116.25 projected points.",
+      "description": "-25.22% versus 116.26 projected points.",
       "group": "team",
       "source": "calculated_projection",
-      "projectedPoints": 116.25,
-      "projectionChangePercent": -25.212903225806453
+      "projectedPoints": 116.26,
+      "projectionChangePercent": -25.21933597109926
     },
     {
       "title": "QB of the Week ⭐",
