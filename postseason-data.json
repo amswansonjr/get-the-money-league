@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "latestSeason": 2026,
-  "sourceUpdatedAt": "2026-12-11 00:53 UTC",
+  "sourceUpdatedAt": "2026-12-11 02:02 UTC",
   "liveRefresh": false,
   "seasons": {
     "2026": {
@@ -171,7 +171,9 @@
         "championship": [],
         "losers": []
       },
-      "completedThroughWeek": 13
+      "completedThroughWeek": 13,
+      "finalPlacements": {}
     }
-  }
+  },
+  "sourceSha256": "40661367f54451fb858edb79be8da107b138a3de3a105ccfdbdad1e10d027633"
 }

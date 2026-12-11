@@ -16,7 +16,7 @@
         ]
       },
       "throughWeek": 13,
-      "sourceSha256": "dbd9416183dcc39716f5b50b11bb8aecb25f4669aca5c13905608f30e5e49dad",
+      "sourceSha256": "40661367f54451fb858edb79be8da107b138a3de3a105ccfdbdad1e10d027633",
       "schedule": [
         {
           "key": "1-1",
@@ -2536,6 +2536,6 @@
     }
   },
   "latestSeason": 2026,
-  "sourceUpdatedAt": "2026-12-11 00:53 UTC",
+  "sourceUpdatedAt": "2026-12-11 02:02 UTC",
   "liveRefresh": false
 }

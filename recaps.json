@@ -2,9 +2,10 @@
   "schemaVersion": 1,
   "season": 2026,
   "throughWeek": 13,
+  "regularSeasonThroughWeek": 13,
   "sourceWorkbook": "Review - Private Master.xlsx",
-  "sourceSha256": "dbd9416183dcc39716f5b50b11bb8aecb25f4669aca5c13905608f30e5e49dad",
-  "sourceUpdatedAt": "2026-12-11 00:53 UTC",
+  "sourceSha256": "40661367f54451fb858edb79be8da107b138a3de3a105ccfdbdad1e10d027633",
+  "sourceUpdatedAt": "2026-12-11 02:02 UTC",
   "editorialStatus": "Published weekly recap archive; saved workbook results.",
   "managers": [
     {
@@ -108,6 +109,22 @@
     {
       "season": 2026,
       "week": 1,
+      "phase": "Regular season",
+      "regularThroughWeek": 1,
+      "activeManagerIds": [
+        "MGR-008",
+        "MGR-005",
+        "MGR-003",
+        "MGR-004",
+        "MGR-009",
+        "MGR-001",
+        "MGR-010",
+        "MGR-006",
+        "MGR-012",
+        "MGR-007",
+        "MGR-002",
+        "MGR-011"
+      ],
       "headline": "Mike sets the opening bar.",
       "story": "Mike Taylor opened with 181.10, beating Aaron Blank 181.10–105.96. Rhea Nelson edged Henry Omehe by just 1.20, while DJ Searcy’s 53.60 was the week’s low score.\n\nAndrew Swanson scored 122.26, the week’s No. 5 score, but lost to Terrance Green. Against the other 11 teams, that score would have gone 7–4 (excluding score ties).",
       "highScore": {
@@ -376,6 +393,22 @@
     {
       "season": 2026,
       "week": 2,
+      "phase": "Regular season",
+      "regularThroughWeek": 2,
+      "activeManagerIds": [
+        "MGR-005",
+        "MGR-003",
+        "MGR-008",
+        "MGR-001",
+        "MGR-006",
+        "MGR-004",
+        "MGR-012",
+        "MGR-009",
+        "MGR-002",
+        "MGR-010",
+        "MGR-007",
+        "MGR-011"
+      ],
       "headline": "Craig answers back.",
       "story": "Craig Lyons bounced back from an opening loss with the week’s best score, 145.08, and handed Terrance Green a 10.20-point defeat. Ryan Nelson and Aniwar Ibrahim were the only teams to reach 2–0.\n\nTerrance Green scored 134.88, the week’s No. 2 score, but lost to Craig Lyons. Against the other 11 teams, that score would have gone 10–1 (excluding score ties).",
       "highScore": {
@@ -644,6 +677,22 @@
     {
       "season": 2026,
       "week": 3,
+      "phase": "Regular season",
+      "regularThroughWeek": 3,
+      "activeManagerIds": [
+        "MGR-005",
+        "MGR-001",
+        "MGR-006",
+        "MGR-003",
+        "MGR-008",
+        "MGR-012",
+        "MGR-002",
+        "MGR-004",
+        "MGR-009",
+        "MGR-011",
+        "MGR-010",
+        "MGR-007"
+      ],
       "headline": "Aniwar takes the spotlight.",
       "story": "Aniwar Ibrahim led the scoring at 147.94 and joined Ryan Nelson at 3–0. Bryan Norman earned his first win by surviving Ely Ibrahim, 114.52–110.14.\n\nEly Ibrahim scored 110.14, the week’s No. 6 score, but lost to Bryan Norman. Against the other 11 teams, that score would have gone 6–5 (excluding score ties).",
       "highScore": {
@@ -912,6 +961,22 @@
     {
       "season": 2026,
       "week": 4,
+      "phase": "Regular season",
+      "regularThroughWeek": 4,
+      "activeManagerIds": [
+        "MGR-005",
+        "MGR-006",
+        "MGR-012",
+        "MGR-001",
+        "MGR-002",
+        "MGR-003",
+        "MGR-008",
+        "MGR-011",
+        "MGR-007",
+        "MGR-004",
+        "MGR-010",
+        "MGR-009"
+      ],
       "headline": "Ely erupts. Ryan stays perfect.",
       "story": "Ely Ibrahim’s 152.78 led the league, but the standings story belonged to Ryan Nelson: a 127.24–118.12 win over Henry Omehe made Ryan the only unbeaten manager at 4–0. Aaron Blank also picked up his first win.\n\nHenry Omehe scored 118.12, the week’s No. 5 score, but lost to Ryan Nelson. Against the other 11 teams, that score would have gone 7–4 (excluding score ties).",
       "highScore": {
@@ -1180,6 +1245,22 @@
     {
       "season": 2026,
       "week": 5,
+      "phase": "Regular season",
+      "regularThroughWeek": 5,
+      "activeManagerIds": [
+        "MGR-012",
+        "MGR-005",
+        "MGR-002",
+        "MGR-006",
+        "MGR-001",
+        "MGR-011",
+        "MGR-007",
+        "MGR-003",
+        "MGR-008",
+        "MGR-010",
+        "MGR-009",
+        "MGR-004"
+      ],
       "headline": "Rhea rises. Ryan’s streak ends.",
       "story": "Rhea Nelson posted the week’s high score, 155.76. Aniwar Ibrahim handed Ryan Nelson his first loss, 125.56–102.00, leaving Ryan, Aniwar and Andrew Swanson tied at 4–1 by record. Mike Taylor scored 130.64 and still lost.\n\nMike Taylor scored 130.64, the week’s No. 5 score, but lost to Bryan Norman. Against the other 11 teams, that score would have gone 7–4 (excluding score ties).",
       "highScore": {
@@ -1448,6 +1529,22 @@
     {
       "season": 2026,
       "week": 6,
+      "phase": "Regular season",
+      "regularThroughWeek": 6,
+      "activeManagerIds": [
+        "MGR-002",
+        "MGR-005",
+        "MGR-012",
+        "MGR-011",
+        "MGR-007",
+        "MGR-006",
+        "MGR-010",
+        "MGR-001",
+        "MGR-009",
+        "MGR-003",
+        "MGR-008",
+        "MGR-004"
+      ],
       "headline": "Half a point. Full bragging rights.",
       "story": "DJ Searcy beat Craig Lyons 93.68–93.18—the closest game of Weeks 1–6. Mike Taylor topped the scoring with 135.74. Ryan Nelson and Aniwar Ibrahim moved to 5–1, while Craig fell to 1–5.\n\nRhea Nelson scored 117.94, the week’s No. 3 score, but lost to Mike Taylor. Against the other 11 teams, that score would have gone 9–2 (excluding score ties).",
       "highScore": {
@@ -1716,6 +1813,22 @@
     {
       "season": 2026,
       "week": 7,
+      "phase": "Regular season",
+      "regularThroughWeek": 7,
+      "activeManagerIds": [
+        "MGR-005",
+        "MGR-011",
+        "MGR-002",
+        "MGR-007",
+        "MGR-010",
+        "MGR-012",
+        "MGR-009",
+        "MGR-006",
+        "MGR-001",
+        "MGR-004",
+        "MGR-008",
+        "MGR-003"
+      ],
       "headline": "Andrew takes the top score. Ryan keeps the lead.",
       "story": "Andrew Swanson led the week with 143.02. Mike Taylor took the closest game by 1.52, while Andrew Swanson delivered the largest winning margin at 48.58.",
       "highScore": {
@@ -1984,6 +2097,22 @@
     {
       "season": 2026,
       "week": 8,
+      "phase": "Regular season",
+      "regularThroughWeek": 8,
+      "activeManagerIds": [
+        "MGR-007",
+        "MGR-005",
+        "MGR-010",
+        "MGR-011",
+        "MGR-002",
+        "MGR-009",
+        "MGR-012",
+        "MGR-004",
+        "MGR-008",
+        "MGR-006",
+        "MGR-003",
+        "MGR-001"
+      ],
       "headline": "Ryan turns up the heat.",
       "story": "Ryan Nelson led the week with 154.18. Aniwar Ibrahim took the closest game by 0.36, while Ryan Nelson delivered the largest winning margin at 64.84.",
       "highScore": {
@@ -2252,6 +2381,22 @@
     {
       "season": 2026,
       "week": 9,
+      "phase": "Regular season",
+      "regularThroughWeek": 9,
+      "activeManagerIds": [
+        "MGR-010",
+        "MGR-005",
+        "MGR-009",
+        "MGR-007",
+        "MGR-004",
+        "MGR-011",
+        "MGR-002",
+        "MGR-008",
+        "MGR-012",
+        "MGR-003",
+        "MGR-006",
+        "MGR-001"
+      ],
       "headline": "Tuesday Morning Crime Scene",
       "story": "Ryan Nelson led the week with 130.24. Aaron Blank took the closest game by 10.30, while Craig Lyons delivered the largest winning margin at 37.66.",
       "highScore": {
@@ -2520,6 +2665,22 @@
     {
       "season": 2026,
       "week": 10,
+      "phase": "Regular season",
+      "regularThroughWeek": 10,
+      "activeManagerIds": [
+        "MGR-009",
+        "MGR-005",
+        "MGR-010",
+        "MGR-004",
+        "MGR-008",
+        "MGR-007",
+        "MGR-003",
+        "MGR-011",
+        "MGR-002",
+        "MGR-001",
+        "MGR-012",
+        "MGR-006"
+      ],
       "headline": "Receipts Department",
       "story": "DJ Searcy posted the week's high score of 160.82. The closest matchup finished with a 7.38-point margin; the biggest margin was 88.78.",
       "highScore": {
@@ -2788,6 +2949,22 @@
     {
       "season": 2026,
       "week": 11,
+      "phase": "Regular season",
+      "regularThroughWeek": 11,
+      "activeManagerIds": [
+        "MGR-005",
+        "MGR-004",
+        "MGR-008",
+        "MGR-009",
+        "MGR-010",
+        "MGR-003",
+        "MGR-007",
+        "MGR-001",
+        "MGR-006",
+        "MGR-011",
+        "MGR-002",
+        "MGR-012"
+      ],
       "headline": "Week 11: Andrew Swanson leads the scoring",
       "story": "Andrew Swanson posted the week's high score of 129.34. The closest matchup finished with a 6.26-point margin; the biggest margin was 37.60.",
       "highScore": {
@@ -3056,6 +3233,22 @@
     {
       "season": 2026,
       "week": 12,
+      "phase": "Regular season",
+      "regularThroughWeek": 12,
+      "activeManagerIds": [
+        "MGR-008",
+        "MGR-005",
+        "MGR-003",
+        "MGR-004",
+        "MGR-009",
+        "MGR-001",
+        "MGR-010",
+        "MGR-006",
+        "MGR-012",
+        "MGR-007",
+        "MGR-002",
+        "MGR-011"
+      ],
       "headline": "Four Seats Reserved. Two Still Open.",
       "story": "Ryan, Aniwar, Bryan and Swanson have playoff seats. Craig and Ely have paper plates. The other six are fighting for the last two chairs, and Gibbs appears to be doing all of Bryan’s lifting.",
       "highScore": {
@@ -3324,6 +3517,22 @@
     {
       "season": 2026,
       "week": 13,
+      "phase": "Regular season",
+      "regularThroughWeek": 13,
+      "activeManagerIds": [
+        "MGR-005",
+        "MGR-003",
+        "MGR-008",
+        "MGR-001",
+        "MGR-006",
+        "MGR-004",
+        "MGR-012",
+        "MGR-009",
+        "MGR-002",
+        "MGR-010",
+        "MGR-007",
+        "MGR-011"
+      ],
       "headline": "Winter Is Coming",
       "story": "Four safe. Four hunting. Four frozen out. Ryan’s throne survived; his offense did not. One regular-season week remains.",
       "highScore": {
