@@ -19,6 +19,16 @@ def load_module(name,path):
 def git(repo,*args):
     result=subprocess.run(['git','-C',str(repo),*args],capture_output=True,env=dict(os.environ,GIT_TERMINAL_PROMPT='0'))
     require(result.returncode==0,'Repository read failed: '+result.stderr.decode().strip());return result.stdout
+def template_hash(name,content):
+    if name in ('index.html','recaps.html'):
+        text=content.decode('utf-8')
+        for marker in ('THIS-WEEK','SAVED-EDITION'):
+            pattern=r'(<!-- '+marker+r'-START -->).*?(<!-- '+marker+r'-END -->)'
+            if marker+'-START' in text:
+                require(text.count('<!-- '+marker+'-START -->')==text.count('<!-- '+marker+'-END -->')==1,'Generated template marker changed')
+                text=re.sub(pattern,r'\1GENERATED_SNAPSHOT\2',text,flags=re.S)
+        content=text.encode('utf-8')
+    return hashlib.sha256(content).hexdigest()
 def collect(root,run,config):
     raw=run/'collected';raw.mkdir();cache=root/'Source Cache';cache.mkdir(exist_ok=True)
     def get(url):
@@ -26,7 +36,7 @@ def collect(root,run,config):
         with urllib.request.urlopen(request,timeout=45) as response:return json.load(response)
     state=get('https://api.sleeper.app/v1/state/nfl')
     require(str(state.get('season'))==str(config['season']) and state.get('season_type')=='regular','Season setup does not match Sleeper. Review annual configuration before preparing.')
-    current=int(state['week']);require(1<=current<=15,'Postseason preparation needs the validated bracket workflow.')
+    current=int(state['week']);require(1<=current<=18,'Postseason preparation needs the validated bracket workflow.')
     base='https://api.sleeper.app/v1/league/'+config['leagueId']
     urls={'winners_bracket':base+'/winners_bracket','losers_bracket':base+'/losers_bracket','league':base,'rosters':base+'/rosters','scoreboard':f'https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates={config["season"]}&seasontype=2&week={current}'}
     urls.update({f'week_{w}':base+f'/matchups/{w}' for w in range(1,19)})
@@ -42,7 +52,7 @@ def collect(root,run,config):
     # Save each historical projection response with this immutable review package.
     # Projection failure must not block the score/lineup awards or workbook update.
     projection_errors=[]
-    for week in range(1,min(current,config.get('regularSeasonWeeks',14))+1):
+    for week in range(1,min(current,17)+1):
         name=f'projections_{week}'
         url=f'https://api.sleeper.app/projections/nfl/{config["season"]}/{week}?season_type=regular'
         urls[name]=url
@@ -110,7 +120,7 @@ def transactions(data,directory,season,last,current,stamp,config):
         for tx in data[f'transactions_{week:02d}']:
             tid=tx['transaction_id'];require(tid not in unique or unique[tid]==tx,'Conflicting transaction records.');unique[tid]=tx
     editions={}
-    for week in range(1,min(current,config['regularSeasonWeeks'])+1):
+    for week in range(1,min(current,17)+1):
         day=start+dt.timedelta(weeks=week-1);end=day+dt.timedelta(days=7);moves=[]
         for tid,tx in sorted(unique.items(),key=lambda item:(item[1].get('status_updated') or item[1]['created'],item[0])):
             if tx['status']!='complete' or tx['type'] not in ('waiver','free_agent','trade'):continue
@@ -148,7 +158,10 @@ def awards(data,directory,recaps,reported,old_recaps,warnings):
                     if abs(abs(g['scoreA']-g['scoreB'])-margin)>.00001:continue
                     winner=g['winner'];score=g['scoreA'] if winner==g['managerA'] else g['scoreB'];loser=g['managerB'] if winner==g['managerA'] else g['managerA']
                     generated.append({'title':title,'managerId':winner,'points':score,'description':f'Over {next(t["manager"] for t in recap["standings"] if t["managerId"]==loser)} by {margin:.2f} points.','group':'team','source':'saved_scores'})
-        generated.extend(extra_awards(data,directory,recap['week'],warnings))
+        award_data=data
+        if recap.get('phase')=='Postseason':
+            active={mid for mid,p in scores};award_data=dict(data);award_data[f'week_{recap["week"]}']=[row for row in data[f'week_{recap["week"]}'] if directory[row['roster_id']]['managerId'] in active]
+        generated.extend(extra_awards(award_data,directory,recap['week'],warnings))
         result[key]=generated
     return result
 def prepare(root,fixture=None,no_open=False,saved=False):
@@ -158,20 +171,20 @@ def prepare(root,fixture=None,no_open=False,saved=False):
     source_hashes={k:sha(p) for k,p in source_paths.items()}
     updates=root/'Weekly Updates';updates.mkdir(exist_ok=True)
     run=updates/(dt.datetime.now(ZONE).strftime('%Y%m%d-%H%M%S')+'-'+uuid.uuid4().hex[:6]);run.mkdir()
-    status={'schemaVersion':1,'status':'PREPARING','reviewDecision':'NOT_REVIEWED','published':False,'sourceHashes':source_hashes,'season':config['season'],'packageDirectory':str(run)};write(run/'package.json',status)
+    status={'rehearsal':bool(fixture and read(fixture/'collection-metadata.json').get('isRehearsal')) if fixture and (fixture/'collection-metadata.json').exists() else False,'schemaVersion':1,'status':'PREPARING','reviewDecision':'NOT_REVIEWED','published':False,'sourceHashes':source_hashes,'season':config['season'],'packageDirectory':str(run)};write(run/'package.json',status)
     try:
         repo=root/'Website Repository';remote=read(root/'website-publishing.json')['remote'];require(git(repo,'remote','get-url','origin').decode().strip()==remote,'Unexpected website repository.')
         if not fixture:git(repo,'fetch','origin','main')
         base=git(repo,'rev-parse','origin/main').decode().strip();status['baseCommit']=base
         template_meta=read(tools/'site-template/baseline.json')
         for name,expected in template_meta['sourceHashes'].items():
-            actual=hashlib.sha256(git(repo,'show','origin/main:'+name)).hexdigest();require(actual==expected,'Website template changed upstream: '+name+'. Merge it before preparing another package.')
+            actual=template_hash(name,git(repo,'show',base+':'+name));require(actual==expected,'Website template changed upstream: '+name+'. Merge it before preparing another package.')
         if fixture:
             raw=run/'collected';shutil.copytree(fixture,raw);data={p.stem:read(p) for p in raw.glob('*.json')};require('players' in data,'Fixture has no player metadata.');metadata=read(fixture/'collection-metadata.json' if (fixture/'collection-metadata.json').exists() else fixture.parent/'collection.json')
         else:raw,metadata,data=collect(root,run,config)
         write(run/'collection.json',metadata)
         sys.path.insert(0,str(root/'Tools/Workbook'))
-        refresh=load_module('weekly_refresh',root/'Tools/Workbook/refresh_league.py');last=refresh.completed_week(data['state'],data['scoreboard']);current=int(data['state']['week'])
+        refresh=load_module('weekly_refresh',root/'Tools/Workbook/refresh_league.py');last=refresh.completed_week(data['state'],data['scoreboard']);regular_last=min(last,14);current=int(data['state']['week'])
         for week in range(1,min(current,14)+1):pairings(data[f'week_{week}'],config['teamCount'])
         print(f'Confirmed completed results through Week {last}; current NFL week {current}.',flush=True)
         books=run/'workbooks';books.mkdir();master=books/'Review - Private Master.xlsx';view=books/'Review - League Viewing Copy.xlsx'
@@ -179,7 +192,8 @@ def prepare(root,fixture=None,no_open=False,saved=False):
         stage_config=run/'workbook-config.json';write(stage_config,{'master':str(master),'published':str(view)})
         if not saved:
             inputs=run/'workbook-inputs';inputs.mkdir()
-            for name in ['league','rosters','state','scoreboard',*[f'week_{w}' for w in range(1,19)]]:shutil.copy2(raw/(name+'.json'),inputs/(name+'.json'))
+            for name in ['league','rosters','state','scoreboard','winners_bracket','losers_bracket',*[f'week_{w}' for w in range(1,19)]]:shutil.copy2(raw/(name+'.json'),inputs/(name+'.json'))
+            if status['rehearsal']:shutil.copy2(raw/'collection-metadata.json',inputs/'collection-metadata.json')
             subprocess.run([sys.executable,str(root/'Tools/Workbook/publish_league.py'),'--config',str(stage_config),'--data-dir',str(inputs)],check=True)
         else:
             # A saved-master preview still rebuilds the viewing copy and never commits originals.
@@ -187,7 +201,7 @@ def prepare(root,fixture=None,no_open=False,saved=False):
         publisher=load_module('weekly_book_publish',root/'Tools/Workbook/publish_league.py')
         label_edits=read(tools/'header-edits.json');header_counts={p.name:apply_headers(p,label_edits) for p in (master,view)}
         master_check=publisher.validate(master);view_check=publisher.validate(view,True)
-        require(master_check['completed_games_2026']==view_check['completed_games_2026']==last*6,'Workbook completed-week counters differ.')
+        require(master_check['completed_games_2026']==view_check['completed_games_2026']==regular_last*6+sum({15:4,16:6,17:4}[w] for w in (15,16,17) if w<=last),'Workbook completed-week counters differ.')
         preview=load_module('weekly_web_export',tools/'website_preview.py');export_config=copy.deepcopy(config);export_config['workbook']=str(master)
         files,art,validation=preview.export(export_config,tools,master)
         require(all(sha(p)==source_hashes[k] for k,p in source_paths.items()),'Original workbook changed during preparation. Package must be rebuilt.')
@@ -225,13 +239,20 @@ def prepare(root,fixture=None,no_open=False,saved=False):
         tx=transactions(data,directory,config['season'],last,current,metadata['collectedAtCentral'],config);write(site/'recap-transactions.json',tx)
         computed_awards=awards(data,directory,recaps,reported,old_recaps,warnings);js_write(site/'recap-sleeper-awards.js','sleeperWeeklyAwards',computed_awards)
         nfl_started=any(e['status']['type'].get('state') in ('in','post') for e in data['scoreboard']['events'])
-        active={'schemaVersion':1,'season':config['season'],'week':current,'status':'complete' if current==last else 'in_progress' if nfl_started else 'upcoming','completedThroughWeek':last,'collectedAt':metadata['collectedAtCentral'],'liveRefresh':False,'matches':[]}
+        active={'schemaVersion':1,'season':config['season'],'week':current,'status':'season_complete' if last>=17 else 'complete' if current==last else 'in_progress' if nfl_started else 'upcoming','completedThroughWeek':last,'regularThroughWeek':regular_last,'collectedAt':metadata['collectedAtCentral'],'liveRefresh':False,'matches':[]}
         if current>last and current<=14:
             for mid,rows in sorted(pairings(data[f'week_{current}']).items()):
                 active['matches'].append({'matchupId':mid,'teams':[{'managerId':directory[r['roster_id']]['managerId'],'manager':directory[r['roster_id']]['manager'],'points':r['custom_points'] if r.get('custom_points') is not None else r['points']} for r in rows]})
+        if 14<=last and 15<=current<=17 and current>last:
+            from postseason_flow import build as bracket_flow
+            outlook=bracket_flow(data,list(directory.values()),last)
+            for kind in ('championship','losers'):
+                for match in outlook['brackets'][kind]:
+                    if match['week']==current and all(v is not None for v in match['teams']):
+                        active['matches'].append({'bracket':kind,'matchupId':match['id'],'teams':[{'managerId':directory[rid]['managerId'],'manager':directory[rid]['manager'],'points':next((r.get('custom_points') if r.get('custom_points') is not None else r['points']) for r in data[f'week_{current}'] if r['roster_id']==rid)} for rid in match['teams']]})
         enrich_matchups(active,data,directory)
         write(site/'in-progress.json',active)
-        status.update(completedThroughWeek=last,currentWeek=current,currentWeekStatus=active['status'],collectedAt=metadata['collectedAtCentral'],statCorrections=corrections,headerEdits=header_counts,workbookValidation={'master':master_check,'viewingCopy':view_check},warnings=warnings)
+        status.update(completedThroughWeek=last,regularThroughWeek=regular_last,postseasonGames=validation['postseasonGames'],currentWeek=current,currentWeekStatus=active['status'],collectedAt=metadata['collectedAtCentral'],statCorrections=corrections,headerEdits=header_counts,workbookValidation={'master':master_check,'viewingCopy':view_check},warnings=warnings)
         # Displayed clinches use the separately validated conservative record-bound renderer.
         if not any(r['season']==config['season'] and r['week']==last and r['artwork'] for r in recaps['recaps']):warnings.append('Latest completed week has no illustrated cover attached.')
         builder=site/'scripts/build-recap-fallback.py'
@@ -258,7 +279,10 @@ def prepare(root,fixture=None,no_open=False,saved=False):
         playoff_export.preserve_published(repo,site,base)
         playoff_export.export(raw,site,config['season'])
         postseason_export=load_module('weekly_postseason_export',tools/'postseason_export.py')
-        postseason_export.export(raw,site,config['season'])
+        postseason_export.export(raw,site,config['season'],last)
+        if status['rehearsal']:
+            for page in site.glob('*.html'):
+                text=page.read_text();page.write_text(text.replace('<body>','<body><div role="status" style="padding:18px;background:#6a1520;color:white;font-weight:bold">REHEARSAL ONLY — Synthetic results. Not a league publication.</div>',1))
         manifest={p.relative_to(site).as_posix():sha(p) for p in site.rglob('*') if p.is_file()}
         require(not any(Path(n).suffix=='.xlsx' for n in manifest),'Workbook included in public candidate.')
         write(run/'manifest.json',{'files':manifest,'mode':'PREPARED_NOT_PUBLISHED','workbooks':{'master':sha(master),'viewingCopy':sha(view)},'collectionFiles':{p.name:sha(p) for p in raw.glob('*.json')}})

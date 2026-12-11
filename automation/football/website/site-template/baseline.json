@@ -1,30 +1,31 @@
 {
   "baseCommit": "f8e068827ac92fbc7235520d21db9855cbf24751",
   "sourceHashes": {
-    "index.html": "4a94a71a14394e439539e00d23cd8bc7254fdda5ea221e1bdd3cb9bf72c15219",
+    "index.html": "459629b712c9b6e3513f4e51a17eb06a1cf13f17b9db2cba6c8e8014934ea9d3",
     "standings.html": "8da1734956316d77511a836a46928bac7450bc874448a5a4918a0c2345d6b893",
     "history.html": "e0ec3eab28d368121b9008951f8e72f3f26667ba76ce4fd0e591b855f9db3f6c",
     "managers.html": "5ce4817f242c125a40bcd7e7cc41d899d51d85ec69e1e81248dcdabb50304a88",
     "h2h.html": "5ec03637d95c35b720a6c673f824accf48dea7b07750e1e1a7f9447e16306652",
-    "recaps.html": "65bcebab0c855586325c5e5ae06822ff074e7677bb4d27e59882fcf69c9f68ab",
+    "recaps.html": "6e7704933df26a8ca581118b17c57ac15118ad23be8bdae7f040a3a70fe01468",
     "site.css": "ddd626bea9f6d1d1ab608ed1dfea56e8bdd5adba7095f49ca25a5a24822a830e",
     "navigation.js": "1916fd1c4cd8d3d666aa2206c868bd371d2df24ac81a77fc3c46e67924869e36",
     "standings.js": "bf9ca489dca8a543f521be8fe63a5f60a3a300649f87c02049119063abdddbeb",
-    "history.js": "aff9aa914d110089618018aff50fa4d4659305a0f82ae9c759c6dc47c17746c6",
+    "history.js": "b84752dce1c28fc35ffa8d1f2b681f17bc74df465b456fc69e9ee0dea17fb02e",
     "managers.js": "efb9b978b8c154fff7c17f422512c8d1e414abeab62e915f4912ad22e6cd7b70",
     "h2h.js": "6ee03e412786f4670def34aa7a793a4df72aca9b92683e5dfd0679d8ae3dec4e",
-    "recaps.js": "51c385db4ba9ddaf59149e1f1acae2ea4e2ff72636d9f23f72693e47febffd75",
+    "recaps.js": "069a63eca7906e83cac7e02462a5ca75962bca886671a1d9ed5d9d981680880f",
     "recap-features.js": "d4d13970aed932b515ceb323960302dd260c5f877c7f5e74ce38748d7e547ceb",
     "home-recap.js": "ab6ff50e91d41c30f98b4c728328f561bead18427f541de510fbf8a38d2d1ceb",
     "playoff-calculator.html": "cb67bea52c00ba59797a07c0ba18eb455ff602c5a3b81910c6dfcfb6a5b2d5ff",
     "playoff-calculator.js": "9391d60568b3f7bb44d5235e95ab9d91c251516970ea020128d0726a7ed4e33c",
     "playoff-worker.js": "43ab8b7a3ef031f75aff6ac15643063eefdff47560cd9165ec26b1646bb9dd25",
     "recap-clinch-scenarios.js": "35ff8ac167771adae7b0bc4b36827c0e96120a9b799baf975aa322fa6dfcfaf5",
-    "in-progress.js": "a2050e304194975cd6edfb6967008887552e213a254a2f244b9cf78e94420671",
+    "in-progress.js": "b084d4bffdefe24878219a27971528de3dad6c122b803c30e950bfecd31a818d",
     "playoff-engine.js": "09a235a79762a238b3912bc3417f524febdf3e6fadabb5f8d7a66a2acd3e9aeb",
     "playoff-calculator.css": "8f01e14f2a0f3cbf0459dbadf3d190c157c6929bcf792528fe36972a5278117f",
     "postseason.html": "606efe553a2ae4642ba210f4e7457b4e866fade7c0dcafaf1d6ba66133780336",
     "postseason.css": "d08ea4f873ce71d383ec5d97a4ad110774ae2651be740a844a2948d0123e5ea5",
-    "postseason.js": "640787bb26978d8371dc1d892b878e5432beb1dbe8df2d23ff9b5314b110018b"
-  }
+    "postseason.js": "73df74176c46ca49fba1a666924960004b3e08a2e7c2956fbca7fd109a0c0903"
+  },
+  "normalizationVersion": 1
 }

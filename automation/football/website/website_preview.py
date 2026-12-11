@@ -46,7 +46,7 @@ class Workbook:
 
 def export(config,base,source):
     year=integer(config['season']);size=integer(config['teamCount']);regular=integer(config['regularSeasonWeeks'])
-    require(year==2026,'This first preview release supports the existing 2026 website contracts only. New-season and postseason support require validation before activation.')
+    require(year==2026,'Annual source configuration needs review before a new season.')
     book=Workbook(source)
     directory={r['A']:r['B'] for r in book.data('Manager Directory') if r.get('A')}
     originals=dict(directory);mapping={}
@@ -58,6 +58,9 @@ def export(config,base,source):
     def corrected(season,id):return mapping.get((season,id),id)
     latest=integer(book.cell(f'{year} Live Source','I2'))
     require(1<=latest<=regular,'Completed week is outside validated regular-season range')
+    regular_latest=latest
+    latest=max([latest]+[integer(r['B']) for r in book.data('Matchups') if r.get('A')==str(year)])
+    require(latest<=17,'Unsupported completed league week')
     stamp=book.cell('HQ Dashboard','B37');require(bool(stamp),'Missing saved refresh timestamp')
     groups=defaultdict(list);rosters={}
     for r in book.data('Season History Data'):
@@ -68,9 +71,9 @@ def export(config,base,source):
         rank=lambda x:integer(x) if x not in ('','N/A','TBD') else None
         completed=r['L']=='Complete'
         require(r['L'] in ('Complete','In progress'),'Unknown season status')
-        require(completed==(y<year),'Current or historical season completion status changed; review required')
-        require(r.get('S') in ('0','1') if completed else r.get('S','')=='','Unknown postseason classification')
-        t=dict(managerId=id,manager=directory[id],team=r['E'],wins=integer(r['F']),losses=integer(r['G']),ties=integer(r['O']),games=integer(r['P']),pointsFor=points(r['H']),pointsAgainst=points(r['I']),regularRank=rank(r['M']),finalRank=rank(r['N']),postseasonBracket=('Playoffs' if r['S']=='1' else 'Loser’s bracket') if completed else None)
+        require(completed==(y<year or y==year and latest==17),'Current or historical season completion status changed; review required')
+        require(r.get('S') in ('0','1') if completed else r.get('S','') in ('','0','1'),'Unknown postseason classification')
+        t=dict(managerId=id,manager=directory[id],team=r['E'],wins=integer(r['F']),losses=integer(r['G']),ties=integer(r['O']),games=integer(r['P']),pointsFor=points(r['H']),pointsAgainst=points(r['I']),regularRank=rank(r['M']),finalRank=rank(r['N']),postseasonBracket=('Playoffs' if r['S']=='1' else 'Loser’s bracket') if r.get('S') in ('0','1') else None)
         require(t['wins']+t['losses']+t['ties']==t['games'],'Season record arithmetic mismatch')
         require(abs(points(r['J'])-(t['pointsFor']-t['pointsAgainst']))<.011,'Season differential mismatch')
         groups[y].append(t)
@@ -84,12 +87,12 @@ def export(config,base,source):
         require(round(sum(t['pointsFor']-t['pointsAgainst'] for t in teams),2)==0,'Season PF/PA not balanced')
         ranks=[t['regularRank'] for t in teams if t['regularRank'] is not None]
         require(len(ranks)==len(set(ranks)) and all(1<=r<=len(teams) for r in ranks),'Duplicate or invalid regular ranks')
-        completed=y<year
+        completed=y<year or y==year and latest==17
         if completed:
             require(sorted(t['finalRank'] for t in teams)==list(range(1,len(teams)+1)),'Missing final placements')
             require(next(t for t in teams if t['finalRank']==1)['manager']==titles[y]['B'],'Final placement/title mismatch')
         else:
-            require(all(t['games']==latest and t['finalRank'] is None for t in teams),'Current season does not match completed week')
+            require(all(t['games']==regular_latest and t['finalRank'] is None for t in teams),'Current season does not match completed week')
             require(sorted(ranks)==list(range(1,size+1)),'Current ranks are incomplete')
         champs=[] if not completed else [titles[y]['B']]+([titles[y]['Q']] if titles[y].get('Q') else [])
         notes=[]
@@ -97,7 +100,7 @@ def export(config,base,source):
         if y==2012:notes.append('Alabama Hot Pockets belongs to Timothy Doan, confirmed November 14, 2026; source-workbook identity corrected in website export only.')
         if y==2022:notes.append('Shared champions: Andrew Swanson and Ryan Nelson. Recorded final placements and matchup winner remain unchanged.')
         if not completed:notes.append(f'Season in progress through Week {latest}. Final placement is pending.')
-        seasons.append(dict(year=y,status='Complete' if completed else 'In progress',throughWeek=None if completed else latest,platform='Yahoo' if y<=2012 else 'ESPN' if y<=2020 else 'Sleeper',champions=champs,notes=notes,teams=teams))
+        seasons.append(dict(year=y,status='Complete' if completed else 'In progress',throughWeek=None if completed else regular_latest,platform='Yahoo' if y<=2012 else 'ESPN' if y<=2020 else 'Sleeper',champions=champs,notes=notes,teams=teams))
     # Cached Matchups contains intentionally blank formula placeholders. A partly populated record must fail.
     games=[];seen=set();name_ids={v:k for k,v in originals.items()}
     for r in book.data('Matchups'):
@@ -119,7 +122,10 @@ def export(config,base,source):
         require(phase is not None,'Unknown matchup phase')
         games.append(dict(season=y,week=w,phase=phase,managerA=a,managerB=b,scoreA=score_a,scoreB=score_b,winner=winner,awardedWinner=awarded,championshipFinal=r['M']=='1',sackoFinal=r['N']=='1',source=r['O']))
     current=[g for g in games if g['season']==year]
-    require(len(current)==latest*size//2 and all(g['phase']=='Regular season' for g in current),'Current matchup coverage mismatch')
+    regular_games=[g for g in current if g['phase']=='Regular season'];post_games=[g for g in current if g['phase']!='Regular season']
+    require(len(regular_games)==regular_latest*size//2,'Current regular-season coverage mismatch')
+    for week,expected in ((15,4),(16,6),(17,4)):
+        require(len([g for g in post_games if g['week']==week])==(expected if week<=latest else 0),'Current postseason coverage mismatch')
     # Compare current game records with an independent workbook live-game table.
     live=[r for r in book.data('Live 2026 Games') if r.get('K')=='Complete']
     require(len(live)==len(current),'Live-game table count mismatch')
@@ -136,7 +142,7 @@ def export(config,base,source):
     for t in groups[year]:
         standings.append(dict(rank=t['regularRank'],rosterId=rosters[t['managerId']],**{k:t[k] for k in ['managerId','manager','team','wins','losses','ties','pointsFor','pointsAgainst']}))
     standings.sort(key=lambda t:t['rank'])
-    standings_data=dict(season=year,throughWeek=latest,**metadata,ranking='Saved workbook regular-season ranks; season in progress.',standings=standings)
+    standings_data=dict(season=year,throughWeek=regular_latest,completedThroughWeek=latest,**metadata,ranking='Saved workbook regular-season ranks; season in progress.',standings=standings)
     # Preserve reviewed archive prose/art only when the underlying scores/results are unchanged.
     editorial_path=(base/config['editorialArchive']).resolve()
     prior=json.loads(editorial_path.read_text())
@@ -146,11 +152,11 @@ def export(config,base,source):
     signature=lambda gs:sorted((g['week'],canonical(g['managerA'],g['managerB'],g['scoreA'],g['scoreB']),g['winner']) for g in gs)
     for week in range(1,latest+1):
         week_games=[g for g in current if g['week']==week]
-        require(len(week_games)==size//2 and len({g[k] for g in week_games for k in ['managerA','managerB']})==size,'Incomplete/duplicate weekly pairings')
+        require(len(week_games)==(size//2 if week<=regular else {15:4,16:6,17:4}[week]) and len({g[k] for g in week_games for k in ['managerA','managerB']})==len(week_games)*2,'Incomplete/duplicate weekly pairings')
         scores=[]
         for g in week_games:
             for a,b,pf,pa in [(g['managerA'],g['managerB'],g['scoreA'],g['scoreB']),(g['managerB'],g['managerA'],g['scoreB'],g['scoreA'])]:
-                t=totals[a];t['wins']+=g['winner']==a;t['losses']+=g['winner']==b;t['ties']+=g['winner'] is None
+                t=totals[a] if week<=regular else dict(totals[a]);t['wins']+=g['winner']==a;t['losses']+=g['winner']==b;t['ties']+=g['winner'] is None
                 t['pointsFor']=round(t['pointsFor']+pf,2);t['pointsAgainst']=round(t['pointsAgainst']+pa,2)
                 scores.append(dict(managerId=a,manager=directory[a],points=pf))
         high=max(scores,key=lambda t:t['points']);low=min(scores,key=lambda t:t['points'])
@@ -159,7 +165,7 @@ def export(config,base,source):
         rows=[dict(managerId=id,manager=directory[id],team=next(t['team'] for t in groups[year] if t['managerId']==id),**t) for id,t in totals.items()]
         rows.sort(key=lambda t:(-(t['wins']+.5*t['ties']),-t['pointsFor'],-t['pointsAgainst']))
         for rank,t in enumerate(rows,1):t['rank']=rank
-        r=dict(season=year,week=week,headline=f"Week {week}: {high['manager']} leads the scoring",story=f"{high['manager']} posted the week's high score of {high['points']:.2f}. The closest matchup finished with a {margin(close):.2f}-point margin; the biggest margin was {margin(big):.2f}.",highScore=high,lowScore=low,closest=close,biggestWin=big,leagueTotal=round(sum(t['points'] for t in scores),2),median=round(statistics.median(t['points'] for t in scores),2),games=week_games,standings=rows,artwork=None,artworkAlt=None)
+        r=dict(season=year,week=week,phase='Regular season' if week<=regular else 'Postseason',regularThroughWeek=min(week,regular),activeManagerIds=[x['managerId'] for x in scores],headline=f"Week {week}: {high['manager']} leads the scoring",story=f"{high['manager']} posted the week's high score of {high['points']:.2f}. The closest matchup finished with a {margin(close):.2f}-point margin; the biggest margin was {margin(big):.2f}.",highScore=high,lowScore=low,closest=close,biggestWin=big,leagueTotal=round(sum(t['points'] for t in scores),2),median=round(statistics.median(t['points'] for t in scores),2),games=week_games,standings=rows,artwork=None,artworkAlt=None)
         old=archive.get((year,week))
         if old and signature(old['games'])==signature(week_games) and old.get('standings')==rows:
             for k in ['headline','story']:r[k]=old[k]
@@ -178,9 +184,9 @@ def export(config,base,source):
     # Keep past-year editorial archive entries intact; none are invented from season totals.
     recaps.extend(r for r in prior['recaps'] if r['season']<year)
     require(not any(r['season']>year for r in prior['recaps']),'Archive contains future year; review configuration')
-    recap_data=dict(schemaVersion=1,season=year,throughWeek=latest,**metadata,editorialStatus='Published weekly recap archive; saved workbook results.',managers=managers,recaps=recaps)
+    recap_data=dict(schemaVersion=1,season=year,throughWeek=latest,regularSeasonThroughWeek=regular_latest,**metadata,editorialStatus='Published weekly recap archive; saved workbook results.',managers=managers,recaps=recaps)
     book.z.close()
-    report=dict(season=year,throughWeek=latest,sourceUpdatedAt=stamp,managers=len(managers),teamSeasons=sum(len(s['teams']) for s in seasons),matchups=len(games),currentGames=len(current),recaps=len(recaps),warnings=warnings,checks=['Workbook identities and season totals','Permanent identity corrections','Unique games and declared winners','Live-game table reconciliation','Weekly complete pairings','Game-derived totals match standings/history','Single source hash and timestamp across all datasets'])
+    report=dict(season=year,throughWeek=latest,sourceUpdatedAt=stamp,managers=len(managers),teamSeasons=sum(len(s['teams']) for s in seasons),matchups=len(games),currentGames=len(current),regularGames=len(regular_games),postseasonGames=len(post_games),regularThroughWeek=regular_latest,recaps=len(recaps),warnings=warnings,checks=['Workbook identities and season totals','Permanent identity corrections','Unique games and declared winners','Live-game table reconciliation','Weekly complete pairings','Game-derived totals match standings/history','Single source hash and timestamp across all datasets'])
     return {f'standings-{year}.json':standings_data,'history.json':history,'h2h.json':h2h,'recaps.json':recap_data},art_files,report
 
 def run(config_path,source_override=None):

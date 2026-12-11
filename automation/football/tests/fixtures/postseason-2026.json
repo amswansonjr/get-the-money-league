@@ -1,0 +1,466 @@
+{
+  "week_16": [
+    {
+      "roster_id": 1,
+      "matchup_id": 1,
+      "points": 91.27,
+      "custom_points": null
+    },
+    {
+      "roster_id": 3,
+      "matchup_id": 2,
+      "points": 93.81,
+      "custom_points": null
+    },
+    {
+      "roster_id": 10,
+      "matchup_id": 3,
+      "points": 97.7,
+      "custom_points": null
+    },
+    {
+      "roster_id": 8,
+      "matchup_id": 3,
+      "points": 104.16,
+      "custom_points": null
+    },
+    {
+      "roster_id": 11,
+      "matchup_id": 2,
+      "points": 102.97,
+      "custom_points": null
+    },
+    {
+      "roster_id": 5,
+      "matchup_id": 1,
+      "points": 99.35,
+      "custom_points": null
+    },
+    {
+      "roster_id": 7,
+      "matchup_id": 6,
+      "points": 96.89,
+      "custom_points": null
+    },
+    {
+      "roster_id": 2,
+      "matchup_id": 6,
+      "points": 102.54,
+      "custom_points": null
+    },
+    {
+      "roster_id": 12,
+      "matchup_id": 5,
+      "points": 103.24,
+      "custom_points": null
+    },
+    {
+      "roster_id": 9,
+      "matchup_id": 4,
+      "points": 100.43,
+      "custom_points": null
+    },
+    {
+      "roster_id": 6,
+      "matchup_id": 5,
+      "points": 94.62,
+      "custom_points": null
+    },
+    {
+      "roster_id": 4,
+      "matchup_id": 4,
+      "points": 92.08,
+      "custom_points": null
+    }
+  ],
+  "week_17": [
+    {
+      "roster_id": 1,
+      "matchup_id": 2,
+      "points": 99.27,
+      "custom_points": null
+    },
+    {
+      "roster_id": 3,
+      "matchup_id": 2,
+      "points": 106.81,
+      "custom_points": null
+    },
+    {
+      "roster_id": 10,
+      "matchup_id": null,
+      "points": 9999.0,
+      "custom_points": null
+    },
+    {
+      "roster_id": 8,
+      "matchup_id": null,
+      "points": 9999.0,
+      "custom_points": null
+    },
+    {
+      "roster_id": 11,
+      "matchup_id": 1,
+      "points": 106.97,
+      "custom_points": null
+    },
+    {
+      "roster_id": 5,
+      "matchup_id": 1,
+      "points": 98.35,
+      "custom_points": null
+    },
+    {
+      "roster_id": 7,
+      "matchup_id": null,
+      "points": 9999.0,
+      "custom_points": null
+    },
+    {
+      "roster_id": 2,
+      "matchup_id": null,
+      "points": 9999.0,
+      "custom_points": null
+    },
+    {
+      "roster_id": 12,
+      "matchup_id": 4,
+      "points": 109.24,
+      "custom_points": null
+    },
+    {
+      "roster_id": 9,
+      "matchup_id": 4,
+      "points": 101.43,
+      "custom_points": null
+    },
+    {
+      "roster_id": 6,
+      "matchup_id": 3,
+      "points": 105.62,
+      "custom_points": null
+    },
+    {
+      "roster_id": 4,
+      "matchup_id": 3,
+      "points": 98.08,
+      "custom_points": null
+    }
+  ],
+  "winners_bracket": [
+    {
+      "m": 1,
+      "r": 1,
+      "t1": 10,
+      "t2": 5,
+      "w": 5,
+      "l": 10
+    },
+    {
+      "m": 2,
+      "r": 1,
+      "t1": 8,
+      "t2": 11,
+      "w": 11,
+      "l": 8
+    },
+    {
+      "m": 3,
+      "r": 2,
+      "t1": 1,
+      "t2": 5,
+      "w": 5,
+      "l": 1,
+      "t2_from": {
+        "w": 1
+      }
+    },
+    {
+      "m": 4,
+      "r": 2,
+      "t1": 3,
+      "t2": 11,
+      "w": 11,
+      "l": 3,
+      "t2_from": {
+        "w": 2
+      }
+    },
+    {
+      "m": 5,
+      "r": 2,
+      "t1": 10,
+      "t2": 8,
+      "w": 8,
+      "l": 10,
+      "p": 5,
+      "t1_from": {
+        "l": 1
+      },
+      "t2_from": {
+        "l": 2
+      }
+    },
+    {
+      "m": 6,
+      "r": 3,
+      "t1": 5,
+      "t2": 11,
+      "w": 11,
+      "l": 5,
+      "p": 1,
+      "t1_from": {
+        "w": 3
+      },
+      "t2_from": {
+        "w": 4
+      }
+    },
+    {
+      "m": 7,
+      "r": 3,
+      "t1": 1,
+      "t2": 3,
+      "w": 3,
+      "l": 1,
+      "p": 3,
+      "t1_from": {
+        "l": 3
+      },
+      "t2_from": {
+        "l": 4
+      }
+    }
+  ],
+  "league": {
+    "season": "2026",
+    "settings": {
+      "num_teams": 12,
+      "playoff_week_start": 15,
+      "playoff_teams": 6,
+      "playoff_round_type": 0
+    }
+  },
+  "losers_bracket": [
+    {
+      "m": 1,
+      "r": 1,
+      "t1": 9,
+      "t2": 7,
+      "w": 9,
+      "l": 7
+    },
+    {
+      "m": 2,
+      "r": 1,
+      "t1": 12,
+      "t2": 2,
+      "w": 12,
+      "l": 2
+    },
+    {
+      "m": 3,
+      "r": 2,
+      "t1": 4,
+      "t2": 9,
+      "w": 4,
+      "l": 9,
+      "t2_from": {
+        "w": 1
+      }
+    },
+    {
+      "m": 4,
+      "r": 2,
+      "t1": 6,
+      "t2": 12,
+      "w": 6,
+      "l": 12,
+      "t2_from": {
+        "w": 2
+      }
+    },
+    {
+      "m": 5,
+      "r": 2,
+      "t1": 7,
+      "t2": 2,
+      "w": 7,
+      "l": 2,
+      "p": 5,
+      "t1_from": {
+        "l": 1
+      },
+      "t2_from": {
+        "l": 2
+      }
+    },
+    {
+      "m": 6,
+      "r": 3,
+      "t1": 4,
+      "t2": 6,
+      "w": 4,
+      "l": 6,
+      "p": 1,
+      "t1_from": {
+        "w": 3
+      },
+      "t2_from": {
+        "w": 4
+      }
+    },
+    {
+      "m": 7,
+      "r": 3,
+      "t1": 9,
+      "t2": 12,
+      "w": 9,
+      "l": 12,
+      "p": 3,
+      "t1_from": {
+        "l": 3
+      },
+      "t2_from": {
+        "l": 4
+      }
+    }
+  ],
+  "week_15": [
+    {
+      "roster_id": 1,
+      "matchup_id": null,
+      "points": 9999.0,
+      "custom_points": null
+    },
+    {
+      "roster_id": 3,
+      "matchup_id": null,
+      "points": 9999.0,
+      "custom_points": null
+    },
+    {
+      "roster_id": 10,
+      "matchup_id": 1,
+      "points": 89.7,
+      "custom_points": null
+    },
+    {
+      "roster_id": 8,
+      "matchup_id": 2,
+      "points": 91.16,
+      "custom_points": null
+    },
+    {
+      "roster_id": 11,
+      "matchup_id": 2,
+      "points": 98.97,
+      "custom_points": null
+    },
+    {
+      "roster_id": 5,
+      "matchup_id": 1,
+      "points": 95.35,
+      "custom_points": null
+    },
+    {
+      "roster_id": 7,
+      "matchup_id": 3,
+      "points": 95.89,
+      "custom_points": null
+    },
+    {
+      "roster_id": 2,
+      "matchup_id": 4,
+      "points": 96.54,
+      "custom_points": null
+    },
+    {
+      "roster_id": 12,
+      "matchup_id": 4,
+      "points": 92.24,
+      "custom_points": null
+    },
+    {
+      "roster_id": 9,
+      "matchup_id": 3,
+      "points": 89.43,
+      "custom_points": null
+    },
+    {
+      "roster_id": 6,
+      "matchup_id": null,
+      "points": 9999.0,
+      "custom_points": null
+    },
+    {
+      "roster_id": 4,
+      "matchup_id": null,
+      "points": 9999.0,
+      "custom_points": null
+    }
+  ],
+  "teams": [
+    {
+      "rosterId": 1,
+      "managerId": "MGR-002",
+      "rank": 1
+    },
+    {
+      "rosterId": 2,
+      "managerId": "MGR-008",
+      "rank": 8
+    },
+    {
+      "rosterId": 3,
+      "managerId": "MGR-010",
+      "rank": 2
+    },
+    {
+      "rosterId": 4,
+      "managerId": "MGR-012",
+      "rank": 12
+    },
+    {
+      "rosterId": 5,
+      "managerId": "MGR-009",
+      "rank": 6
+    },
+    {
+      "rosterId": 6,
+      "managerId": "MGR-007",
+      "rank": 11
+    },
+    {
+      "rosterId": 7,
+      "managerId": "MGR-005",
+      "rank": 7
+    },
+    {
+      "rosterId": 8,
+      "managerId": "MGR-006",
+      "rank": 4
+    },
+    {
+      "rosterId": 9,
+      "managerId": "MGR-003",
+      "rank": 10
+    },
+    {
+      "rosterId": 10,
+      "managerId": "MGR-001",
+      "rank": 3
+    },
+    {
+      "rosterId": 11,
+      "managerId": "MGR-004",
+      "rank": 5
+    },
+    {
+      "rosterId": 12,
+      "managerId": "MGR-011",
+      "rank": 9
+    }
+  ],
+  "fixtureDescription": "SYNTHETIC REHEARSAL ONLY \u2014 not league results"
+}

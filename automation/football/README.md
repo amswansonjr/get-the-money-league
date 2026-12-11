@@ -12,7 +12,7 @@ Workbook bytes, collected inputs and outputs stay in the temporary runner worksp
 
 Free-only guards stop on file/storage limits. No paid runner, storage upgrade or subscription is authorized. Scheduling and publication must be connected and rehearsed separately.
 
-The `website` and `workbook` folders reuse the established local updater/exporter. Header edits and website template hashes preserve reviewed presentation changes; upstream template changes stop preparation for reconciliation. Missing projections produce the updater's explicit warnings rather than invented awards. Postseason processing remains outside this validated regular-season workflow.
+The `website` and `workbook` folders reuse the established local updater/exporter. Header edits and website template hashes preserve reviewed presentation changes; upstream template changes stop preparation for reconciliation. Missing projections produce the updater's explicit warnings rather than invented awards. Postseason processing validates the saved championship and loser-advances brackets, then writes factual results to both Excel candidates and the website candidate.
 
 ## Playoff Calculator
 
@@ -24,4 +24,6 @@ Run `node --test automation/football/tests/playoff-engine.test.cjs` to verify sc
 
 ## Postseason Page
 
-`postseason.html` uses the saved `postseason-data.json` archive. Before final regular-season standings, it shows bracket structure without predicted participants. The exporter checks six-team membership and championship/top-two versus Loser’s Bracket/bottom-two byes before accepting saved official brackets. Source scores are only included through the confirmed completed week. The regular-season workbook updater still deliberately stops at completed Week 15; postseason workbook/recap ingestion needs its separate validation before that run is enabled.
+`postseason.html` uses the saved `postseason-data.json` archive. Before final regular-season standings, it shows bracket structure without predicted participants. The exporter checks six-team membership and championship/top-two versus Loser’s Bracket/bottom-two byes before accepting saved official brackets. Source scores are only included through the confirmed completed week. Weeks 15–17 contain 4, 6 and 4 played matchups. Bye teams and unused matchup slots are excluded from scores and awards. Regular-season records, Points For and Points Against remain frozen after Week 14. Postseason H2H uses the actual higher-scoring winner; in the Loser’s Bracket the lower-scoring team advances toward the Sacko. Completed Week 17 writes all final placements and the championship/Sacko records. No league results are generated for Week 18. Annual setup must still validate league identity and format.
+
+Synthetic rehearsals carry a visible warning and cannot be approved for production delivery. The isolated delivery test uses disposable storage and virtual destinations; it never writes to GitHub or OneDrive. Website, private-master and viewing-copy delivery remain separately verified. Generated homepage/recap snapshot blocks are normalized for template comparison; edits outside those exact blocks still stop preparation for reconciliation.

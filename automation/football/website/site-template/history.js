@@ -10,7 +10,7 @@ async function loadHistory() {
     const years = new Set();
     for (const season of data.seasons) {
       if (!Number.isInteger(season.year) || season.year < 2010 || season.year > 2026 || years.has(season.year) ||
-          season.status !== (season.year === 2026 ? 'In progress' : 'Complete') ||
+          !(season.year===2026?['In progress','Complete']:['Complete']).includes(season.status) ||
           typeof season.platform !== 'string' || !Array.isArray(season.notes) ||
           !season.notes.every(n => typeof n === 'string') || !Array.isArray(season.champions) ||
           !season.champions.every(n => typeof n === 'string') ||

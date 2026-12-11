@@ -15,12 +15,10 @@ def completed_week(state,scoreboard):
  if int(scoreboard.get('week',{}).get('number',0))!=current:raise ValueError('NFL scoreboard week does not match Sleeper state.')
  events=scoreboard.get('events',[])
  if not events:raise ValueError('NFL game-status response is empty.')
- if current>14:
-  # Tuesday after Week 14 can already be labeled Week 15 by Sleeper.
-  if current==15 and not any(e.get('status',{}).get('type',{}).get('completed') is True for e in events):return 14
-  raise ValueError('Postseason requires the separately validated bracket workflow. No workbook changed.')
+ if not 1<=current<=18:raise ValueError('NFL week outside the supported league calendar.')
  if all(e.get('status',{}).get('type',{}).get('completed') is True for e in events):last=current
- return max(0,min(last,14))
+ return max(0,min(last,17))
+
 class Book:
  def __init__(self,path):
   with zipfile.ZipFile(path) as z:self.files={n:z.read(n) for n in z.namelist()}
@@ -99,8 +97,14 @@ class Book:
    # Excel's dimension is advisory; remove stale bounds after new report rows.
    raw=re.sub(r'<(?:\w+:)?dimension\b[^>]*/>','',raw)
    self.files[self.paths[n]]=raw.encode('utf-8')
-  # Existing workbook calculation settings remain untouched. Saved caches are
-  # current even when the user's Excel application is in manual calculation.
+  # Set calculation behavior on this workbook only; preserve all unrelated OPC parts.
+  calc=self.wb.find(q('calcPr'))
+  if calc is None:raise ValueError('Workbook calculation settings need review.')
+  calc.attrib.update(calcMode='autoNoTable',iterate='1',iterateCount='100',iterateDelta='0.001')
+  raw=self.files['xl/workbook.xml'].decode('utf-8')
+  raw,count=re.subn(r'<(?:\w+:)?calcPr\b[^>]*/>',lambda _:E.tostring(calc,encoding='unicode'),raw,count=1)
+  if count!=1:raise ValueError('Workbook calculation element needs review.')
+  self.files['xl/workbook.xml']=raw.encode('utf-8')
   with zipfile.ZipFile(path,'w',zipfile.ZIP_DEFLATED) as z:
    for n,b in self.files.items():z.writestr(n,b)
 def translate(formula,delta,col_delta=0):
@@ -192,6 +196,7 @@ def rebuild_records(b,rows):
   elif fmt in styles:b.cells[n]['C'+str(rr)].set('s',styles[fmt])
  merges.set('count',str(len(merges)))
 def update(b,data,last,stamp):
+ completed=last;last=min(last,14)
  league=data['league'];assert str(league['season'])==str(SEASON) and league['league_id']==LEAGUE
  if league['settings'].get('playoff_week_start')!=15:raise ValueError('Regular-season rules changed; review required.')
  roster_map={str(b.values['Season History Data','B'+str(r)]):r for r in data_rows(b,'Season History Data') if b.values.get(('Season History Data','A'+str(r)))==SEASON}
@@ -228,6 +233,8 @@ def update(b,data,last,stamp):
   source_row=roster_map[str(rid)];manager=b.values['Season History Data','D'+str(source_row)];managerid=b.values['Season History Data','C'+str(source_row)]
   for c,v in enumerate([year,week,None,managerid,manager,mid,points,None,None,'Played'],1):b.set(n,colname(c)+str(nextrow),v)
   nextrow+=1
+ from postseason_flow import apply as apply_postseason
+ postseason=apply_postseason(b,data,completed)
  e=b.engine();ordered=sorted(roster_map.values(),key=lambda r:(e.cell('Season History Data','M'+str(r)),-e.cell('Season History Data','H'+str(r))))
  for rr,sr in enumerate(ordered,4):
   for c,source in [('A','D'),('B','E'),('C','M'),('D','N'),('F','F'),('G','G'),('H','H'),('I','I'),('K','O')]:b.set('Season History',c+str(rr),None,f"'Season History Data'!{source}{sr}")
@@ -240,18 +247,21 @@ def update(b,data,last,stamp):
   detail=[e.cell('H2H Detail',colname(c)+str(rr)) for c in range(1,16)]
   vals=[detail[0],detail[1],sum(detail[2:5]),detail[2],detail[3],sum(detail[5:11]),detail[5]+detail[8],detail[6]+detail[9],detail[4],detail[7]+detail[10]]
   for c,v in enumerate(vals,1):b.set('Head to Head',colname(c)+str(rr),v)
- games=last*6;b.set('HQ Dashboard','B19','2026 results through Week '+str(last));b.set('HQ Dashboard','B36','REFRESH COMPLETE');b.set('HQ Dashboard','B37',stamp);b.set('HQ Dashboard','B38','2026 Week '+str(last));b.set('HQ Dashboard','B39','Sleeper scores + NFL completion check')
+ games=last*6+len(postseason['games']);b.set('HQ Dashboard','B19','2026 results through Week '+str(completed));b.set('HQ Dashboard','B36','REFRESH COMPLETE');b.set('HQ Dashboard','B37',stamp);b.set('HQ Dashboard','B38','2026 Week '+str(completed));b.set('HQ Dashboard','B39','Sleeper scores + NFL completion check')
  decisive=0
  for week in range(1,last+1):
   pairs=collections.defaultdict(list)
   for record in data['week_'+str(week)]:pairs[record['matchup_id']].append(record.get('custom_points') if record.get('custom_points') is not None else record['points'])
   decisive+=sum(a!=z for a,z in pairs.values())
- for a,v in [('N2','LIVE REFRESH VALIDATION'),('O3',games),('O4',last*12),('O5',decisive),('O6',decisive),('O7','Launcher; no Power Query required')]:b.set('Refresh Instructions',a,v)
+ b.set('Refresh Instructions','N5','Expected Regular-season Wins');b.set('Refresh Instructions','N6','Expected Regular-season Losses')
+ for a,v in [('N2','LIVE REFRESH VALIDATION'),('O3',games),('O4',games*2),('O5',decisive),('O6',decisive),('O7','Launcher; no Power Query required')]:b.set('Refresh Instructions',a,v)
  # Replace the original dashboard snapshot counts with live counts.
  b.set('HQ Dashboard','B10',len([1 for r in data_rows(b,'Matchups') if e.cell('Matchups','A'+str(r))]));b.set('HQ Dashboard','B9',2*b.values['HQ Dashboard','B10'])
  for n in ['README','History Notes']:
   for (sn,a),v in list(b.values.items()):
    if sn==n and isinstance(v,str) and ('2026' in v and ('Week 7' in v or 'week 7' in v)):b.set(n,a,v.replace('Week 7','Week '+str(last)).replace('week 7','week '+str(last)))
+ if data.get('collection-metadata',{}).get('isRehearsal'):
+  b.set('HQ Dashboard','B36','REHEARSAL ONLY');b.set('HQ Dashboard','B39','Synthetic postseason results; not for publication.')
  e=b.engine()
  if 'Settings Change Review' in b.roots:
   from settings_review import update_review
@@ -260,7 +270,7 @@ def update(b,data,last,stamp):
  assert e.cell('HQ Dashboard','B20')==games
  assert sum(e.cell('Season History Data','F'+str(r)) for r in roster_map.values())==sum(e.cell('Season History Data','G'+str(r)) for r in roster_map.values())
  assert sum(e.cell('Season History Data','P'+str(r)) for r in roster_map.values())==last*12
- return {'completed_week':last,'completed_2026_games':games,'formulas_recalculated':len(e.cache),'record_rows':len(rows)}
+ return {'completed_week':completed,'regular_completed_week':last,'completed_2026_games':games,'postseason_games':len(postseason['games']),'formulas_recalculated':len(e.cache),'record_rows':len(rows)}
 def main():
  ap=argparse.ArgumentParser();ap.add_argument('--workbook',type=Path);ap.add_argument('--data-dir',type=Path);ap.add_argument('--output',type=Path);args=ap.parse_args()
  folder=Path(__file__).resolve().parent;target=args.workbook or folder/'GET_THE_MONEY_LEAGUE_HEADQUARTERS_V7_MASTER.xlsx';output=args.output or target
@@ -270,13 +280,13 @@ def main():
  if args.data_dir:
   data={p.stem:json.loads(p.read_text()) for p in args.data_dir.glob('*.json')}
  else:
-  base='https://api.sleeper.app/v1/league/'+LEAGUE;urls={'league':base,'rosters':base+'/rosters','state':'https://api.sleeper.app/v1/state/nfl'};urls.update({'week_'+str(w):base+'/matchups/'+str(w) for w in range(1,19)})
+  base='https://api.sleeper.app/v1/league/'+LEAGUE;urls={'league':base,'rosters':base+'/rosters','state':'https://api.sleeper.app/v1/state/nfl','winners_bracket':base+'/winners_bracket','losers_bracket':base+'/losers_bracket'};urls.update({'week_'+str(w):base+'/matchups/'+str(w) for w in range(1,19)})
   with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:data=dict(zip(urls,pool.map(get,urls.values())))
   data['scoreboard']=get('https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week='+str(data['state']['week']))
  for n,v in data.items():(run/(n+'.json')).write_text(json.dumps(v,indent=2))
  last=completed_week(data['state'],data['scoreboard']);print('Completed through Week',last,flush=True)
  b=Book(target);prior=b.engine().cell('HQ Dashboard','B20') or 0
- if last*6<prior:raise ValueError('Source would roll back already completed weeks. No workbook changed.')
+ if min(last,14)*6+sum({15:4,16:6,17:4}[w] for w in (15,16,17) if w<=last)<prior:raise ValueError('Source would roll back already completed weeks. No workbook changed.')
  print('Updating reports and recalculating saved values…',flush=True);report=update(b,data,last,stamp.strftime('%Y-%m-%d %H:%M %Z'))
  fd,tmp=tempfile.mkstemp(suffix='.xlsx',dir=output.parent);os.close(fd)
  try:

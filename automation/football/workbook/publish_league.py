@@ -98,13 +98,21 @@ def validate(path,public=False):
     for c in r.findall('.//'+q('c')):
      if c.get('t')=='e':raise ValueError('Saved formula error in '+n+'!'+c.get('r'))
  b=Book(path);gamecell=b.cells['HQ Dashboard']['B20'];gamevalue=gamecell.find(q('v'));games=float(gamevalue.text) if gamevalue is not None else None
- if not isinstance(games,(int,float)) or games<0 or games%6:raise ValueError('Invalid completed-game count.')
+ if not isinstance(games,(int,float)) or games<0 or games%1:raise ValueError('Invalid completed-game count.')
  for row in range(3,7):
   c=b.cells.get('Refresh Instructions',{}).get('Q'+str(row))
   if c is not None:
    value=c.find(q('v'))
    if value is not None and value.text!='PASS':raise ValueError('Live refresh validation did not pass.')
- return {'sha256':hashlib.sha256(Path(path).read_bytes()).hexdigest(),'sheets':len(names),'completed_games_2026':int(games)}
+ def cached(sheet,a):
+  c=b.cells[sheet].get(a);v=c.find(q('v')) if c is not None else None
+  return v.text if v is not None else b.values.get((sheet,a))
+ current=[r for r in range(2,2000) if str(cached('Matchups','A'+str(r)))=='2026'];regular=[r for r in current if cached('Matchups','C'+str(r))=='Regular season'];post=[r for r in current if r not in regular]
+ if len(current)!=games:raise ValueError('Workbook game count disagrees with current matchup rows.')
+ for week,expected in ((15,4),(16,6),(17,4)):
+  actual=sum(int(float(cached('Matchups','B'+str(r))))==week for r in post)
+  if actual not in (0,expected):raise ValueError('Incomplete postseason week in workbook.')
+ return {'regular_completed_games_2026':len(regular),'postseason_completed_games_2026':len(post),'completed_through_week':max([int(float(cached('Matchups','B'+str(r)))) for r in current],default=0),'sha256':hashlib.sha256(Path(path).read_bytes()).hexdigest(),'sheets':len(names),'completed_games_2026':int(games)}
 def commit_pair(master_stage,master,public_stage,published,backups):
  stamp=datetime.datetime.now().strftime('%Y%m%d-%H%M%S')+'-'+uuid.uuid4().hex[:6];backups.mkdir(parents=True,exist_ok=True);previous={}
  for kind,path in [('master',master),('published',published)]:
