@@ -4,8 +4,8 @@
   "throughWeek": 14,
   "regularSeasonThroughWeek": 14,
   "sourceWorkbook": "Review - Private Master.xlsx",
-  "sourceSha256": "54ac5598611734e95adec8dd16dec69eaccdbb61b8fbbbb9eb3a763d9c5e59fa",
-  "sourceUpdatedAt": "2026-12-15 13:57 UTC",
+  "sourceSha256": "2b58bf4fe0a0f48dbe4d63cb4b5fc602ec0634ac8cfd6b110af744a30a5b1ee2",
+  "sourceUpdatedAt": "2026-12-15 17:15 UTC",
   "editorialStatus": "Published weekly recap archive; saved workbook results.",
   "managers": [
     {
@@ -4080,8 +4080,7 @@
         }
       ],
       "artwork": "recap-week-14-2026.png",
-      "artworkAlt": "Week 14 Six In. Six Out.: all twelve managers, final regular-season standings, championship and Loser’s Bracket byes, and eight verified team awards.",
-      "artworkNotes": []
+      "artworkAlt": "Week 14 Six In. Six Out.: all twelve managers, final regular-season standings, championship and Loser’s Bracket byes, and eight verified team awards."
     }
   ]
 }

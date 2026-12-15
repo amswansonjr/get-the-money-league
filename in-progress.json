@@ -5,7 +5,7 @@
   "status": "upcoming",
   "completedThroughWeek": 14,
   "regularThroughWeek": 14,
-  "collectedAt": "2026-12-15 07:57 CST",
+  "collectedAt": "2026-12-15 11:15 CST",
   "liveRefresh": false,
   "matches": [
     {
@@ -17,14 +17,14 @@
           "manager": "Terrance Green",
           "points": 0.0,
           "record": "8–6",
-          "projectedPoints": 88.82
+          "projectedPoints": 100.0
         },
         {
           "managerId": "MGR-005",
           "manager": "Aaron Blank",
           "points": 0.0,
           "record": "8–6",
-          "projectedPoints": 112.52
+          "projectedPoints": 111.17
         }
       ]
     },
@@ -37,14 +37,14 @@
           "manager": "Andrew Swanson",
           "points": 0.0,
           "record": "8–6",
-          "projectedPoints": 112.04
+          "projectedPoints": 111.36
         },
         {
           "managerId": "MGR-010",
           "manager": "Bryan Norman",
           "points": 0.0,
           "record": "9–5",
-          "projectedPoints": 98.8
+          "projectedPoints": 97.38
         }
       ]
     },
@@ -57,14 +57,14 @@
           "manager": "Ely Ibrahim",
           "points": 0.0,
           "record": "5–9",
-          "projectedPoints": 107.91
+          "projectedPoints": 108.0
         },
         {
           "managerId": "MGR-004",
           "manager": "Rhea Nelson",
           "points": 0.0,
           "record": "7–7",
-          "projectedPoints": 122.89
+          "projectedPoints": 120.86
         }
       ]
     },
@@ -77,14 +77,14 @@
           "manager": "Mike Taylor",
           "points": 0.0,
           "record": "7–7",
-          "projectedPoints": 106.17
+          "projectedPoints": 109.82
         },
         {
           "managerId": "MGR-011",
           "manager": "DJ Searcy",
           "points": 0.0,
           "record": "5–9",
-          "projectedPoints": 87.98
+          "projectedPoints": 88.28
         }
       ]
     }
