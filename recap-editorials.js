@@ -364,5 +364,96 @@ const recapEditorials = {
         "streak": "W1"
       }
     ]
+  },
+  "2026-14": {
+    "title": "Six In. Six Out.",
+    "subtitle": "The playoff field is set. Two byes earned. Six teams outside the rope.",
+    "ordering": "standings",
+    "entries": [
+      {
+        "rank": 1,
+        "managerId": "MGR-002",
+        "headline": "THE BYE STARTED TWO WEEKS AGO.",
+        "body": "Ryan finishes 11–3, first in season scoring and safely in the No. 1 seed. Then his little sister beats him 138.08–88.58, hands him Biggest Blowout and leaves him with Below Expectation at 20.76% under his projection. His last two scores are 69.54 and 88.58. The crown is real. So is the smell coming from that offense. He gets a week off to figure out why everybody outside the VIP section suddenly wants to play him. ‘I didn’t do fucking shit’ is a strong speech from the man who has recently started providing supporting evidence.",
+        "streak": "L2"
+      },
+      {
+        "rank": 2,
+        "managerId": "MGR-006",
+        "headline": "THE BEAR TOOK THE LAST WEEK OFF. NEXT WEEK, THAT IS.",
+        "body": "Aniwar beat Henry 134.68–117.04, finished 9–5 and took the second bye on Points For, 1,575.90 to Bryan’s 1,541.40. That is a 34.50-point advantage in the column that mattered. JSN supplied 38.60 and WR of the Week. Bryan needed to win to avoid this conversation. Aniwar handled his own game and let Ely handle the rest. The bear is in the VIP section with a full week to watch everybody else get hurt feelings.",
+        "streak": "W1"
+      },
+      {
+        "rank": 3,
+        "managerId": "MGR-010",
+        "headline": "GIBBS TOOK ONE WEEK OFF.",
+        "body": "Gibbs took one week off, and Bryan’s entire contribution to securing a bye was proving he couldn’t win without him. Ely beat him 104.86–104.74. Twelve hundredths of a point. Bryan finishes 9–5, loses the second seed on Points For and now has to play Swanson instead of watching the first round from the couch. The saved all-time matchup favors Bryan 10–8. That is useful history. Unfortunately, history has not agreed to set his lineup this week.",
+        "streak": "L1"
+      },
+      {
+        "rank": 4,
+        "managerId": "MGR-009",
+        "headline": "THE LIGHTS ARE BRIGHT. THE LINEUP WAS RIGHT.",
+        "body": "Terrance arrived at his first championship-playoff appearance in the saved league history by beating DJ 134.44–94.24 and making every available lineup decision correctly. Best Manager: 100% efficiency. Overachiever: 35.27% above a 99.39 projection. Kelce took TE of the Week with 19.50; Indianapolis supplied DEF of the Week with 20.00. The snake did not slither through a cracked door. He kicked it open. Blank is next, and their saved all-time series is tied 2–2. Somebody gets to act like the bigger problem by the end of Round 1.",
+        "streak": "W1"
+      },
+      {
+        "rank": 5,
+        "managerId": "MGR-005",
+        "headline": "JOSH ALLEN HAS BEEN LISTED AS YOUR TRANSPORTATION.",
+        "body": "Blank beat Swanson 118.74–112.68, secured the fifth seed and climbed into the playoffs on Josh Allen’s back. Allen scored 42.14—35.49% of Blank’s entire total—and won QB of the Week. Swanson spent the weekend cheering for the exact quarterback doing this to him. Beautiful Bills football. Absolutely disgusting fantasy consequences. Blank gets Terrance in a 2–2 all-time rivalry, and the piggyback ride now has to make it through the first round.",
+        "streak": "W3"
+      },
+      {
+        "rank": 6,
+        "managerId": "MGR-001",
+        "headline": "GO BILLS. CONGRATULATIONS, BLANK.",
+        "body": "Swanson wore the right jersey and rooted for the wrong outcome for his fantasy team. Allen put up 42.14 for Blank, who won by 6.06 and jumped him in the standings. Swanson finishes 8–6 in sixth after allowing the fewest points in the league, 1,384.68. Even with that kind of defensive hospitality, he still found a way to make the entrance dramatic. Now he gets Bryan, who leads their saved all-time series 10–8. The Bills jersey can stay. It might need to spend the fantasy matchup facing the wall.",
+        "streak": "L2"
+      },
+      {
+        "rank": 7,
+        "managerId": "MGR-008",
+        "headline": "I’M DOING MY PART. NOBODY ELSE DID HIS.",
+        "body": "Mike beat Craig 95.10–85.12 and finished 7–7. He also finished second in season scoring with 1,589.70, behind only Ryan. None of that moved the rope. Blank and Terrance both won, the six playoff spots filled and the two trophies in Mike’s team name were sent to the Loser’s Bracket with him. He did his part this week. The standings did not give a fuck. DJ is next; their saved all-time series is tied 7–7. It is a very competitive rivalry being played in a deeply unglamorous room.",
+        "streak": "W2"
+      },
+      {
+        "rank": 8,
+        "managerId": "MGR-004",
+        "headline": "BEAT YOUR BROTHER. STILL NOT ON THE LIST.",
+        "body": "Rhea scored 138.08, won Highest Scorer, beat Ryan by 49.50 and collected Biggest Blowout. Chuba Hubbard’s 38.50 earned RB of the Week. She finished 7–7, fourth in season scoring and first in the very specific category of ruining Ryan’s morning. She also had the most points scored against her all season: 1,696.06. That is a lot of everybody else’s bullshit to absorb. ‘I’m doing my part’ is accurate. So is the bouncer pointing her toward Ely in the Loser’s Bracket. The wine comes with her. Ryan’s dignity does not.",
+        "streak": "W2"
+      },
+      {
+        "rank": 9,
+        "managerId": "MGR-007",
+        "headline": "UNPLUGGED THE DEFENSE. LEFT THE REST OF THE POINTS ON THE BENCH.",
+        "body": "Ely beat Bryan by 0.12, climbed to ninth at 5–9 and escaped the Loser’s Bracket bye. He deliberately left DEF empty to protect the lead. That was not his only bench decision: his legal optimal lineup was worth 158.26, leaving him at 66.26% efficiency and earning Worst Manager. All three defenses he rostered ultimately scored positive points, so the unplugging was not needed in hindsight. Sam Darnold’s 39.36 was QB Benchwarmer of the Week. The win counts. The coaching clinic has been canceled. Rhea is next.",
+        "streak": "W3"
+      },
+      {
+        "rank": 10,
+        "managerId": "MGR-011",
+        "headline": "THE MASK APPEARS TO BE HIDING BACK TEARS.",
+        "body": "DJ lost 134.44–94.24 to Terrance and finished 5–9 in tenth. He also finished last in season scoring with 1,325.44. The pink hat remains composed. The mask appears to be hiding back tears. At least there is no Loser’s Bracket bye: DJ gets an immediate chance to beat Mike and step away from the Sacko path. Their saved all-time record is 7–7. Nobody has to explain the stakes. One of them is going to explain the loss for the rest of the week.",
+        "streak": "L3"
+      },
+      {
+        "rank": 11,
+        "managerId": "MGR-003",
+        "headline": "A WEEK OFF FROM THIS TEAM IS A PUBLIC SERVICE.",
+        "body": "Henry scored 117.04 and still lost to Aniwar by 17.64, finishing 4–10 in eleventh. That earns a Loser’s Bracket bye, which sounds generous until you remember where the losing teams advance. The Eagles mascot is distraught. The fantasy lineup has not offered comfort. He now gets to watch the first round and wait for another loss to send him an opponent. A bye gives you rest. It does not give you distance from the TikTok punishment.",
+        "streak": "L2"
+      },
+      {
+        "rank": 12,
+        "managerId": "MGR-012",
+        "headline": "THE LOWEST SCORE FOUND ITS NATURAL HABITAT.",
+        "body": "Craig scored 85.12, lost to Mike by 9.98 and took Lowest Scorer into a 3–11 finish. Jonathan Taylor’s 21.50 sat on his bench and won RB Benchwarmer of the Week. The twelfth seed gets a Loser’s Bracket bye and a very uncomfortable interest in which first-round loser comes next. Everybody upstairs is discussing a championship. Craig’s side of the building is trying to avoid becoming a dance account. The tripod is not a trophy.",
+        "streak": "L1"
+      }
+    ]
   }
 };

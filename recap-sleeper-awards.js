@@ -1960,5 +1960,163 @@ const sleeperWeeklyAwards = {
       "group": "bench",
       "source": "saved_lineup"
     }
+  ],
+  "2026-14": [
+    {
+      "title": "Highest Scorer 😎",
+      "points": 138.08,
+      "ids": [
+        "MGR-004"
+      ],
+      "description": "Calculated from saved team scores.",
+      "group": "team",
+      "source": "saved_scores"
+    },
+    {
+      "title": "Lowest Scorer 💩",
+      "points": 85.12,
+      "ids": [
+        "MGR-012"
+      ],
+      "description": "Calculated from saved team scores.",
+      "group": "team",
+      "source": "saved_scores"
+    },
+    {
+      "title": "Biggest Blowout 😂",
+      "managerId": "MGR-004",
+      "points": 138.08,
+      "description": "Over Ryan Nelson by 49.50 points.",
+      "group": "team",
+      "source": "saved_scores"
+    },
+    {
+      "title": "Narrow Victory 😱",
+      "managerId": "MGR-007",
+      "points": 104.86,
+      "description": "Over Bryan Norman by 0.12 points.",
+      "group": "team",
+      "source": "saved_scores"
+    },
+    {
+      "title": "Best Manager 🔥",
+      "managerId": "MGR-009",
+      "points": 134.44,
+      "description": "100.00% lineup efficiency; 134.44 possible points.",
+      "group": "team",
+      "source": "calculated_lineup",
+      "optimalPoints": 134.44,
+      "efficiencyPercent": 100.0
+    },
+    {
+      "title": "Worst Manager 🤔",
+      "managerId": "MGR-007",
+      "points": 104.86,
+      "description": "66.26% lineup efficiency; 158.26 possible points.",
+      "group": "team",
+      "source": "calculated_lineup",
+      "optimalPoints": 158.26,
+      "efficiencyPercent": 66.25805636294704
+    },
+    {
+      "title": "Overachiever 🤓",
+      "managerId": "MGR-009",
+      "points": 134.44,
+      "description": "+35.27% versus 99.39 projected points.",
+      "group": "team",
+      "source": "calculated_projection",
+      "projectedPoints": 99.39,
+      "projectionChangePercent": 35.26511721501157
+    },
+    {
+      "title": "Below Expectation 💀",
+      "managerId": "MGR-002",
+      "points": 88.58,
+      "description": "-20.76% versus 111.78 projected points.",
+      "group": "team",
+      "source": "calculated_projection",
+      "projectedPoints": 111.78,
+      "projectionChangePercent": -20.755054571479693
+    },
+    {
+      "title": "QB of the Week ⭐",
+      "managerId": "MGR-005",
+      "points": 42.14,
+      "description": "Josh Allen",
+      "group": "starter",
+      "source": "saved_lineup"
+    },
+    {
+      "title": "RB of the Week ⭐",
+      "managerId": "MGR-004",
+      "points": 38.5,
+      "description": "Chuba Hubbard",
+      "group": "starter",
+      "source": "saved_lineup"
+    },
+    {
+      "title": "WR of the Week ⭐",
+      "managerId": "MGR-006",
+      "points": 38.6,
+      "description": "Jaxon Smith-Njigba",
+      "group": "starter",
+      "source": "saved_lineup"
+    },
+    {
+      "title": "TE of the Week ⭐",
+      "managerId": "MGR-009",
+      "points": 19.5,
+      "description": "Travis Kelce",
+      "group": "starter",
+      "source": "saved_lineup"
+    },
+    {
+      "title": "DEF of the Week ⭐",
+      "managerId": "MGR-009",
+      "points": 20.0,
+      "description": "Indianapolis Colts",
+      "group": "starter",
+      "source": "saved_lineup"
+    },
+    {
+      "title": "QB Benchwarmer of the Week 👀",
+      "managerId": "MGR-007",
+      "points": 39.36,
+      "description": "Sam Darnold",
+      "group": "bench",
+      "source": "saved_lineup"
+    },
+    {
+      "title": "RB Benchwarmer of the Week 👀",
+      "managerId": "MGR-012",
+      "points": 21.5,
+      "description": "Jonathan Taylor",
+      "group": "bench",
+      "source": "saved_lineup"
+    },
+    {
+      "title": "WR Benchwarmer of the Week 👀",
+      "managerId": "MGR-003",
+      "points": 17.2,
+      "description": "Tre Tucker",
+      "group": "bench",
+      "source": "saved_lineup"
+    },
+    {
+      "title": "TE Benchwarmer of the Week 👀",
+      "managerId": "MGR-004",
+      "points": 7.2,
+      "description": "Pat Freiermuth",
+      "group": "bench",
+      "source": "saved_lineup"
+    },
+    {
+      "title": "DEF Benchwarmer of the Week 👀",
+      "managerId": "MGR-002",
+      "points": 18.0,
+      "description": "Cincinnati Bengals",
+      "group": "bench",
+      "source": "saved_lineup"
+    }
   ]
 };

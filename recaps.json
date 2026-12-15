@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "season": 2026,
-  "throughWeek": 13,
-  "regularSeasonThroughWeek": 13,
+  "throughWeek": 14,
+  "regularSeasonThroughWeek": 14,
   "sourceWorkbook": "Review - Private Master.xlsx",
-  "sourceSha256": "40661367f54451fb858edb79be8da107b138a3de3a105ccfdbdad1e10d027633",
-  "sourceUpdatedAt": "2026-12-11 02:02 UTC",
+  "sourceSha256": "54ac5598611734e95adec8dd16dec69eaccdbb61b8fbbbb9eb3a763d9c5e59fa",
+  "sourceUpdatedAt": "2026-12-15 13:57 UTC",
   "editorialStatus": "Published weekly recap archive; saved workbook results.",
   "managers": [
     {
@@ -3797,6 +3797,291 @@
       ],
       "artwork": "recap-week-13-2026.png",
       "artworkAlt": "Week 13 Winter Is Coming: four playoff-bound managers, four contenders and four eliminated managers; final saved standings and eight weekly awards."
+    },
+    {
+      "season": 2026,
+      "week": 14,
+      "phase": "Regular season",
+      "regularThroughWeek": 14,
+      "activeManagerIds": [
+        "MGR-005",
+        "MGR-001",
+        "MGR-006",
+        "MGR-003",
+        "MGR-008",
+        "MGR-012",
+        "MGR-002",
+        "MGR-004",
+        "MGR-009",
+        "MGR-011",
+        "MGR-010",
+        "MGR-007"
+      ],
+      "headline": "Six In. Six Out.",
+      "story": "The playoff field is set. Aniwar takes the second bye, Blank rides Josh Allen past Swanson, and Rhea wins the week without getting past the rope.",
+      "highScore": {
+        "managerId": "MGR-004",
+        "manager": "Rhea Nelson",
+        "points": 138.08
+      },
+      "lowScore": {
+        "managerId": "MGR-012",
+        "manager": "Craig Lyons",
+        "points": 85.12
+      },
+      "closest": {
+        "season": 2026,
+        "week": 14,
+        "phase": "Regular season",
+        "managerA": "MGR-010",
+        "managerB": "MGR-007",
+        "scoreA": 104.74,
+        "scoreB": 104.86,
+        "winner": "MGR-007",
+        "awardedWinner": false,
+        "championshipFinal": false,
+        "sackoFinal": false,
+        "source": "Sleeper 2026 snapshot"
+      },
+      "biggestWin": {
+        "season": 2026,
+        "week": 14,
+        "phase": "Regular season",
+        "managerA": "MGR-002",
+        "managerB": "MGR-004",
+        "scoreA": 88.58,
+        "scoreB": 138.08,
+        "winner": "MGR-004",
+        "awardedWinner": false,
+        "championshipFinal": false,
+        "sackoFinal": false,
+        "source": "Sleeper 2026 snapshot"
+      },
+      "leagueTotal": 1328.3,
+      "median": 108.77,
+      "games": [
+        {
+          "season": 2026,
+          "week": 14,
+          "phase": "Regular season",
+          "managerA": "MGR-005",
+          "managerB": "MGR-001",
+          "scoreA": 118.74,
+          "scoreB": 112.68,
+          "winner": "MGR-005",
+          "awardedWinner": false,
+          "championshipFinal": false,
+          "sackoFinal": false,
+          "source": "Sleeper 2026 snapshot"
+        },
+        {
+          "season": 2026,
+          "week": 14,
+          "phase": "Regular season",
+          "managerA": "MGR-006",
+          "managerB": "MGR-003",
+          "scoreA": 134.68,
+          "scoreB": 117.04,
+          "winner": "MGR-006",
+          "awardedWinner": false,
+          "championshipFinal": false,
+          "sackoFinal": false,
+          "source": "Sleeper 2026 snapshot"
+        },
+        {
+          "season": 2026,
+          "week": 14,
+          "phase": "Regular season",
+          "managerA": "MGR-008",
+          "managerB": "MGR-012",
+          "scoreA": 95.1,
+          "scoreB": 85.12,
+          "winner": "MGR-008",
+          "awardedWinner": false,
+          "championshipFinal": false,
+          "sackoFinal": false,
+          "source": "Sleeper 2026 snapshot"
+        },
+        {
+          "season": 2026,
+          "week": 14,
+          "phase": "Regular season",
+          "managerA": "MGR-002",
+          "managerB": "MGR-004",
+          "scoreA": 88.58,
+          "scoreB": 138.08,
+          "winner": "MGR-004",
+          "awardedWinner": false,
+          "championshipFinal": false,
+          "sackoFinal": false,
+          "source": "Sleeper 2026 snapshot"
+        },
+        {
+          "season": 2026,
+          "week": 14,
+          "phase": "Regular season",
+          "managerA": "MGR-009",
+          "managerB": "MGR-011",
+          "scoreA": 134.44,
+          "scoreB": 94.24,
+          "winner": "MGR-009",
+          "awardedWinner": false,
+          "championshipFinal": false,
+          "sackoFinal": false,
+          "source": "Sleeper 2026 snapshot"
+        },
+        {
+          "season": 2026,
+          "week": 14,
+          "phase": "Regular season",
+          "managerA": "MGR-010",
+          "managerB": "MGR-007",
+          "scoreA": 104.74,
+          "scoreB": 104.86,
+          "winner": "MGR-007",
+          "awardedWinner": false,
+          "championshipFinal": false,
+          "sackoFinal": false,
+          "source": "Sleeper 2026 snapshot"
+        }
+      ],
+      "standings": [
+        {
+          "managerId": "MGR-002",
+          "manager": "Ryan Nelson",
+          "team": "400 DEGREEZ",
+          "wins": 11,
+          "losses": 3,
+          "ties": 0,
+          "pointsFor": 1653.76,
+          "pointsAgainst": 1396.72,
+          "rank": 1
+        },
+        {
+          "managerId": "MGR-006",
+          "manager": "Aniwar Ibrahim",
+          "team": "W's in spite of Marv",
+          "wins": 9,
+          "losses": 5,
+          "ties": 0,
+          "pointsFor": 1575.9,
+          "pointsAgainst": 1474.02,
+          "rank": 2
+        },
+        {
+          "managerId": "MGR-010",
+          "manager": "Bryan Norman",
+          "team": "The Struggle is Real",
+          "wins": 9,
+          "losses": 5,
+          "ties": 0,
+          "pointsFor": 1541.4,
+          "pointsAgainst": 1424.08,
+          "rank": 3
+        },
+        {
+          "managerId": "MGR-009",
+          "manager": "Terrance Green",
+          "team": "GreenMamba",
+          "wins": 8,
+          "losses": 6,
+          "ties": 0,
+          "pointsFor": 1549.34,
+          "pointsAgainst": 1562.08,
+          "rank": 4
+        },
+        {
+          "managerId": "MGR-005",
+          "manager": "Aaron Blank",
+          "team": "Pukakke",
+          "wins": 8,
+          "losses": 6,
+          "ties": 0,
+          "pointsFor": 1519.44,
+          "pointsAgainst": 1548.48,
+          "rank": 5
+        },
+        {
+          "managerId": "MGR-001",
+          "manager": "Andrew Swanson",
+          "team": "Son of a Swan",
+          "wins": 8,
+          "losses": 6,
+          "ties": 0,
+          "pointsFor": 1476.76,
+          "pointsAgainst": 1384.68,
+          "rank": 6
+        },
+        {
+          "managerId": "MGR-008",
+          "manager": "Mike Taylor",
+          "team": "The Trade Federation 🏆🏆",
+          "wins": 7,
+          "losses": 7,
+          "ties": 0,
+          "pointsFor": 1589.7,
+          "pointsAgainst": 1437.9,
+          "rank": 7
+        },
+        {
+          "managerId": "MGR-004",
+          "manager": "Rhea Nelson",
+          "team": "Catalina Wine Mixer",
+          "wins": 7,
+          "losses": 7,
+          "ties": 0,
+          "pointsFor": 1573.16,
+          "pointsAgainst": 1696.06,
+          "rank": 8
+        },
+        {
+          "managerId": "MGR-007",
+          "manager": "Ely Ibrahim",
+          "team": "Bi-Polar Boyz",
+          "wins": 5,
+          "losses": 9,
+          "ties": 0,
+          "pointsFor": 1429.36,
+          "pointsAgainst": 1526.56,
+          "rank": 9
+        },
+        {
+          "managerId": "MGR-011",
+          "manager": "DJ Searcy",
+          "team": "Free R Kelly",
+          "wins": 5,
+          "losses": 9,
+          "ties": 0,
+          "pointsFor": 1325.44,
+          "pointsAgainst": 1531.72,
+          "rank": 10
+        },
+        {
+          "managerId": "MGR-003",
+          "manager": "Henry Omehe",
+          "team": "The Hurts Locker",
+          "wins": 4,
+          "losses": 10,
+          "ties": 0,
+          "pointsFor": 1457.62,
+          "pointsAgainst": 1570.76,
+          "rank": 11
+        },
+        {
+          "managerId": "MGR-012",
+          "manager": "Craig Lyons",
+          "team": "Run CMC",
+          "wins": 3,
+          "losses": 11,
+          "ties": 0,
+          "pointsFor": 1434.5,
+          "pointsAgainst": 1573.32,
+          "rank": 12
+        }
+      ],
+      "artwork": "recap-week-14-2026.png",
+      "artworkAlt": "Week 14 Six In. Six Out.: all twelve managers, final regular-season standings, championship and Loser’s Bracket byes, and eight verified team awards.",
+      "artworkNotes": []
     }
   ]
 }

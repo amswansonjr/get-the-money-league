@@ -1,124 +1,90 @@
 {
   "schemaVersion": 1,
   "season": 2026,
-  "week": 14,
-  "status": "in_progress",
-  "completedThroughWeek": 13,
-  "regularThroughWeek": 13,
-  "collectedAt": "2026-12-10 20:02 CST",
+  "week": 15,
+  "status": "upcoming",
+  "completedThroughWeek": 14,
+  "regularThroughWeek": 14,
+  "collectedAt": "2026-12-15 07:57 CST",
   "liveRefresh": false,
   "matches": [
     {
+      "bracket": "championship",
       "matchupId": 1,
-      "teams": [
-        {
-          "managerId": "MGR-005",
-          "manager": "Aaron Blank",
-          "points": 0.0,
-          "record": "7–6",
-          "projectedPoints": null
-        },
-        {
-          "managerId": "MGR-001",
-          "manager": "Andrew Swanson",
-          "points": 0.0,
-          "record": "8–5",
-          "projectedPoints": null
-        }
-      ]
-    },
-    {
-      "matchupId": 2,
-      "teams": [
-        {
-          "managerId": "MGR-006",
-          "manager": "Aniwar Ibrahim",
-          "points": 0.0,
-          "record": "8–5",
-          "projectedPoints": null
-        },
-        {
-          "managerId": "MGR-003",
-          "manager": "Henry Omehe",
-          "points": 2.0,
-          "record": "4–9",
-          "projectedPoints": null
-        }
-      ]
-    },
-    {
-      "matchupId": 3,
-      "teams": [
-        {
-          "managerId": "MGR-008",
-          "manager": "Mike Taylor",
-          "points": 10.0,
-          "record": "6–7",
-          "projectedPoints": null
-        },
-        {
-          "managerId": "MGR-012",
-          "manager": "Craig Lyons",
-          "points": 0.0,
-          "record": "3–10",
-          "projectedPoints": null
-        }
-      ]
-    },
-    {
-      "matchupId": 4,
-      "teams": [
-        {
-          "managerId": "MGR-002",
-          "manager": "Ryan Nelson",
-          "points": 2.0,
-          "record": "11–2",
-          "projectedPoints": null
-        },
-        {
-          "managerId": "MGR-004",
-          "manager": "Rhea Nelson",
-          "points": 4.7,
-          "record": "6–7",
-          "projectedPoints": null
-        }
-      ]
-    },
-    {
-      "matchupId": 5,
       "teams": [
         {
           "managerId": "MGR-009",
           "manager": "Terrance Green",
-          "points": 1.6,
-          "record": "7–6",
-          "projectedPoints": null
+          "points": 0.0,
+          "record": "8–6",
+          "projectedPoints": 88.82
+        },
+        {
+          "managerId": "MGR-005",
+          "manager": "Aaron Blank",
+          "points": 0.0,
+          "record": "8–6",
+          "projectedPoints": 112.52
+        }
+      ]
+    },
+    {
+      "bracket": "championship",
+      "matchupId": 2,
+      "teams": [
+        {
+          "managerId": "MGR-001",
+          "manager": "Andrew Swanson",
+          "points": 0.0,
+          "record": "8–6",
+          "projectedPoints": 112.04
+        },
+        {
+          "managerId": "MGR-010",
+          "manager": "Bryan Norman",
+          "points": 0.0,
+          "record": "9–5",
+          "projectedPoints": 98.8
+        }
+      ]
+    },
+    {
+      "bracket": "losers",
+      "matchupId": 1,
+      "teams": [
+        {
+          "managerId": "MGR-007",
+          "manager": "Ely Ibrahim",
+          "points": 0.0,
+          "record": "5–9",
+          "projectedPoints": 107.91
+        },
+        {
+          "managerId": "MGR-004",
+          "manager": "Rhea Nelson",
+          "points": 0.0,
+          "record": "7–7",
+          "projectedPoints": 122.89
+        }
+      ]
+    },
+    {
+      "bracket": "losers",
+      "matchupId": 2,
+      "teams": [
+        {
+          "managerId": "MGR-008",
+          "manager": "Mike Taylor",
+          "points": 0.0,
+          "record": "7–7",
+          "projectedPoints": 106.17
         },
         {
           "managerId": "MGR-011",
           "manager": "DJ Searcy",
           "points": 0.0,
-          "record": "5–8",
-          "projectedPoints": null
-        }
-      ]
-    },
-    {
-      "matchupId": 6,
-      "teams": [
-        {
-          "managerId": "MGR-010",
-          "manager": "Bryan Norman",
-          "points": 0.0,
-          "record": "9–4",
-          "projectedPoints": null
-        },
-        {
-          "managerId": "MGR-007",
-          "manager": "Ely Ibrahim",
-          "points": 5.3,
-          "record": "4–9",
-          "projectedPoints": null
+          "record": "5–9",
+          "projectedPoints": 87.98
         }
       ]
     }
