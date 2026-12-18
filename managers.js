@@ -5,7 +5,7 @@ function buildProfiles(data) {
   const profiles = new Map(), years = new Set();
   for (const season of data.seasons) {
     if (!Number.isInteger(season.year) || season.year < 2010 || season.year > 2026 || years.has(season.year) ||
-        season.status !== (season.year === 2026 ? 'In progress' : 'Complete') ||
+        !(season.year === 2026 ? ['In progress','Complete'] : ['Complete']).includes(season.status) ||
         !Array.isArray(season.teams) || season.teams.length !== (season.year === 2010 ? 8 : 12) ||
         !Array.isArray(season.champions) || !season.champions.every(n => typeof n === 'string')) throw new Error('Invalid season');
     years.add(season.year);
@@ -18,7 +18,10 @@ function buildProfiles(data) {
           !['pointsFor','pointsAgainst'].every(k => Number.isFinite(team[k]) && team[k] >= 0) ||
           !['regularRank','finalRank'].every(k => team[k] === null || (Number.isInteger(team[k]) && team[k] >= 1 && team[k] <= season.teams.length))) throw new Error('Invalid manager record');
       if (season.status === 'Complete' ? team.finalRank === null : team.finalRank !== null) throw new Error('Invalid placement');
-      if (season.status === 'Complete' ? !['Playoffs','Loser’s bracket'].includes(team.postseasonBracket) : team.postseasonBracket !== null) throw new Error('Missing or invalid tournament classification; update history.json');
+      const bracketKnown = season.status === 'Complete' || (season.year === 2026 && season.throughWeek >= 14);
+      if (bracketKnown ? !['Playoffs','Loser’s bracket'].includes(team.postseasonBracket) : team.postseasonBracket !== null) throw new Error('Missing or invalid tournament classification; update history.json');
+      if (season.status !== 'Complete' && bracketKnown &&
+          (!Number.isInteger(team.regularRank) || team.postseasonBracket !== (team.regularRank <= 6 ? 'Playoffs' : 'Loser’s bracket'))) throw new Error('Tournament classification conflicts with final regular-season rank');
       if (season.status !== 'Complete' && (!Number.isInteger(season.throughWeek) || team.games !== season.throughWeek)) throw new Error('Invalid snapshot week');
       ids.add(team.managerId); names.add(team.manager);
       if (!profiles.has(team.managerId)) profiles.set(team.managerId,{id:team.managerId,name:team.manager,seasons:[],wins:0,losses:0,ties:0,completed:0,playoffs:0,sacko:0,titles:[]});
