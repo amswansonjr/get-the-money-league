@@ -32,12 +32,12 @@ def _build(data,teams,completed):
                     if prior['r']>=r['r']:raise ValueError('CYCLIC_BRACKET_REFERENCE')
                     known_result=prior.get(which)
                     if week<=completed and known_result is not None and isinstance(value,int) and value!=known_result:raise ValueError('BRACKET_ADVANCEMENT_MISMATCH')
-                    slots.append('Advancing Team From Match '+str(source))
+                    slots.append(('Winner' if (which=='w') == (kind=='championship') else 'Loser')+' of Match '+str(source))
                 else:slots.append('To Be Determined')
                 if r['r']>1 and week-1>completed and value not in (byes if r['r']==2 else set()):value=None
                 resolved.append(value if isinstance(value,int) else None)
             row={'id':r['m'],'round':r['r'],'week':week,'placement':r.get('p'),'teams':resolved,'slots':slots,'scores':[None,None],'winner':None,'loser':None,'advancingTeam':None,'otherTeam':None,'awardedWinner':False,'kind':kind}
-            row['label']=('Championship' if kind=='championship' else 'Sacko Final') if r.get('p')==1 else ('Placement Match' if r.get('p') else 'Match '+str(r['m']))
+            row['label']=('Championship' if kind=='championship' else 'Sacko Final') if r.get('p')==1 else ((f"{r['p']}–{r['p']+1} Place" if kind=='championship' else f"{12-r['p']}–{13-r['p']} Place") if r.get('p') else 'Match '+str(r['m']))
             if week<=completed:
                 a,b=resolved
                 if a is None or b is None or a==b:raise ValueError('COMPLETED_BRACKET_PARTICIPANTS_MISSING')

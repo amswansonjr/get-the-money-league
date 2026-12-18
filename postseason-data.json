@@ -292,7 +292,7 @@
             "otherTeam": null,
             "awardedWinner": false,
             "kind": "championship",
-            "label": "Placement Match"
+            "label": "5–6 Place"
           },
           {
             "id": 6,
@@ -304,8 +304,8 @@
               null
             ],
             "slots": [
-              "Advancing Team From Match 3",
-              "Advancing Team From Match 4"
+              "Winner of Match 3",
+              "Winner of Match 4"
             ],
             "scores": [
               null,
@@ -329,8 +329,8 @@
               null
             ],
             "slots": [
-              "Advancing Team From Match 3",
-              "Advancing Team From Match 4"
+              "Loser of Match 3",
+              "Loser of Match 4"
             ],
             "scores": [
               null,
@@ -342,7 +342,7 @@
             "otherTeam": null,
             "awardedWinner": false,
             "kind": "championship",
-            "label": "Placement Match"
+            "label": "3–4 Place"
           }
         ],
         "losers": [
@@ -469,7 +469,7 @@
             "otherTeam": null,
             "awardedWinner": false,
             "kind": "losers",
-            "label": "Placement Match"
+            "label": "7–8 Place"
           },
           {
             "id": 6,
@@ -481,8 +481,8 @@
               null
             ],
             "slots": [
-              "Advancing Team From Match 3",
-              "Advancing Team From Match 4"
+              "Loser of Match 3",
+              "Loser of Match 4"
             ],
             "scores": [
               null,
@@ -506,8 +506,8 @@
               null
             ],
             "slots": [
-              "Advancing Team From Match 3",
-              "Advancing Team From Match 4"
+              "Winner of Match 3",
+              "Winner of Match 4"
             ],
             "scores": [
               null,
@@ -519,7 +519,7 @@
             "otherTeam": null,
             "awardedWinner": false,
             "kind": "losers",
-            "label": "Placement Match"
+            "label": "9–10 Place"
           }
         ]
       },
