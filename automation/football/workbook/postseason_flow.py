@@ -10,7 +10,7 @@ def _build(data,teams,completed):
     if settings['playoff_teams']!=6 or settings['num_teams']!=12 or settings.get('playoff_round_type',0)!=0 or regular!=14:raise ValueError('POSTSEASON_FORMAT_REVIEW_REQUIRED')
     directory={t['rosterId']:t for t in teams};ordered=sorted(teams,key=lambda t:t['rank'])
     if len(directory)!=12 or sorted(t['rank'] for t in teams)!=list(range(1,13)):raise ValueError('FINAL_SEED_COVERAGE')
-    result={'regularThroughWeek':min(completed,regular),'completedThroughWeek':min(completed,17),'games':[],'brackets':{'championship':[],'losers':[]},'placements':{},'byes':{},'status':'PENDING_REGULAR_SEASON_FINAL'}
+    result={'regularThroughWeek':min(completed,regular),'completedThroughWeek':min(completed,17),'games':[],'brackets':{'championship':[],'losers':[]},'placements':{},'byes':{},'status':'PENDING_REGULAR_SEASON_FINAL','warnings':[]}
     if completed<regular:return result
     for kind,key in [('championship','winners_bracket'),('losers','losers_bracket')]:
         rows=data.get(key);expected={t['rosterId'] for t in ordered[:6] if kind=='championship'} if kind=='championship' else {t['rosterId'] for t in ordered[6:]}
@@ -46,11 +46,16 @@ def _build(data,teams,completed):
                 if index[a].get('matchup_id') is None or index[a].get('matchup_id')!=index[b].get('matchup_id'):raise ValueError('BRACKET_SCORE_PAIRING_MISMATCH')
                 pa,pb=[cents(index[v].get('custom_points') if index[v].get('custom_points') is not None else index[v].get('points')) for v in (a,b)]
                 advancing,other=r.get('w'),r.get('l')
+                calculated=advancing is None and other is None and pa!=pb
+                if calculated:
+                    score_winner,score_loser=(a,b) if pa>pb else (b,a)
+                    advancing,other=(score_winner,score_loser) if kind=='championship' else (score_loser,score_winner)
+                    result['warnings'].append(f'Week {week}, {kind} Match {r["m"]}: result calculated from final scores; Sleeper bracket confirmation pending. Future opponents remain unassigned.')
                 if {advancing,other}!={a,b}:raise ValueError('BRACKET_RESULT_PENDING')
                 winner,loser=(advancing,other) if kind=='championship' else (other,advancing)
                 if pa!=pb and winner!=(a if pa>pb else b):raise ValueError('BRACKET_RESULT_SCORE_MISMATCH')
                 row.update(scores=[pa/100,pb/100],winner=winner,loser=loser,advancingTeam=advancing,otherTeam=other,awardedWinner=pa==pb)
-                result['games'].append({'season':int(data['league']['season']),'week':week,'phase':'Championship playoffs' if kind=='championship' else 'Loser’s bracket','managerA':directory[a]['managerId'],'managerB':directory[b]['managerId'],'scoreA':pa/100,'scoreB':pb/100,'winner':directory[winner]['managerId'],'awardedWinner':pa==pb,'championshipFinal':kind=='championship' and r.get('p')==1,'sackoFinal':kind=='losers' and r.get('p')==1,'source':'Sleeper saved bracket and scores','bracketMatchId':r['m'],'bracket':kind,'rosterA':a,'rosterB':b})
+                result['games'].append({'season':int(data['league']['season']),'week':week,'phase':'Championship playoffs' if kind=='championship' else 'Loser’s bracket','managerA':directory[a]['managerId'],'managerB':directory[b]['managerId'],'scoreA':pa/100,'scoreB':pb/100,'winner':directory[winner]['managerId'],'awardedWinner':pa==pb,'championshipFinal':kind=='championship' and r.get('p')==1,'sackoFinal':kind=='losers' and r.get('p')==1,'source':'Sleeper final scores; bracket confirmation pending' if calculated else 'Sleeper saved bracket and scores','bracketMatchId':r['m'],'bracket':kind,'rosterA':a,'rosterB':b})
                 if r.get('p'):
                     place=r['p'] if kind=='championship' else 13-r['p']
                     result['placements'][advancing]=place;result['placements'][other]=place+1 if kind=='championship' else place-1

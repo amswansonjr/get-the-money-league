@@ -16,6 +16,19 @@ class BracketFlowTests(unittest.TestCase):
  def test_tied_score_needs_explicit_bracket_decision(self):
   d=self.fixture();match=d['winners_bracket'][0];rows={r['roster_id']:r for r in d['week_15']};rows[match['t1']]['points']=rows[match['t2']]['points'];r=build(d,d['teams'],15);self.assertTrue(next(g for g in r['games'] if g['bracket']=='championship' and g['bracketMatchId']==1)['awardedWinner']);match['w']=None;match['l']=None
   with self.assertRaisesRegex(ValueError,'RESULT_PENDING'):build(d,d['teams'],15)
+ def test_delayed_bracket_results_use_final_scores_without_mutating_source(self):
+  d=self.fixture()
+  for key in ('winners_bracket','losers_bracket'):
+   for row in d[key]:
+    if row['r']==1:row['w']=row['l']=None
+  original=copy.deepcopy(d);r=build(d,d['teams'],15)
+  self.assertEqual(d,original);self.assertEqual(len(r['games']),4);self.assertEqual(len(r['warnings']),4)
+  for g in r['games']:
+   self.assertEqual(g['winner'],g['managerA'] if g['scoreA']>g['scoreB'] else g['managerB'])
+   self.assertIn('confirmation pending',g['source'])
+ def test_partial_bracket_decision_still_fails_closed(self):
+  d=self.fixture();d['winners_bracket'][0]['l']=None
+  with self.assertRaisesRegex(ValueError,'RESULT_PENDING'):build(d,d['teams'],15)
  def test_invalid_advancement_and_duplicate_pairings_fail_closed(self):
   d=self.fixture();d['losers_bracket'][2]['t2']=d['losers_bracket'][0]['l']
   with self.assertRaises(ValueError):build(d,d['teams'],17)

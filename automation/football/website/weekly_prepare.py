@@ -226,6 +226,9 @@ def prepare(root,fixture=None,no_open=False,saved=False):
         for name,value in files.items():write(site/name,value)
         for name,path in art.items():shutil.copy2(path,site/name)
         recaps=files['recaps.json'];directory={t['rosterId']:t for t in files[f'standings-{config["season"]}.json']['standings']};warnings=list(validation['warnings'])
+        if last>=14:
+            from postseason_flow import build as bracket_flow
+            warnings.extend(bracket_flow(data,list(directory.values()),last).get('warnings',[]))
         old_index={(r['season'],r['week']):r for r in old_recaps['recaps']};new_index={(r['season'],r['week']):r for r in recaps['recaps']}
         corrections=[]
         for key,old in old_index.items():
