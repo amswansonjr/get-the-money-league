@@ -4097,8 +4097,8 @@
         "MGR-008",
         "MGR-011"
       ],
-      "headline": "Week 15: Rhea Nelson leads the scoring",
-      "story": "Rhea Nelson posted the week's high score of 138.10. The closest matchup finished with a 6.06-point margin; the biggest margin was 38.72.",
+      "headline": "Home for the Playoffs",
+      "story": "Bryan and Blank advance to the championship semifinals. Swanson and Terrance meet for fifth place. Mike and Rhea escape the Sacko path; Ely and DJ join Henry and Craig in the Loser’s Bracket semifinals.",
       "highScore": {
         "managerId": "MGR-004",
         "manager": "Rhea Nelson",
@@ -4331,9 +4331,10 @@
           "rank": 12
         }
       ],
-      "artwork": null,
-      "artworkAlt": null,
-      "nextMatchups": []
+      "artwork": "recap-week-15-2026.png",
+      "artworkAlt": "Week 15 Home for the Playoffs: twelve managers in a Christmas mansion, championship contenders, placement games and the Sacko path, with final regular-season seeds and eight Week 15 team awards.",
+      "nextMatchups": [],
+      "artworkNotes": []
     }
   ]
 }

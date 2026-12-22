@@ -455,5 +455,120 @@ const recapEditorials = {
         "streak": "L1"
       }
     ]
+  },
+  "2026-15": {
+    "title": "Home for the Playoffs",
+    "subtitle": "Four teams are still chasing the championship. Four have placement games left. Four are getting uncomfortably close to a phone tripod. Round 1 sent Bryan and Blank forward, Swanson and Terrance sideways, and Ely and DJ toward the punishment. Mike and Rhea won their way out of the Sacko path. Christmas is coming, and several people are about to discover that coal was the generous option.",
+    "ordering": "bracket",
+    "entries": [
+      {
+        "managerId": "MGR-002",
+        "manager": "Ryan Nelson",
+        "headline": "THE BYE IS OVER. SO IS THE EXCUSE.",
+        "body": "Ryan spent the first round exactly where he likes to be: comfortable, crowned, and watching everybody else work. His 11–3 regular season bought the week off. It did not buy the championship. Blank is the expected next opponent, and Josh Allen just carried that man through a second consecutive manager’s Christmas. Ryan leads their saved all-time series 9–4, which is excellent material for the pregame speech and absolutely no protection once the games start. The crawfish can stay. The lounging needs to stop.",
+        "next": "Championship semifinal. Expected opponent: Blank; awaiting Sleeper’s confirmed assignment.",
+        "rank": 1,
+        "teamName": "400 DEGREEZ"
+      },
+      {
+        "managerId": "MGR-006",
+        "manager": "Aniwar Ibrahim",
+        "headline": "THE BEAR’S HIBERNATION PERIOD HAS EXPIRED.",
+        "body": "Aniwar earned his first-round bye by finishing ahead of Bryan on Points For. Now Bryan is the expected next visitor, fresh off scoring 137.76 and leaving Swanson face-down in the Christmas decorations. Bryan also leads their saved all-time series 5–2. That teddy bear has had a full week to look adorable. It is time to find out whether anything inside it can fight. Two wins from a championship sounds pleasant until you remember the first one probably requires stopping the man who just got Gibbs back.",
+        "next": "Championship semifinal. Expected opponent: Bryan; awaiting Sleeper’s confirmed assignment.",
+        "rank": 2,
+        "teamName": "W's in spite of Marv"
+      },
+      {
+        "managerId": "MGR-005",
+        "manager": "Aaron Blank",
+        "headline": "JOSH ALLEN HAS REQUESTED A SECOND PAYCHECK.",
+        "body": "Blank beat Terrance 103.74–93.54 and kept the piggyback ride moving. Josh Allen supplied 39.54. Khalil Shakir added 22.50. That is 62.04 points from two Bills—well over half of Blank’s entire offense. Everybody else apparently thought advancing to the semifinals was an optional group project. Two straight weeks, two managers knocked down by Allen, and the man wearing the Bills jersey is already out of the championship. Blank is still in. Ryan is the expected next stop. Somebody check whether Buffalo offers delivery directly to the final.",
+        "next": "Advances to the championship semifinals. Expected opponent: Ryan; awaiting Sleeper’s confirmed assignment.",
+        "rank": 5,
+        "teamName": "Pukakke"
+      },
+      {
+        "managerId": "MGR-010",
+        "manager": "Bryan Norman",
+        "headline": "GIBBS CLOCKED IN. SWANSON CLOCKED OUT.",
+        "body": "One week after losing his bye by 0.12, Bryan beat Swanson 137.76–99.04 and delivered the week’s biggest blowout: 38.72 points. Gibbs returned with 28.70, and suddenly the offense remembered what the fuck it was supposed to do. Cam Ward added 22.76, so at least somebody else signed the attendance sheet. Bryan now leads Swanson 11–8 in their saved all-time series. Last week, Gibbs’ absence cost him a seat on the couch. This week, Gibbs helped put Swanson on it. Aniwar is the expected semifinal opponent. The bear should probably sit up.",
+        "next": "Advances to the championship semifinals. Expected opponent: Aniwar; awaiting Sleeper’s confirmed assignment.",
+        "rank": 3,
+        "teamName": "The Struggle is Real"
+      },
+      {
+        "managerId": "MGR-001",
+        "manager": "Andrew Swanson",
+        "headline": "HOME ALONE. WITH THE FIFTH-PLACE GAME.",
+        "body": "Swanson spent the regular-season finale watching Josh Allen carry Blank past him. The playoffs offered a different experience: watching Bryan kick the fucking door in. Caleb Williams supplied 34.04, but the final product was 99.04 and a 38.72-point loss. The team that allowed the fewest points during the regular season finally encountered an opponent who did not respect the arrangement. Championship plans are canceled. Terrance is next in the fifth-place game. Keep the Bills jersey on; apparently Buffalo is still having a wonderful postseason at your expense.",
+        "next": "Eliminated from championship contention. Plays Terrance in the Week 16 fifth-place game.",
+        "rank": 6,
+        "teamName": "Son of a Swan"
+      },
+      {
+        "managerId": "MGR-009",
+        "manager": "Terrance Green",
+        "headline": "THE LIGHTS WERE BRIGHT. THE VISIT WAS BRIEF.",
+        "body": "Terrance’s first championship-playoff appearance ended 103.74–93.54 against Blank. Lowest Scorer. Below Expectation at 15.21% under projection. Last week, the snake arrived with Best Manager and Overachiever. This week, somebody turned on the Christmas lights and he froze next to the extension cord. Ashton Jeanty scored 20.50 and Cam Skattebo added 18.70, but Josh Allen was on the other side and apparently does not believe in welcoming gifts. Blank now leads their saved series 3–2. Terrance gets Swanson next: two eliminated title hopefuls fighting over who gets to call this less embarrassing.",
+        "next": "Eliminated from championship contention. Plays Swanson in the Week 16 fifth-place game.",
+        "rank": 4,
+        "teamName": "GreenMamba"
+      },
+      {
+        "managerId": "MGR-008",
+        "manager": "Mike Taylor",
+        "headline": "WORST MANAGER. STILL NOT THE LOSER.",
+        "body": "Mike beat DJ 116.80–110.74, won Narrow Victory, won Overachiever at 24.26% above projection—and won Worst Manager. His legal optimal lineup was worth 154.50. He used 75.60% of it and still sent DJ toward the punishment. That is an incredible amount of coaching malpractice to survive in one afternoon. DJ Moore supplied 26.30, Ja’Marr Chase 22.60, and Jordan Addison 20.10. The players did enough to get Mike out of danger despite his apparent objections. The two trophies in the team name are safe from a TikTok cameo. Rhea is next.",
+        "next": "Escapes the Sacko path. Faces Rhea in Week 16’s “8th Place” matchup, using Sleeper’s label.",
+        "rank": 7,
+        "teamName": "The Trade Federation 🏆🏆"
+      },
+      {
+        "managerId": "MGR-004",
+        "manager": "Rhea Nelson",
+        "headline": "THE BEST SCORE IN THE WRONG DAMN BRACKET.",
+        "body": "Rhea followed her 138.08-point win over Ryan with 138.10 against Ely. Highest Scorer again. Two consecutive weeks of premium offense, delivered to a bracket nobody wanted to enter. Jordan Love contributed 31.30, Chuba Hubbard 24.50, and Blake Corum 22.40 as she beat Ely by 11.76 and stepped off the Sacko path. The championship contenders can admire the score from upstairs. Rhea can admire the fact that she will not be learning a punishment dance. Mike is next in the placement game. Bring the wine. Make him set his lineup twice.",
+        "next": "Escapes the Sacko path. Faces Mike in Week 16’s “8th Place” matchup, using Sleeper’s label.",
+        "rank": 8,
+        "teamName": "Catalina Wine Mixer"
+      },
+      {
+        "managerId": "MGR-007",
+        "manager": "Ely Ibrahim",
+        "headline": "THE DEFENSE WAS NOT THE PROBLEM THIS TIME.",
+        "body": "Ely scored 126.34 and lost to Rhea’s 138.10. Tetairoa McMillan supplied 31.60 and Sam Darnold added 20.74. That is a perfectly respectable performance to take directly into a completely disrespectful situation. Last week, Ely unplugged his defense and escaped the Loser’s Bracket bye. This week, he played, scored more than both teams in the Blank–Terrance matchup, and still moved closer to the phone tripod. There is no championship defense left to discuss. There is only avoiding the dance. One more loss sends him to the Sacko final.",
+        "next": "Moves to the Week 16 Loser’s Bracket semifinals. Opponent awaits confirmation; a loss leads to the Week 17 Sacko final.",
+        "rank": 9,
+        "teamName": "Bi-Polar Boyz"
+      },
+      {
+        "managerId": "MGR-011",
+        "manager": "DJ Searcy",
+        "headline": "BEST MANAGER. SIX POINTS SHORT OF FREEDOM.",
+        "body": "DJ used 99.28% of his available points and won Best Manager. Mike used 75.60% and beat him anyway, 116.80–110.74. DJ’s perfect lineup was worth 111.54. Even perfection would still have lost by 5.26. There is nothing left to coach. The team itself needs to apologize. Dak Prescott gave him 27.04 and Josh Jacobs 17.00, but the pink mask appears to be hiding back tears for a very legitimate reason. He now enters the Loser’s Bracket semifinals. The outfit is immaculate. The next loss comes with a much uglier destination.",
+        "next": "Moves to the Week 16 Loser’s Bracket semifinals. Opponent awaits confirmation; a loss leads to the Week 17 Sacko final.",
+        "rank": 10,
+        "teamName": "Free R Kelly"
+      },
+      {
+        "managerId": "MGR-003",
+        "manager": "Henry Omehe",
+        "headline": "YOUR WEEK OFF HAS BEEN REPLACED BY A DANCE AUDITION.",
+        "body": "Henry did not play a counted first-round matchup. His eleventh-place regular-season finish put him straight into the Loser’s Bracket semifinals, where the bye is over and the consequences finally clock in. Ely and DJ have now lost their way into that same room. One will become his opponent once Sleeper confirms the assignments. The Eagles mascot can flap, scream, and look personally offended. None of that changes the assignment: win the next game or head to the Sacko final. This is a terrible time to discover that your best movement is a two-step.",
+        "next": "Bye complete. Enters the Week 16 Loser’s Bracket semifinals; opponent awaits confirmation. A loss leads to the Sacko final.",
+        "rank": 11,
+        "teamName": "The Hurts Locker"
+      },
+      {
+        "managerId": "MGR-012",
+        "manager": "Craig Lyons",
+        "headline": "SANTA BROUGHT A TRIPOD.",
+        "body": "Craig’s 3–11 regular season earned a first-round bye in the one bracket where that is an insult. He spent Week 15 waiting while Ely and DJ supplied the next round’s other participants. Now there is no couch to hide behind. Win the Loser’s Bracket semifinal and escape the Sacko final. Lose, and the season comes down to one more game between you and a TikTok punishment. Everybody upstairs is two wins from a championship. Craig is one loss from rehearsing facial expressions in the front-facing camera. Merry fucking Christmas.",
+        "next": "Bye complete. Enters the Week 16 Loser’s Bracket semifinals; opponent awaits confirmation. A loss leads to the Sacko final.",
+        "rank": 12,
+        "teamName": "Run CMC"
+      }
+    ]
   }
 };
