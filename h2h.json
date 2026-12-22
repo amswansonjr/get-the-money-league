@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "sourceWorkbook": "Review - Private Master.xlsx",
-  "sourceSha256": "2b58bf4fe0a0f48dbe4d63cb4b5fc602ec0634ac8cfd6b110af744a30a5b1ee2",
-  "sourceUpdatedAt": "2026-12-15 17:15 UTC",
+  "sourceSha256": "1fdafadfa1a5b7504ff8ea46555adb895df636ff2946c8f17849e7f07d5b6d2c",
+  "sourceUpdatedAt": "2026-12-22 13:42 UTC",
   "currentSeason": 2026,
   "currentManagerIds": [
     "MGR-001",
@@ -18794,6 +18794,62 @@
       "source": "Sleeper 2026 snapshot"
     },
     {
+      "season": 2026,
+      "week": 15,
+      "phase": "Championship playoffs",
+      "managerA": "MGR-009",
+      "managerB": "MGR-005",
+      "scoreA": 93.54,
+      "scoreB": 103.74,
+      "winner": "MGR-005",
+      "awardedWinner": false,
+      "championshipFinal": false,
+      "sackoFinal": false,
+      "source": "Sleeper final scores; bracket confirmation pending"
+    },
+    {
+      "season": 2026,
+      "week": 15,
+      "phase": "Championship playoffs",
+      "managerA": "MGR-001",
+      "managerB": "MGR-010",
+      "scoreA": 99.04,
+      "scoreB": 137.76,
+      "winner": "MGR-010",
+      "awardedWinner": false,
+      "championshipFinal": false,
+      "sackoFinal": false,
+      "source": "Sleeper final scores; bracket confirmation pending"
+    },
+    {
+      "season": 2026,
+      "week": 15,
+      "phase": "Loser’s bracket",
+      "managerA": "MGR-007",
+      "managerB": "MGR-004",
+      "scoreA": 126.34,
+      "scoreB": 138.1,
+      "winner": "MGR-004",
+      "awardedWinner": false,
+      "championshipFinal": false,
+      "sackoFinal": false,
+      "source": "Sleeper final scores; bracket confirmation pending"
+    },
+    {
+      "season": 2026,
+      "week": 15,
+      "phase": "Loser’s bracket",
+      "managerA": "MGR-008",
+      "managerB": "MGR-011",
+      "scoreA": 116.8,
+      "scoreB": 110.74,
+      "winner": "MGR-008",
+      "awardedWinner": false,
+      "championshipFinal": false,
+      "sackoFinal": false,
+      "source": "Sleeper final scores; bracket confirmation pending"
+    },
+    {
       "season": 2010,
       "week": 15,
       "phase": "Championship playoffs",
@@ -19155,5 +19211,5 @@
       "source": "User confirmation; export-only correction, original workbook unchanged."
     }
   ],
-  "coverage": "2010–2012: recovered postseason only; regular-season H2H begins in 2013. 2026 through Week 14."
+  "coverage": "2010–2012: recovered postseason only; regular-season H2H begins in 2013. 2026 through Week 15."
 }

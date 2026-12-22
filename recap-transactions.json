@@ -4,7 +4,7 @@
     "2026-1": {
       "start": "2026-09-08",
       "end": "2026-09-14",
-      "collectedAt": "2026-12-15 11:15 CST",
+      "collectedAt": "2026-12-22 07:42 CST",
       "moves": [
         {
           "id": "1403130690333122560",
@@ -77,7 +77,7 @@
     "2026-2": {
       "start": "2026-09-15",
       "end": "2026-09-21",
-      "collectedAt": "2026-12-15 11:15 CST",
+      "collectedAt": "2026-12-22 07:42 CST",
       "moves": [
         {
           "id": "1405571766918623232",
@@ -370,7 +370,7 @@
     "2026-3": {
       "start": "2026-09-22",
       "end": "2026-09-28",
-      "collectedAt": "2026-12-15 11:15 CST",
+      "collectedAt": "2026-12-22 07:42 CST",
       "moves": [
         {
           "id": "1406474207423991808",
@@ -630,7 +630,7 @@
     "2026-4": {
       "start": "2026-09-29",
       "end": "2026-10-05",
-      "collectedAt": "2026-12-15 11:15 CST",
+      "collectedAt": "2026-12-22 07:42 CST",
       "moves": [
         {
           "id": "1410616928552128512",
@@ -956,7 +956,7 @@
     "2026-5": {
       "start": "2026-10-06",
       "end": "2026-10-12",
-      "collectedAt": "2026-12-15 11:15 CST",
+      "collectedAt": "2026-12-22 07:42 CST",
       "moves": [
         {
           "id": "1413183900896800768",
@@ -1293,7 +1293,7 @@
     "2026-6": {
       "start": "2026-10-13",
       "end": "2026-10-19",
-      "collectedAt": "2026-12-15 11:15 CST",
+      "collectedAt": "2026-12-22 07:42 CST",
       "moves": [
         {
           "id": "1415770437731807232",
@@ -1608,7 +1608,7 @@
     "2026-7": {
       "start": "2026-10-20",
       "end": "2026-10-26",
-      "collectedAt": "2026-12-15 11:15 CST",
+      "collectedAt": "2026-12-22 07:42 CST",
       "moves": [
         {
           "id": "1418234458259095552",
@@ -1945,7 +1945,7 @@
     "2026-8": {
       "start": "2026-10-27",
       "end": "2026-11-02",
-      "collectedAt": "2026-12-15 11:15 CST",
+      "collectedAt": "2026-12-22 07:42 CST",
       "moves": [
         {
           "id": "1420751704801947648",
@@ -2161,7 +2161,7 @@
     "2026-9": {
       "start": "2026-11-03",
       "end": "2026-11-09",
-      "collectedAt": "2026-12-15 11:15 CST",
+      "collectedAt": "2026-12-22 07:42 CST",
       "moves": [
         {
           "id": "1423429941822849024",
@@ -2399,7 +2399,7 @@
     "2026-10": {
       "start": "2026-11-10",
       "end": "2026-11-16",
-      "collectedAt": "2026-12-15 11:15 CST",
+      "collectedAt": "2026-12-22 07:42 CST",
       "moves": [
         {
           "id": "1425839877630476288",
@@ -2604,7 +2604,7 @@
     "2026-11": {
       "start": "2026-11-17",
       "end": "2026-11-23",
-      "collectedAt": "2026-12-15 11:15 CST",
+      "collectedAt": "2026-12-22 07:42 CST",
       "moves": [
         {
           "id": "1428419351031083008",
@@ -2919,7 +2919,7 @@
     "2026-12": {
       "start": "2026-11-24",
       "end": "2026-11-30",
-      "collectedAt": "2026-12-15 11:15 CST",
+      "collectedAt": "2026-12-22 07:42 CST",
       "moves": [
         {
           "id": "1431008216552046592",
@@ -3080,7 +3080,7 @@
     "2026-13": {
       "start": "2026-12-01",
       "end": "2026-12-07",
-      "collectedAt": "2026-12-15 11:15 CST",
+      "collectedAt": "2026-12-22 07:42 CST",
       "moves": [
         {
           "id": "1433578617362722816",
@@ -3472,7 +3472,7 @@
     "2026-14": {
       "start": "2026-12-08",
       "end": "2026-12-14",
-      "collectedAt": "2026-12-15 11:15 CST",
+      "collectedAt": "2026-12-22 07:42 CST",
       "moves": [
         {
           "id": "1435879207509954560",
@@ -3688,7 +3688,7 @@
     "2026-15": {
       "start": "2026-12-15",
       "end": "2026-12-21",
-      "collectedAt": "2026-12-15 11:15 CST",
+      "collectedAt": "2026-12-22 07:42 CST",
       "moves": [
         {
           "id": "1438446064389607424",
@@ -3700,8 +3700,124 @@
           "bid": null,
           "otherManagers": "",
           "assets": ""
+        },
+        {
+          "id": "1438625938412703744",
+          "timestamp": "2026-12-16 02:12:57",
+          "manager": "Terrance Green",
+          "type": "Waiver",
+          "added": "Washington Commanders",
+          "dropped": "Indianapolis Colts",
+          "bid": 0,
+          "otherManagers": "",
+          "assets": ""
+        },
+        {
+          "id": "1438707683782832128",
+          "timestamp": "2026-12-16 02:12:57",
+          "manager": "Andrew Swanson",
+          "type": "Waiver",
+          "added": "Jonathon Brooks",
+          "dropped": "",
+          "bid": 6,
+          "otherManagers": "",
+          "assets": ""
+        },
+        {
+          "id": "1438815264249503744",
+          "timestamp": "2026-12-16 02:12:57",
+          "manager": "Aniwar Ibrahim",
+          "type": "Waiver",
+          "added": "Sean Tucker",
+          "dropped": "Chris Rodriguez Jr.",
+          "bid": 21,
+          "otherManagers": "",
+          "assets": ""
+        },
+        {
+          "id": "1438815548824629248",
+          "timestamp": "2026-12-16 02:12:57",
+          "manager": "Aniwar Ibrahim",
+          "type": "Waiver",
+          "added": "Harrison Wallace III",
+          "dropped": "Sione Vaki",
+          "bid": 12,
+          "otherManagers": "",
+          "assets": ""
+        },
+        {
+          "id": "1438849613091082240",
+          "timestamp": "2026-12-16 02:49:49",
+          "manager": "Andrew Swanson",
+          "type": "Free-agent pickup",
+          "added": "Ted Hurst III",
+          "dropped": "Keon Coleman",
+          "bid": null,
+          "otherManagers": "",
+          "assets": ""
+        },
+        {
+          "id": "1438908008439488512",
+          "timestamp": "2026-12-16 06:41:52",
+          "manager": "Aaron Blank",
+          "type": "Free-agent pickup",
+          "added": "Josh Williams",
+          "dropped": "Rico Dowdle",
+          "bid": null,
+          "otherManagers": "",
+          "assets": ""
+        },
+        {
+          "id": "1438923012635115520",
+          "timestamp": "2026-12-16 07:41:29",
+          "manager": "Bryan Norman",
+          "type": "Free-agent pickup",
+          "added": "New York Jets",
+          "dropped": "Brandon Aiyuk",
+          "bid": null,
+          "otherManagers": "",
+          "assets": ""
+        },
+        {
+          "id": "1439309800004403200",
+          "timestamp": "2026-12-17 09:18:26",
+          "manager": "Terrance Green",
+          "type": "Free-agent pickup",
+          "added": "Geno Smith",
+          "dropped": "Bo Nix",
+          "bid": null,
+          "otherManagers": "",
+          "assets": ""
+        },
+        {
+          "id": "1439729853313077248",
+          "timestamp": "2026-12-18 13:07:35",
+          "manager": "Ely Ibrahim",
+          "type": "Free-agent pickup",
+          "added": "Bo Nix",
+          "dropped": "Josh Cameron",
+          "bid": null,
+          "otherManagers": "",
+          "assets": ""
+        },
+        {
+          "id": "1439747859938312192",
+          "timestamp": "2026-12-18 14:19:08",
+          "manager": "Bryan Norman",
+          "type": "Free-agent pickup",
+          "added": "Tommy Tremble",
+          "dropped": "Chig Okonkwo",
+          "bid": null,
+          "otherManagers": "",
+          "assets": ""
         }
       ]
+    },
+    "2026-16": {
+      "start": "2026-12-22",
+      "end": "2026-12-28",
+      "collectedAt": "2026-12-22 07:42 CST",
+      "moves": []
     }
   }
 }

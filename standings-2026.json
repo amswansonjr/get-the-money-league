@@ -1,10 +1,10 @@
 {
   "season": 2026,
   "throughWeek": 14,
-  "completedThroughWeek": 14,
+  "completedThroughWeek": 15,
   "sourceWorkbook": "Review - Private Master.xlsx",
-  "sourceSha256": "2b58bf4fe0a0f48dbe4d63cb4b5fc602ec0634ac8cfd6b110af744a30a5b1ee2",
-  "sourceUpdatedAt": "2026-12-15 17:15 UTC",
+  "sourceSha256": "1fdafadfa1a5b7504ff8ea46555adb895df636ff2946c8f17849e7f07d5b6d2c",
+  "sourceUpdatedAt": "2026-12-22 13:42 UTC",
   "ranking": "Saved workbook regular-season ranks; season in progress.",
   "standings": [
     {

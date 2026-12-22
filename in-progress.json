@@ -1,92 +1,11 @@
 {
   "schemaVersion": 1,
   "season": 2026,
-  "week": 15,
+  "week": 16,
   "status": "upcoming",
-  "completedThroughWeek": 14,
+  "completedThroughWeek": 15,
   "regularThroughWeek": 14,
-  "collectedAt": "2026-12-15 11:15 CST",
+  "collectedAt": "2026-12-22 07:42 CST",
   "liveRefresh": false,
-  "matches": [
-    {
-      "bracket": "championship",
-      "matchupId": 1,
-      "teams": [
-        {
-          "managerId": "MGR-009",
-          "manager": "Terrance Green",
-          "points": 0.0,
-          "record": "8–6",
-          "projectedPoints": 100.0
-        },
-        {
-          "managerId": "MGR-005",
-          "manager": "Aaron Blank",
-          "points": 0.0,
-          "record": "8–6",
-          "projectedPoints": 111.17
-        }
-      ]
-    },
-    {
-      "bracket": "championship",
-      "matchupId": 2,
-      "teams": [
-        {
-          "managerId": "MGR-001",
-          "manager": "Andrew Swanson",
-          "points": 0.0,
-          "record": "8–6",
-          "projectedPoints": 111.36
-        },
-        {
-          "managerId": "MGR-010",
-          "manager": "Bryan Norman",
-          "points": 0.0,
-          "record": "9–5",
-          "projectedPoints": 97.38
-        }
-      ]
-    },
-    {
-      "bracket": "losers",
-      "matchupId": 1,
-      "teams": [
-        {
-          "managerId": "MGR-007",
-          "manager": "Ely Ibrahim",
-          "points": 0.0,
-          "record": "5–9",
-          "projectedPoints": 108.0
-        },
-        {
-          "managerId": "MGR-004",
-          "manager": "Rhea Nelson",
-          "points": 0.0,
-          "record": "7–7",
-          "projectedPoints": 120.86
-        }
-      ]
-    },
-    {
-      "bracket": "losers",
-      "matchupId": 2,
-      "teams": [
-        {
-          "managerId": "MGR-008",
-          "manager": "Mike Taylor",
-          "points": 0.0,
-          "record": "7–7",
-          "projectedPoints": 109.82
-        },
-        {
-          "managerId": "MGR-011",
-          "manager": "DJ Searcy",
-          "points": 0.0,
-          "record": "5–9",
-          "projectedPoints": 88.28
-        }
-      ]
-    }
-  ]
+  "matches": []
 }

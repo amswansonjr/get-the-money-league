@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "latestSeason": 2026,
-  "sourceUpdatedAt": "2026-12-15 17:15 UTC",
+  "sourceUpdatedAt": "2026-12-22 13:42 UTC",
   "liveRefresh": false,
   "seasons": {
     "2026": {
@@ -183,13 +183,13 @@
               "To Be Determined"
             ],
             "scores": [
-              null,
-              null
+              93.54,
+              103.74
             ],
-            "winner": null,
-            "loser": null,
-            "advancingTeam": null,
-            "otherTeam": null,
+            "winner": 7,
+            "loser": 5,
+            "advancingTeam": 7,
+            "otherTeam": 5,
             "awardedWinner": false,
             "kind": "championship",
             "label": "Match 1"
@@ -208,13 +208,13 @@
               "To Be Determined"
             ],
             "scores": [
-              null,
-              null
+              99.04,
+              137.76
             ],
-            "winner": null,
-            "loser": null,
-            "advancingTeam": null,
-            "otherTeam": null,
+            "winner": 3,
+            "loser": 10,
+            "advancingTeam": 3,
+            "otherTeam": 10,
             "awardedWinner": false,
             "kind": "championship",
             "label": "Match 2"
@@ -360,13 +360,13 @@
               "To Be Determined"
             ],
             "scores": [
-              null,
-              null
+              126.34,
+              138.1
             ],
-            "winner": null,
-            "loser": null,
-            "advancingTeam": null,
-            "otherTeam": null,
+            "winner": 11,
+            "loser": 6,
+            "advancingTeam": 6,
+            "otherTeam": 11,
             "awardedWinner": false,
             "kind": "losers",
             "label": "Match 1"
@@ -385,13 +385,13 @@
               "To Be Determined"
             ],
             "scores": [
-              null,
-              null
+              116.8,
+              110.74
             ],
-            "winner": null,
-            "loser": null,
-            "advancingTeam": null,
-            "otherTeam": null,
+            "winner": 2,
+            "loser": 12,
+            "advancingTeam": 12,
+            "otherTeam": 2,
             "awardedWinner": false,
             "kind": "losers",
             "label": "Match 2"
@@ -523,9 +523,15 @@
           }
         ]
       },
-      "completedThroughWeek": 14,
-      "finalPlacements": {}
+      "completedThroughWeek": 15,
+      "finalPlacements": {},
+      "warnings": [
+        "Week 15, championship Match 1: result calculated from final scores; Sleeper bracket confirmation pending. Future opponents remain unassigned.",
+        "Week 15, championship Match 2: result calculated from final scores; Sleeper bracket confirmation pending. Future opponents remain unassigned.",
+        "Week 15, losers Match 1: result calculated from final scores; Sleeper bracket confirmation pending. Future opponents remain unassigned.",
+        "Week 15, losers Match 2: result calculated from final scores; Sleeper bracket confirmation pending. Future opponents remain unassigned."
+      ]
     }
   },
-  "sourceSha256": "2b58bf4fe0a0f48dbe4d63cb4b5fc602ec0634ac8cfd6b110af744a30a5b1ee2"
+  "sourceSha256": "1fdafadfa1a5b7504ff8ea46555adb895df636ff2946c8f17849e7f07d5b6d2c"
 }

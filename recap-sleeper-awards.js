@@ -2118,5 +2118,171 @@ const sleeperWeeklyAwards = {
       "group": "bench",
       "source": "saved_lineup"
     }
+  ],
+  "2026-15": [
+    {
+      "title": "Highest Scorer 😎",
+      "points": 138.1,
+      "ids": [
+        "MGR-004"
+      ],
+      "description": "Calculated from saved team scores.",
+      "group": "team",
+      "source": "saved_scores"
+    },
+    {
+      "title": "Lowest Scorer 💩",
+      "points": 93.54,
+      "ids": [
+        "MGR-009"
+      ],
+      "description": "Calculated from saved team scores.",
+      "group": "team",
+      "source": "saved_scores"
+    },
+    {
+      "title": "Biggest Blowout 😂",
+      "managerId": "MGR-010",
+      "points": 137.76,
+      "description": "Over Andrew Swanson by 38.72 points.",
+      "group": "team",
+      "source": "saved_scores"
+    },
+    {
+      "title": "Narrow Victory 😱",
+      "managerId": "MGR-008",
+      "points": 116.8,
+      "description": "Over DJ Searcy by 6.06 points.",
+      "group": "team",
+      "source": "saved_scores"
+    },
+    {
+      "title": "Best Manager 🔥",
+      "managerId": "MGR-011",
+      "points": 110.74,
+      "description": "99.28% lineup efficiency; 111.54 possible points.",
+      "group": "team",
+      "source": "calculated_lineup",
+      "optimalPoints": 111.54,
+      "efficiencyPercent": 99.28276851353775
+    },
+    {
+      "title": "Worst Manager 🤔",
+      "managerId": "MGR-008",
+      "points": 116.8,
+      "description": "75.60% lineup efficiency; 154.50 possible points.",
+      "group": "team",
+      "source": "calculated_lineup",
+      "optimalPoints": 154.5,
+      "efficiencyPercent": 75.59870550161813
+    },
+    {
+      "title": "Overachiever 🤓",
+      "managerId": "MGR-008",
+      "points": 116.8,
+      "description": "+24.26% versus 94.00 projected points.",
+      "group": "team",
+      "source": "calculated_projection",
+      "projectedPoints": 94.0,
+      "projectionChangePercent": 24.25531914893617
+    },
+    {
+      "title": "Below Expectation 💀",
+      "managerId": "MGR-009",
+      "points": 93.54,
+      "description": "-15.21% versus 110.32 projected points.",
+      "group": "team",
+      "source": "calculated_projection",
+      "projectedPoints": 110.32,
+      "projectionChangePercent": -15.210297316896302
+    },
+    {
+      "title": "QB of the Week ⭐",
+      "managerId": "MGR-005",
+      "points": 39.54,
+      "description": "Josh Allen",
+      "group": "starter",
+      "source": "saved_lineup"
+    },
+    {
+      "title": "RB of the Week ⭐",
+      "managerId": "MGR-010",
+      "points": 28.7,
+      "description": "Jahmyr Gibbs",
+      "group": "starter",
+      "source": "saved_lineup"
+    },
+    {
+      "title": "WR of the Week ⭐",
+      "managerId": "MGR-007",
+      "points": 31.6,
+      "description": "Tetairoa McMillan",
+      "group": "starter",
+      "source": "saved_lineup"
+    },
+    {
+      "title": "TE of the Week ⭐",
+      "managerId": "MGR-007",
+      "points": 14.9,
+      "description": "Harold Fannin Jr.",
+      "group": "starter",
+      "source": "saved_lineup"
+    },
+    {
+      "title": "DEF of the Week ⭐",
+      "managerId": "MGR-010",
+      "points": 14.0,
+      "description": "New York Jets",
+      "group": "starter",
+      "source": "saved_lineup"
+    },
+    {
+      "title": "DEF of the Week ⭐",
+      "managerId": "MGR-009",
+      "points": 14.0,
+      "description": "Washington Commanders",
+      "group": "starter",
+      "source": "saved_lineup"
+    },
+    {
+      "title": "QB Benchwarmer of the Week 👀",
+      "managerId": "MGR-001",
+      "points": 38.5,
+      "description": "Bryce Young",
+      "group": "bench",
+      "source": "saved_lineup"
+    },
+    {
+      "title": "RB Benchwarmer of the Week 👀",
+      "managerId": "MGR-008",
+      "points": 24.3,
+      "description": "Kenneth Walker III",
+      "group": "bench",
+      "source": "saved_lineup"
+    },
+    {
+      "title": "WR Benchwarmer of the Week 👀",
+      "managerId": "MGR-004",
+      "points": 16.0,
+      "description": "Elic Ayomanor",
+      "group": "bench",
+      "source": "saved_lineup"
+    },
+    {
+      "title": "TE Benchwarmer of the Week 👀",
+      "managerId": "MGR-005",
+      "points": 12.5,
+      "description": "Hunter Henry",
+      "group": "bench",
+      "source": "saved_lineup"
+    },
+    {
+      "title": "DEF Benchwarmer of the Week 👀",
+      "managerId": "MGR-004",
+      "points": 19.0,
+      "description": "Detroit Lions",
+      "group": "bench",
+      "source": "saved_lineup"
+    }
   ]
 };
