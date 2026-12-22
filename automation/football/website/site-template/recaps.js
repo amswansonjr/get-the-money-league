@@ -55,10 +55,11 @@ async function loadRecaps() {
         const isA=game?.managerA===entry.managerId,score=game?(isA?game.scoreA:game.scoreB):null,opponentScore=game?(isA?game.scoreB:game.scoreA):null;
         const opponent=game?names.get(isA?game.managerB:game.managerA):null;
         return {headline:`${String(entry.rank).padStart(2,'0')} · ${entry.teamName||team.team} — ${names.get(entry.managerId)}`,tagline:entry.headline,body:entry.body,lines:[
-          `Record: ${team.wins}–${team.losses}${team.ties?`–${team.ties}`:''} · Streak: ${entry.streak}`,
+          `${r.phase==='Postseason'?'Final Regular-Season Record':'Record'}: ${team.wins}–${team.losses}${team.ties?`–${team.ties}`:''} · Streak: ${entry.streak}`,
           game?`Week ${r.week}: ${number.format(score)}–${number.format(opponentScore)} vs. ${opponent}`:`Week ${r.week}: No Played Matchup (Bye or Finished Placement)`,
           `Season Points For: ${rankedPoints(r.standings,team,'pointsFor')} · Points Against: ${rankedPoints(r.standings,team,'pointsAgainst')}`,
-          ...(priorEditorial?[`Power-ranking movement: ${rankMovement(entry,priorEditorial.entries.find(t=>t.managerId===entry.managerId))}`]:[])
+          ...(r.phase==='Postseason'&&game?[playoffRecapOutcome(r,game,entry.managerId,names)]:[]),
+          ...(priorEditorial&&r.phase!=='Postseason'?[`Power-ranking movement: ${rankMovement(entry,priorEditorial.entries.find(t=>t.managerId===entry.managerId))}`]:[])
         ]};
       }):buildRecapBanter(r,names);
       for(const dispatch of dispatchesForWeek){

@@ -1,3 +1,30 @@
+// Describe the bracket path, keeping regular-season seeds separate from playoff results.
+function playoffRecapOutcome(recap,g,id,names){
+  if(recap.phase!=='Postseason')return '';
+  const won=g.winner===id,champ=g.phase==='Championship playoffs',week=recap.week;
+  if(!g.winner)return 'Bracket advancement awaits the official tiebreak decision.';
+  const next=recap.nextMatchups?.find(m=>m.managerA===id||m.managerB===id);
+  const nextOpponent=next?names.get(next.managerA===id?next.managerB:next.managerA):null;
+  if(week===15){
+    if(champ&&won)return 'Advances to the championship semifinals.'+(nextOpponent?' Next: '+nextOpponent+'.':' The semifinal opponent awaits confirmed Sleeper bracket assignments.');
+    if(champ){
+      const other=recap.games.find(x=>x!==g&&x.phase===g.phase);
+      const opponent=other&&other.winner?(other.winner===other.managerA?other.managerB:other.managerA):null;
+      return 'Eliminated from championship contention. Next: the fifth-place game'+(opponent?' against '+names.get(opponent):'; opponent awaiting confirmation')+'.';
+    }
+    return (won?'Wins out of the Sacko path. Next: the seventh-place game':'Moves on to the Loser’s Bracket semifinals')+(nextOpponent?' against '+nextOpponent:'')+'.'+(won?'':' Another loss moves the team closer to the Sacko final.');
+  }
+  if(week===16){
+    // The placement game is identified from the prior regular-season field.
+    const placement=recap.placementManagerIds?.includes(id);
+    if(placement)return 'Finishes in '+(champ?(won?'fifth':'sixth'):(won?'seventh':'eighth'))+' place.';
+    if(champ)return won?'Advances to the championship game.':'Eliminated from championship contention. Next: the third-place game.';
+    return won?'Escapes the Sacko final. Next: the ninth-place game.':'Advances toward the punishment: next stop, the Sacko final.';
+  }
+  if(g.championshipFinal)return won?'League champion. The title is secured.':'Finishes as championship runner-up.';
+  if(g.sackoFinal)return won?'Wins the Sacko final and avoids the punishment.':'Loses the Sacko final and takes the league punishment.';
+  return 'The final placement game is complete.';
+}
 // Commentary is derived only from the selected saved results, never roster speculation.
 function buildRecapBanter(recap,names){
   const fmt=n=>n.toFixed(2),standings=new Map(recap.standings.map(t=>[t.managerId,t]));
@@ -52,7 +79,7 @@ function buildRecapBanter(recap,names){
       }
       const result=tied?'T':id===g.winner?'W':'L';
       const receipt=`${result}: ${fmt(score)}–${fmt(otherScore)} against ${opponentLabel}${tied?'':`; margin ${fmt(margin)}`}.`;
-      const record=team?` Now ${team.wins}–${team.losses}${team.ties?`–${team.ties}`:''}, No. ${team.rank} in the recap standings.`:'';
+      const record=recap.phase==='Postseason'?' '+playoffRecapOutcome(recap,g,id,names):team?` Now ${team.wins}–${team.losses}${team.ties?`–${team.ties}`:''}, No. ${team.rank} in the recap standings.`:'';
       return `${label} — ${receipt} ${verdict}${record}`;
     });
     return {headline:`${index+1}. ${headline}`,lines};

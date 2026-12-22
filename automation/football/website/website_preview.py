@@ -166,6 +166,9 @@ def export(config,base,source):
         rows.sort(key=lambda t:(-(t['wins']+.5*t['ties']),-t['pointsFor'],-t['pointsAgainst']))
         for rank,t in enumerate(rows,1):t['rank']=rank
         r=dict(season=year,week=week,phase='Regular season' if week<=regular else 'Postseason',regularThroughWeek=min(week,regular),activeManagerIds=[x['managerId'] for x in scores],headline=f"Week {week}: {high['manager']} leads the scoring",story=f"{high['manager']} posted the week's high score of {high['points']:.2f}. The closest matchup finished with a {margin(close):.2f}-point margin; the biggest margin was {margin(big):.2f}.",highScore=high,lowScore=low,closest=close,biggestWin=big,leagueTotal=round(sum(t['points'] for t in scores),2),median=round(statistics.median(t['points'] for t in scores),2),games=week_games,standings=rows,artwork=None,artworkAlt=None)
+        if week==16:
+            first_round=[g for g in current if g['week']==15]
+            r['placementManagerIds']=[g['managerB'] if g['winner']==g['managerA'] else g['managerA'] for g in first_round if g['phase']=='Championship playoffs']+[g['winner'] for g in first_round if g['phase']!='Championship playoffs']
         old=archive.get((year,week))
         if old and signature(old['games'])==signature(week_games) and old.get('standings')==rows:
             for k in ['headline','story']:r[k]=old[k]

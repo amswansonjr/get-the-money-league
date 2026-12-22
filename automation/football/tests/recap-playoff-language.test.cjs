@@ -1,0 +1,9 @@
+const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm'),path=require('node:path');
+const ctx={};vm.createContext(ctx);vm.runInContext(fs.readFileSync(path.resolve(__dirname,'../../../recap-banter.js'),'utf8'),ctx);
+const names=new Map([['s','Swanson'],['t','Terrance'],['b','Bryan'],['a','Blank'],['r','Ryan']]);
+const g={phase:'Championship playoffs',managerA:'s',managerB:'b',scoreA:90,scoreB:100,winner:'b'},h={phase:'Championship playoffs',managerA:'t',managerB:'a',scoreA:80,scoreB:110,winner:'a'};
+const recap={phase:'Postseason',week:15,games:[g,h],standings:[],median:95};
+test('first-round championship losses lead to the fifth-place matchup',()=>{assert.match(ctx.playoffRecapOutcome(recap,g,'s',names),/fifth-place game against Terrance/);assert.match(ctx.playoffRecapOutcome(recap,h,'t',names),/fifth-place game against Swanson/);assert.doesNotMatch(JSON.stringify(ctx.buildRecapBanter(recap,names)),/recap standings|Now /)});
+test('semifinal opponents are named only from confirmed pairings',()=>{assert.match(ctx.playoffRecapOutcome(recap,g,'b',names),/awaits confirmed/);assert.match(ctx.playoffRecapOutcome({...recap,nextMatchups:[{managerA:'b',managerB:'r'}]},g,'b',names),/Next: Ryan/)});
+test('losers bracket victory escapes the punishment path',()=>{const loss={...g,phase:'Loser’s bracket'};assert.match(ctx.playoffRecapOutcome(recap,loss,'b',names),/seventh-place/);assert.match(ctx.playoffRecapOutcome(recap,loss,'s',names),/Loser’s Bracket semifinals/)});
+test('placement games report final places instead of championship advancement',()=>{assert.match(ctx.playoffRecapOutcome({...recap,week:16,placementManagerIds:['s','b']},g,'b',names),/fifth place/);assert.match(ctx.playoffRecapOutcome({...recap,week:16,placementManagerIds:['s','b']},g,'s',names),/sixth place/)});

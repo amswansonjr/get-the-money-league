@@ -228,7 +228,11 @@ def prepare(root,fixture=None,no_open=False,saved=False):
         recaps=files['recaps.json'];directory={t['rosterId']:t for t in files[f'standings-{config["season"]}.json']['standings']};warnings=list(validation['warnings'])
         if last>=14:
             from postseason_flow import build as bracket_flow
-            warnings.extend(bracket_flow(data,list(directory.values()),last).get('warnings',[]))
+            outlook=bracket_flow(data,list(directory.values()),last)
+            warnings.extend(outlook.get('warnings',[]))
+            latest_recap=next(r for r in recaps['recaps'] if r['season']==config['season'] and r['week']==last)
+            latest_recap['nextMatchups']=[{'managerA':directory[m['teams'][0]]['managerId'],'managerB':directory[m['teams'][1]]['managerId']} for bracket in outlook['brackets'].values() for m in bracket if m['week']==last+1 and all(rid is not None for rid in m['teams'])]
+            write(site/'recaps.json',recaps)
         old_index={(r['season'],r['week']):r for r in old_recaps['recaps']};new_index={(r['season'],r['week']):r for r in recaps['recaps']}
         corrections=[]
         for key,old in old_index.items():
