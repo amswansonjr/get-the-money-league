@@ -12,7 +12,9 @@ function playoffRecapOutcome(recap,g,id,names){
       const opponent=other&&other.winner?(other.winner===other.managerA?other.managerB:other.managerA):null;
       return 'Eliminated from championship contention. Next: the fifth-place game'+(opponent?' against '+names.get(opponent):'; opponent awaiting confirmation')+'.';
     }
-    return (won?'Wins out of the Sacko path. Next: the seventh-place game':'Moves on to the Loser’s Bracket semifinals')+(nextOpponent?' against '+nextOpponent:'')+'.'+(won?'':' Another loss moves the team closer to the Sacko final.');
+    const otherGame=recap.games.find(x=>x!==g&&x.phase===g.phase);
+    const placementOpponent=nextOpponent||(won&&otherGame?.winner?names.get(otherGame.winner):null);
+    return (won?'Wins out of the Sacko path. Next: the eighth-place matchup (Sleeper’s label; seventh and eighth place are at stake)':'Moves on to the Loser’s Bracket semifinals')+(placementOpponent?' against '+placementOpponent:'')+'.'+(won?'':' Another loss moves the team closer to the Sacko final.');
   }
   if(week===16){
     // The placement game is identified from the prior regular-season field.
