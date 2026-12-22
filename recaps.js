@@ -46,19 +46,20 @@ async function loadRecaps() {
       const dispatches=document.createDocumentFragment();
       const editorial=recapEditorials[`${r.season}-${r.week}`];
       renderClinchScenarios(r.season,r.week);
-      const priorEditorial=editorial?.ordering==='standings'?null:recapEditorials[`${r.season}-${r.week-1}`];
+      const priorEditorial=['standings','bracket'].includes(editorial?.ordering)?null:recapEditorials[`${r.season}-${r.week-1}`];
       get('banter-heading').textContent=editorial?.title||'Some Disrespectful Dispatches';
-      get('banter-description').textContent=editorial?(editorial.subtitle+(!priorEditorial&&editorial.ordering!=='standings'?' This is the first archived ranked edition; editorial movement begins once a previous edition exists.':'')):(r.phase==='Postseason'?'Postseason results include played bracket and placement games. Bye scores are excluded.':'Twelve teams. Six matchups. Nobody gets a bye from the group chat. Score-based league banter for the selected week.');
+      get('banter-description').textContent=editorial?(editorial.subtitle+(!priorEditorial&&!['standings','bracket'].includes(editorial.ordering)?' This is the first archived ranked edition; editorial movement begins once a previous edition exists.':'')):(r.phase==='Postseason'?'Postseason results include played bracket and placement games. Bye scores are excluded.':'Twelve teams. Six matchups. Nobody gets a bye from the group chat. Score-based league banter for the selected week.');
       const dispatchesForWeek=editorial?editorial.entries.map(entry=>{
         const team=r.standings.find(t=>t.managerId===entry.managerId);
         const game=r.games.find(g=>g.managerA===entry.managerId||g.managerB===entry.managerId);
         const isA=game?.managerA===entry.managerId,score=game?(isA?game.scoreA:game.scoreB):null,opponentScore=game?(isA?game.scoreB:game.scoreA):null;
         const opponent=game?names.get(isA?game.managerB:game.managerA):null;
-        return {headline:`${String(entry.rank).padStart(2,'0')} · ${entry.teamName||team.team} — ${names.get(entry.managerId)}`,tagline:entry.headline,body:entry.body,lines:[
-          `${r.phase==='Postseason'?'Final Regular-Season Record':'Record'}: ${team.wins}–${team.losses}${team.ties?`–${team.ties}`:''} · Streak: ${entry.streak}`,
+        return {headline:`${r.phase==='Postseason'?'':String(entry.rank).padStart(2,'0')+' · '}${entry.teamName||team.team} — ${names.get(entry.managerId)}`,tagline:entry.headline,body:entry.body,lines:[
+          `${r.phase==='Postseason'?'Final Regular-Season Record':'Record'}: ${team.wins}–${team.losses}${team.ties?`–${team.ties}`:''}${r.phase==='Postseason'?'':` · Streak: ${entry.streak}`}`,
           game?`Week ${r.week}: ${number.format(score)}–${number.format(opponentScore)} vs. ${opponent}`:`Week ${r.week}: No Played Matchup (Bye or Finished Placement)`,
           `Season Points For: ${rankedPoints(r.standings,team,'pointsFor')} · Points Against: ${rankedPoints(r.standings,team,'pointsAgainst')}`,
-          ...(r.phase==='Postseason'&&game?[playoffRecapOutcome(r,game,entry.managerId,names)]:[]),
+          ...(r.phase==='Postseason'&&!game&&entry.next?[entry.next]:[]),
+          ...(r.phase==='Postseason'&&game?[entry.next||playoffRecapOutcome(r,game,entry.managerId,names)]:[]),
           ...(priorEditorial&&r.phase!=='Postseason'?[`Power-ranking movement: ${rankMovement(entry,priorEditorial.entries.find(t=>t.managerId===entry.managerId))}`]:[])
         ]};
       }):buildRecapBanter(r,names);

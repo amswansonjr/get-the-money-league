@@ -5,6 +5,7 @@ async function showCurrentWeekSnapshot(){
     const response=await fetch('./in-progress.json');if(!response.ok)throw new Error('Snapshot unavailable');const data=await response.json();
     if(data.status==='season_complete'){root.textContent='The league season is complete. Championship and Sacko results are available on the Postseason page.';return;}
     if(data.status==='complete'){if(location.pathname.endsWith('in-progress.html'))root.textContent=`Week ${data.week} is complete. Official results are through Week ${data.completedThroughWeek}.`;return;}
+    if(data.status==='upcoming'&&data.completedThroughWeek>=14&&Array.isArray(data.matches)&&!data.matches.length){root.appendChild(make('h2',`${data.season} · Week ${data.week} · Bracket Assignments Pending`));root.appendChild(make('p','Completed playoff results are saved. Upcoming opponents and projections will appear once Sleeper confirms the next-round bracket assignments.'));return;}
     if(!['in_progress','upcoming'].includes(data.status)||!Array.isArray(data.matches)||!data.matches.length||data.matches.some(m=>!Array.isArray(m.teams)||m.teams.length!==2))throw new Error('Invalid current-week snapshot');
     root.className='partial-week';const title=make('h2',`${data.season} · Week ${data.week} · ${data.status==='upcoming'?'Upcoming':'In Progress'}`);root.appendChild(title);
     const upcoming=data.status==='upcoming';
