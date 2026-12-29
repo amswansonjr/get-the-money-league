@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "sourceWorkbook": "Review - Private Master.xlsx",
-  "sourceSha256": "1fdafadfa1a5b7504ff8ea46555adb895df636ff2946c8f17849e7f07d5b6d2c",
-  "sourceUpdatedAt": "2026-12-22 13:42 UTC",
+  "sourceSha256": "e961ccb0c9a141eaea12d8eb666935a08c53cbde337f4e4dd3ddcf6c4690beee",
+  "sourceUpdatedAt": "2026-12-29 11:44 UTC",
   "currentSeason": 2026,
   "currentManagerIds": [
     "MGR-001",
@@ -18805,7 +18805,7 @@
       "awardedWinner": false,
       "championshipFinal": false,
       "sackoFinal": false,
-      "source": "Sleeper final scores; bracket confirmation pending"
+      "source": "Sleeper saved bracket and scores"
     },
     {
       "season": 2026,
@@ -18819,7 +18819,7 @@
       "awardedWinner": false,
       "championshipFinal": false,
       "sackoFinal": false,
-      "source": "Sleeper final scores; bracket confirmation pending"
+      "source": "Sleeper saved bracket and scores"
     },
     {
       "season": 2026,
@@ -18833,7 +18833,7 @@
       "awardedWinner": false,
       "championshipFinal": false,
       "sackoFinal": false,
-      "source": "Sleeper final scores; bracket confirmation pending"
+      "source": "Sleeper saved bracket and scores"
     },
     {
       "season": 2026,
@@ -18843,6 +18843,90 @@
       "managerB": "MGR-011",
       "scoreA": 116.8,
       "scoreB": 110.74,
+      "winner": "MGR-008",
+      "awardedWinner": false,
+      "championshipFinal": false,
+      "sackoFinal": false,
+      "source": "Sleeper saved bracket and scores"
+    },
+    {
+      "season": 2026,
+      "week": 16,
+      "phase": "Championship playoffs",
+      "managerA": "MGR-002",
+      "managerB": "MGR-005",
+      "scoreA": 94.18,
+      "scoreB": 119.34,
+      "winner": "MGR-005",
+      "awardedWinner": false,
+      "championshipFinal": false,
+      "sackoFinal": false,
+      "source": "Sleeper final scores; bracket confirmation pending"
+    },
+    {
+      "season": 2026,
+      "week": 16,
+      "phase": "Championship playoffs",
+      "managerA": "MGR-006",
+      "managerB": "MGR-010",
+      "scoreA": 124.44,
+      "scoreB": 64.9,
+      "winner": "MGR-006",
+      "awardedWinner": false,
+      "championshipFinal": false,
+      "sackoFinal": false,
+      "source": "Sleeper final scores; bracket confirmation pending"
+    },
+    {
+      "season": 2026,
+      "week": 16,
+      "phase": "Championship playoffs",
+      "managerA": "MGR-009",
+      "managerB": "MGR-001",
+      "scoreA": 81.8,
+      "scoreB": 80.7,
+      "winner": "MGR-009",
+      "awardedWinner": false,
+      "championshipFinal": false,
+      "sackoFinal": false,
+      "source": "Sleeper final scores; bracket confirmation pending"
+    },
+    {
+      "season": 2026,
+      "week": 16,
+      "phase": "Loser’s bracket",
+      "managerA": "MGR-012",
+      "managerB": "MGR-007",
+      "scoreA": 84.2,
+      "scoreB": 89.42,
+      "winner": "MGR-007",
+      "awardedWinner": false,
+      "championshipFinal": false,
+      "sackoFinal": false,
+      "source": "Sleeper final scores; bracket confirmation pending"
+    },
+    {
+      "season": 2026,
+      "week": 16,
+      "phase": "Loser’s bracket",
+      "managerA": "MGR-003",
+      "managerB": "MGR-011",
+      "scoreA": 89.44,
+      "scoreB": 110.88,
+      "winner": "MGR-011",
+      "awardedWinner": false,
+      "championshipFinal": false,
+      "sackoFinal": false,
+      "source": "Sleeper final scores; bracket confirmation pending"
+    },
+    {
+      "season": 2026,
+      "week": 16,
+      "phase": "Loser’s bracket",
+      "managerA": "MGR-004",
+      "managerB": "MGR-008",
+      "scoreA": 105.9,
+      "scoreB": 113.24,
       "winner": "MGR-008",
       "awardedWinner": false,
       "championshipFinal": false,
@@ -19211,5 +19295,5 @@
       "source": "User confirmation; export-only correction, original workbook unchanged."
     }
   ],
-  "coverage": "2010–2012: recovered postseason only; regular-season H2H begins in 2013. 2026 through Week 15."
+  "coverage": "2010–2012: recovered postseason only; regular-season H2H begins in 2013. 2026 through Week 16."
 }

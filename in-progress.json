@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "season": 2026,
-  "week": 16,
+  "week": 17,
   "status": "upcoming",
-  "completedThroughWeek": 15,
+  "completedThroughWeek": 16,
   "regularThroughWeek": 14,
-  "collectedAt": "2026-12-22 07:42 CST",
+  "collectedAt": "2026-12-29 05:44 CST",
   "liveRefresh": false,
   "matches": []
 }

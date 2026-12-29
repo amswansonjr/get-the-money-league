@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "season": 2026,
-  "throughWeek": 15,
+  "throughWeek": 16,
   "regularSeasonThroughWeek": 14,
   "sourceWorkbook": "Review - Private Master.xlsx",
-  "sourceSha256": "1fdafadfa1a5b7504ff8ea46555adb895df636ff2946c8f17849e7f07d5b6d2c",
-  "sourceUpdatedAt": "2026-12-22 13:42 UTC",
+  "sourceSha256": "e961ccb0c9a141eaea12d8eb666935a08c53cbde337f4e4dd3ddcf6c4690beee",
+  "sourceUpdatedAt": "2026-12-29 11:44 UTC",
   "editorialStatus": "Published weekly recap archive; saved workbook results.",
   "managers": [
     {
@@ -4121,7 +4121,7 @@
         "awardedWinner": false,
         "championshipFinal": false,
         "sackoFinal": false,
-        "source": "Sleeper final scores; bracket confirmation pending"
+        "source": "Sleeper saved bracket and scores"
       },
       "biggestWin": {
         "season": 2026,
@@ -4135,7 +4135,7 @@
         "awardedWinner": false,
         "championshipFinal": false,
         "sackoFinal": false,
-        "source": "Sleeper final scores; bracket confirmation pending"
+        "source": "Sleeper saved bracket and scores"
       },
       "leagueTotal": 926.06,
       "median": 113.77,
@@ -4152,7 +4152,7 @@
           "awardedWinner": false,
           "championshipFinal": false,
           "sackoFinal": false,
-          "source": "Sleeper final scores; bracket confirmation pending"
+          "source": "Sleeper saved bracket and scores"
         },
         {
           "season": 2026,
@@ -4166,7 +4166,7 @@
           "awardedWinner": false,
           "championshipFinal": false,
           "sackoFinal": false,
-          "source": "Sleeper final scores; bracket confirmation pending"
+          "source": "Sleeper saved bracket and scores"
         },
         {
           "season": 2026,
@@ -4180,7 +4180,7 @@
           "awardedWinner": false,
           "championshipFinal": false,
           "sackoFinal": false,
-          "source": "Sleeper final scores; bracket confirmation pending"
+          "source": "Sleeper saved bracket and scores"
         },
         {
           "season": 2026,
@@ -4190,6 +4190,290 @@
           "managerB": "MGR-011",
           "scoreA": 116.8,
           "scoreB": 110.74,
+          "winner": "MGR-008",
+          "awardedWinner": false,
+          "championshipFinal": false,
+          "sackoFinal": false,
+          "source": "Sleeper saved bracket and scores"
+        }
+      ],
+      "standings": [
+        {
+          "managerId": "MGR-002",
+          "manager": "Ryan Nelson",
+          "team": "400 DEGREEZ",
+          "wins": 11,
+          "losses": 3,
+          "ties": 0,
+          "pointsFor": 1653.76,
+          "pointsAgainst": 1396.72,
+          "rank": 1
+        },
+        {
+          "managerId": "MGR-006",
+          "manager": "Aniwar Ibrahim",
+          "team": "W's in spite of Marv",
+          "wins": 9,
+          "losses": 5,
+          "ties": 0,
+          "pointsFor": 1575.9,
+          "pointsAgainst": 1474.02,
+          "rank": 2
+        },
+        {
+          "managerId": "MGR-010",
+          "manager": "Bryan Norman",
+          "team": "The Struggle is Real",
+          "wins": 9,
+          "losses": 5,
+          "ties": 0,
+          "pointsFor": 1541.4,
+          "pointsAgainst": 1424.08,
+          "rank": 3
+        },
+        {
+          "managerId": "MGR-009",
+          "manager": "Terrance Green",
+          "team": "GreenMamba",
+          "wins": 8,
+          "losses": 6,
+          "ties": 0,
+          "pointsFor": 1549.34,
+          "pointsAgainst": 1562.08,
+          "rank": 4
+        },
+        {
+          "managerId": "MGR-005",
+          "manager": "Aaron Blank",
+          "team": "Pukakke",
+          "wins": 8,
+          "losses": 6,
+          "ties": 0,
+          "pointsFor": 1519.44,
+          "pointsAgainst": 1548.48,
+          "rank": 5
+        },
+        {
+          "managerId": "MGR-001",
+          "manager": "Andrew Swanson",
+          "team": "Son of a Swan",
+          "wins": 8,
+          "losses": 6,
+          "ties": 0,
+          "pointsFor": 1476.76,
+          "pointsAgainst": 1384.68,
+          "rank": 6
+        },
+        {
+          "managerId": "MGR-008",
+          "manager": "Mike Taylor",
+          "team": "The Trade Federation 🏆🏆",
+          "wins": 7,
+          "losses": 7,
+          "ties": 0,
+          "pointsFor": 1589.7,
+          "pointsAgainst": 1437.9,
+          "rank": 7
+        },
+        {
+          "managerId": "MGR-004",
+          "manager": "Rhea Nelson",
+          "team": "Catalina Wine Mixer",
+          "wins": 7,
+          "losses": 7,
+          "ties": 0,
+          "pointsFor": 1573.16,
+          "pointsAgainst": 1696.06,
+          "rank": 8
+        },
+        {
+          "managerId": "MGR-007",
+          "manager": "Ely Ibrahim",
+          "team": "Bi-Polar Boyz",
+          "wins": 5,
+          "losses": 9,
+          "ties": 0,
+          "pointsFor": 1429.36,
+          "pointsAgainst": 1526.56,
+          "rank": 9
+        },
+        {
+          "managerId": "MGR-011",
+          "manager": "DJ Searcy",
+          "team": "Free R Kelly",
+          "wins": 5,
+          "losses": 9,
+          "ties": 0,
+          "pointsFor": 1325.44,
+          "pointsAgainst": 1531.72,
+          "rank": 10
+        },
+        {
+          "managerId": "MGR-003",
+          "manager": "Henry Omehe",
+          "team": "The Hurts Locker",
+          "wins": 4,
+          "losses": 10,
+          "ties": 0,
+          "pointsFor": 1457.62,
+          "pointsAgainst": 1570.76,
+          "rank": 11
+        },
+        {
+          "managerId": "MGR-012",
+          "manager": "Craig Lyons",
+          "team": "Run CMC",
+          "wins": 3,
+          "losses": 11,
+          "ties": 0,
+          "pointsFor": 1434.5,
+          "pointsAgainst": 1573.32,
+          "rank": 12
+        }
+      ],
+      "artwork": "recap-week-15-2026.png",
+      "artworkAlt": "Week 15 Home for the Playoffs: twelve managers in a Christmas mansion, championship contenders, placement games and the Sacko path, with final regular-season seeds and eight Week 15 team awards."
+    },
+    {
+      "season": 2026,
+      "week": 16,
+      "phase": "Postseason",
+      "regularThroughWeek": 14,
+      "activeManagerIds": [
+        "MGR-002",
+        "MGR-005",
+        "MGR-006",
+        "MGR-010",
+        "MGR-009",
+        "MGR-001",
+        "MGR-012",
+        "MGR-007",
+        "MGR-003",
+        "MGR-011",
+        "MGR-004",
+        "MGR-008"
+      ],
+      "headline": "Week 16: Aniwar Ibrahim leads the scoring",
+      "story": "Aniwar Ibrahim posted the week's high score of 124.44. The closest matchup finished with a 1.10-point margin; the biggest margin was 59.54.",
+      "highScore": {
+        "managerId": "MGR-006",
+        "manager": "Aniwar Ibrahim",
+        "points": 124.44
+      },
+      "lowScore": {
+        "managerId": "MGR-010",
+        "manager": "Bryan Norman",
+        "points": 64.9
+      },
+      "closest": {
+        "season": 2026,
+        "week": 16,
+        "phase": "Championship playoffs",
+        "managerA": "MGR-009",
+        "managerB": "MGR-001",
+        "scoreA": 81.8,
+        "scoreB": 80.7,
+        "winner": "MGR-009",
+        "awardedWinner": false,
+        "championshipFinal": false,
+        "sackoFinal": false,
+        "source": "Sleeper final scores; bracket confirmation pending"
+      },
+      "biggestWin": {
+        "season": 2026,
+        "week": 16,
+        "phase": "Championship playoffs",
+        "managerA": "MGR-006",
+        "managerB": "MGR-010",
+        "scoreA": 124.44,
+        "scoreB": 64.9,
+        "winner": "MGR-006",
+        "awardedWinner": false,
+        "championshipFinal": false,
+        "sackoFinal": false,
+        "source": "Sleeper final scores; bracket confirmation pending"
+      },
+      "leagueTotal": 1158.44,
+      "median": 91.81,
+      "games": [
+        {
+          "season": 2026,
+          "week": 16,
+          "phase": "Championship playoffs",
+          "managerA": "MGR-002",
+          "managerB": "MGR-005",
+          "scoreA": 94.18,
+          "scoreB": 119.34,
+          "winner": "MGR-005",
+          "awardedWinner": false,
+          "championshipFinal": false,
+          "sackoFinal": false,
+          "source": "Sleeper final scores; bracket confirmation pending"
+        },
+        {
+          "season": 2026,
+          "week": 16,
+          "phase": "Championship playoffs",
+          "managerA": "MGR-006",
+          "managerB": "MGR-010",
+          "scoreA": 124.44,
+          "scoreB": 64.9,
+          "winner": "MGR-006",
+          "awardedWinner": false,
+          "championshipFinal": false,
+          "sackoFinal": false,
+          "source": "Sleeper final scores; bracket confirmation pending"
+        },
+        {
+          "season": 2026,
+          "week": 16,
+          "phase": "Championship playoffs",
+          "managerA": "MGR-009",
+          "managerB": "MGR-001",
+          "scoreA": 81.8,
+          "scoreB": 80.7,
+          "winner": "MGR-009",
+          "awardedWinner": false,
+          "championshipFinal": false,
+          "sackoFinal": false,
+          "source": "Sleeper final scores; bracket confirmation pending"
+        },
+        {
+          "season": 2026,
+          "week": 16,
+          "phase": "Loser’s bracket",
+          "managerA": "MGR-012",
+          "managerB": "MGR-007",
+          "scoreA": 84.2,
+          "scoreB": 89.42,
+          "winner": "MGR-007",
+          "awardedWinner": false,
+          "championshipFinal": false,
+          "sackoFinal": false,
+          "source": "Sleeper final scores; bracket confirmation pending"
+        },
+        {
+          "season": 2026,
+          "week": 16,
+          "phase": "Loser’s bracket",
+          "managerA": "MGR-003",
+          "managerB": "MGR-011",
+          "scoreA": 89.44,
+          "scoreB": 110.88,
+          "winner": "MGR-011",
+          "awardedWinner": false,
+          "championshipFinal": false,
+          "sackoFinal": false,
+          "source": "Sleeper final scores; bracket confirmation pending"
+        },
+        {
+          "season": 2026,
+          "week": 16,
+          "phase": "Loser’s bracket",
+          "managerA": "MGR-004",
+          "managerB": "MGR-008",
+          "scoreA": 105.9,
+          "scoreB": 113.24,
           "winner": "MGR-008",
           "awardedWinner": false,
           "championshipFinal": false,
@@ -4331,10 +4615,15 @@
           "rank": 12
         }
       ],
-      "artwork": "recap-week-15-2026.png",
-      "artworkAlt": "Week 15 Home for the Playoffs: twelve managers in a Christmas mansion, championship contenders, placement games and the Sacko path, with final regular-season seeds and eight Week 15 team awards.",
-      "nextMatchups": [],
-      "artworkNotes": []
+      "artwork": null,
+      "artworkAlt": null,
+      "placementManagerIds": [
+        "MGR-009",
+        "MGR-001",
+        "MGR-004",
+        "MGR-008"
+      ],
+      "nextMatchups": []
     }
   ]
 }

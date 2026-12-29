@@ -2284,5 +2284,143 @@ const sleeperWeeklyAwards = {
       "group": "bench",
       "source": "saved_lineup"
     }
+  ],
+  "2026-16": [
+    {
+      "title": "Highest Scorer 😎",
+      "points": 124.44,
+      "ids": [
+        "MGR-006"
+      ],
+      "description": "Calculated from saved team scores.",
+      "group": "team",
+      "source": "saved_scores"
+    },
+    {
+      "title": "Lowest Scorer 💩",
+      "points": 64.9,
+      "ids": [
+        "MGR-010"
+      ],
+      "description": "Calculated from saved team scores.",
+      "group": "team",
+      "source": "saved_scores"
+    },
+    {
+      "title": "Biggest Blowout 😂",
+      "managerId": "MGR-006",
+      "points": 124.44,
+      "description": "Over Bryan Norman by 59.54 points.",
+      "group": "team",
+      "source": "saved_scores"
+    },
+    {
+      "title": "Narrow Victory 😱",
+      "managerId": "MGR-009",
+      "points": 81.8,
+      "description": "Over Andrew Swanson by 1.10 points.",
+      "group": "team",
+      "source": "saved_scores"
+    },
+    {
+      "title": "Best Manager 🔥",
+      "managerId": "MGR-005",
+      "points": 119.34,
+      "description": "99.09% lineup efficiency; 120.44 possible points.",
+      "group": "team",
+      "source": "calculated_lineup",
+      "optimalPoints": 120.44,
+      "efficiencyPercent": 99.08668216539355
+    },
+    {
+      "title": "Worst Manager 🤔",
+      "managerId": "MGR-009",
+      "points": 81.8,
+      "description": "63.56% lineup efficiency; 128.70 possible points.",
+      "group": "team",
+      "source": "calculated_lineup",
+      "optimalPoints": 128.7,
+      "efficiencyPercent": 63.55866355866356
+    },
+    {
+      "title": "QB of the Week ⭐",
+      "managerId": "MGR-005",
+      "points": 32.14,
+      "description": "Josh Allen",
+      "group": "starter",
+      "source": "saved_lineup"
+    },
+    {
+      "title": "RB of the Week ⭐",
+      "managerId": "MGR-009",
+      "points": 21.7,
+      "description": "Ashton Jeanty",
+      "group": "starter",
+      "source": "saved_lineup"
+    },
+    {
+      "title": "WR of the Week ⭐",
+      "managerId": "MGR-011",
+      "points": 26.3,
+      "description": "George Pickens",
+      "group": "starter",
+      "source": "saved_lineup"
+    },
+    {
+      "title": "TE of the Week ⭐",
+      "managerId": "MGR-008",
+      "points": 19.1,
+      "description": "Isaiah Likely",
+      "group": "starter",
+      "source": "saved_lineup"
+    },
+    {
+      "title": "DEF of the Week ⭐",
+      "managerId": "MGR-003",
+      "points": 23.0,
+      "description": "Carolina Panthers",
+      "group": "starter",
+      "source": "saved_lineup"
+    },
+    {
+      "title": "QB Benchwarmer of the Week 👀",
+      "managerId": "MGR-007",
+      "points": 30.52,
+      "description": "Spencer Rattler",
+      "group": "bench",
+      "source": "saved_lineup"
+    },
+    {
+      "title": "RB Benchwarmer of the Week 👀",
+      "managerId": "MGR-009",
+      "points": 30.1,
+      "description": "Samaje Perine",
+      "group": "bench",
+      "source": "saved_lineup"
+    },
+    {
+      "title": "WR Benchwarmer of the Week 👀",
+      "managerId": "MGR-010",
+      "points": 22.1,
+      "description": "Garrett Wilson",
+      "group": "bench",
+      "source": "saved_lineup"
+    },
+    {
+      "title": "TE Benchwarmer of the Week 👀",
+      "managerId": "MGR-002",
+      "points": 14.6,
+      "description": "Dalton Kincaid",
+      "group": "bench",
+      "source": "saved_lineup"
+    },
+    {
+      "title": "DEF Benchwarmer of the Week 👀",
+      "managerId": "MGR-004",
+      "points": 19.0,
+      "description": "Cleveland Browns",
+      "group": "bench",
+      "source": "saved_lineup"
+    }
   ]
 };
