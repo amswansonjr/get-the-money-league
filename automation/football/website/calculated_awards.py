@@ -33,13 +33,21 @@ def optimal(row, players, slots):
     if full not in states: raise ValueError('Cannot fill all starting slots')
     return states[full]
 
-def projection_total(row, projection_index, scoring):
+def projection_total(row, projection_index, scoring, inactive_zeros=None):
     total = 0
     for pid in row.get('starters') or []:
         if pid == '0': continue
         record = projection_index.get(pid)
         if not record or record.get('stats', {}).get('gp', 0) <= 0:
-            raise ValueError('Missing weekly starter projection')
+            # A present weekly record for an Out player with no scoring projection
+            # and zero actual points represents an inactive starter, not an absent feed.
+            stats = record.get('stats', {}) if record else {}
+            inactive = (record is not None and record.get('player', {}).get('injury_status') == 'Out'
+                        and row.get('players_points', {}).get(pid) == 0
+                        and not any(stats.get(k, 0) != 0 for k, weight in scoring.items() if weight))
+            if not inactive: raise ValueError('Missing weekly starter projection')
+            if inactive_zeros is not None: inactive_zeros.append(pid)
+            continue
         stats = record['stats']
         # Match the per-player, two-decimal scoring that reconciles with the saved report.
         value = sum(stats.get(k,0)*round(weight,6) for k,weight in scoring.items())
@@ -76,14 +84,17 @@ def extra_awards(data, directory, week, warnings):
         if pid in index: raise ValueError(f'Duplicate Week {week} player projection: {pid}')
         index[pid] = record
     try:
+        inactive_zeros = []
         for row in rows:
-            total = projection_total(row,index,league['scoring_settings'])
+            total = projection_total(row,index,league['scoring_settings'],inactive_zeros)
             projected.append((Decimal(cents(actual(row)))/total-1, directory[row['roster_id']]['managerId'], actual(row), total/100))
         for title, pick in [('Overachiever 🤓',max), ('Below Expectation 💀',min)]:
             target = pick(e[0] for e in projected)
             for ratio, mid, points, total in projected:
                 if ratio == target:
                     generated.append({'title':title,'managerId':mid,'points':points,'description':f'{float(ratio*100):+.2f}% versus {total:.2f} projected points.','group':'team','source':'calculated_projection','projectedPoints':total,'projectionChangePercent':float(ratio*100)})
+        if inactive_zeros:
+            warnings.append(f'Week {week}: projection totals use 0.00 for Out starters with present non-scoring weekly records and zero actual points: {", ".join(sorted(set(inactive_zeros)))}.')
     except (ValueError, KeyError) as error:
         warnings.append(f'Week {week}: projection awards unavailable: {error}. Other calculated awards remain available.')
     for group in ('starter','bench'):
