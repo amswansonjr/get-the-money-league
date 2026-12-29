@@ -172,6 +172,11 @@ def export(config,base,source):
         old=archive.get((year,week))
         if old and signature(old['games'])==signature(week_games) and old.get('standings')==rows:
             for k in ['headline','story']:r[k]=old[k]
+            for k in ['previewArtwork','previewArtworkAlt','previewArtworkTitle']:
+                if k in old:r[k]=old[k]
+            if old.get('previewArtwork'):
+                preview=editorial_path.parent/old['previewArtwork']
+                if preview.is_file():art_files[old['previewArtwork']]=preview
             if old.get('artwork'):
                 filename=f'recap-week-{week:02d}-{year}.png'
                 require(old['artwork']==filename,'Artwork filename convention mismatch')

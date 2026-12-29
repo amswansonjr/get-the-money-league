@@ -570,5 +570,121 @@ const recapEditorials = {
         "teamName": "Run CMC"
       }
     ]
+  },
+  "2026-16": {
+    "title": "Crown Taken. Title Pending.",
+    "subtitle": "The championship will have a new name on it. Ryan’s crown has been confiscated, Bryan’s offense has been reported missing, and two managers are one game away from learning choreography against their will.\n\nBlank and Aniwar are headed to the championship. Craig and Henry are headed toward a phone tripod. Everybody else can find a seat.",
+    "ordering": "bracket",
+    "entries": [
+      {
+        "managerId": "MGR-005",
+        "manager": "Blank",
+        "headline": "The Bodyguard Has Extended His Contract.",
+        "body": "Blank beat Ryan 119.34–94.18, took his crown, and advanced to the championship.\n\nJosh Allen supplied 32.14, but this time the supporting cast actually participated: Jacory Croskey-Merritt scored 20.70, Khalil Shakir 19.80, and Tyler Warren 17.80. Blank also won Best Manager at 99.09% efficiency and Overachiever at 23.54% above projection.\n\nApparently, this team has decided to become competent at the most irritating possible time.\n\nThe crown stays in his hand. For now.",
+        "next": "Championship game against Aniwar. Neither has won this league before. One will.",
+        "rank": 5,
+        "teamName": "Pukakke"
+      },
+      {
+        "managerId": "MGR-006",
+        "manager": "Aniwar",
+        "headline": "The Bear Brought an Entire Fucking Offense.",
+        "body": "Aniwar beat Bryan 124.44–64.90, won Highest Scorer, and delivered a 59.54-point semifinal demolition.\n\nHis starting quarterback, Brock Purdy, scored −0.36.\n\nRead that again. Aniwar’s quarterback actively subtracted from the effort, and Bryan still lost by almost sixty. JSN supplied 22.70, Caleb Douglas 22.00, Sean Tucker 20.40, and Braelon Allen 19.50. The bear brought enough people to carry the quarterback and bury the opponent.\n\nThe hibernation jokes are over. This thing has teeth.",
+        "next": "Championship game against Blank. The trophy is still unclaimed.",
+        "rank": 2,
+        "teamName": "W's in spite of Marv"
+      },
+      {
+        "managerId": "MGR-002",
+        "manager": "Ryan",
+        "headline": "Eleven Regular-Season Wins. Zero Playoff Wins.",
+        "body": "Ryan spent the season collecting wins, admiring his weapons, and getting comfortable at the top.\n\nThen Blank beat him 119.34–94.18 in his first played postseason game.\n\nAll those weapons and nobody showed up. Patriots–Jets energy. Somebody pass the humble pie.\n\nThe bye bought him an extra week before elimination. That is the entire postseason return on investment. The crown has changed hands, the championship is proceeding without him, and he now gets to explain why third place still matters.",
+        "next": "Bryan in the third-place game. Bragging rights only. Congratulations on third. Please collect your opportunity to tell someone about it.",
+        "rank": 1,
+        "teamName": "400 DEGREEZ"
+      },
+      {
+        "managerId": "MGR-010",
+        "manager": "Bryan",
+        "headline": "Gibbs Cannot Be Your Entire Emergency Response Plan.",
+        "body": "Gibbs scored 21.40. Bryan’s entire team scored 64.90.\n\nAniwar scored 124.44 while getting negative points from his quarterback. That is not a matchup. That is somebody beating your ass while carrying furniture.\n\nLowest Scorer. Below Expectation at 47.28% under projection. A 59.54-point loss with a championship berth on the line.\n\nLast week, Bryan sent Swanson home. This week, he apparently followed him to make sure he got there safely.",
+        "next": "Ryan for third place. Two eliminated contenders arguing over a finish that comes with absolutely no award.",
+        "rank": 3,
+        "teamName": "The Struggle is Real"
+      },
+      {
+        "managerId": "MGR-009",
+        "manager": "Terrance",
+        "headline": "Worst Manager. Fifth Place. Somehow Both.",
+        "body": "Terrance beat Swanson 81.80–80.70 and secured fifth place by 1.10.\n\nHis legal best lineup was worth 128.70. He used 63.56% of it, won Worst Manager, and still won the game.\n\nHe left 46.90 points out of the optimal lineup and needed just enough competence to beat Swanson by one. That is an astonishing amount of wasted offense to squeeze into such a tiny victory.\n\nFirst winner's bracket-playoff appearance. Fifth-place finish. One final opportunity to be insufferable.",
+        "next": "Season complete. Fifth place secured. Please direct all remaining enthusiasm toward the group chat.",
+        "rank": 4,
+        "teamName": "GreenMamba"
+      },
+      {
+        "managerId": "MGR-001",
+        "manager": "Swanson",
+        "headline": "My Last Kick Went Wide.",
+        "body": "Swanson lost the fifth-place game 81.80–80.70.\n\nDolphins–Chargers energy: two teams at the bottom, one last kick, mine went wide.\n\nTerrance could have scored 128.70, submitted 81.80, and still beat him. Swanson was not defeated by a coaching masterpiece. He lost to a man who left nearly forty-seven points outside his best lineup.\n\nThe championship dream died last week. This week, the consolation explanation somehow got worse.",
+        "next": "Season complete. Sixth place. The Bills jersey remains available for watching Blank’s quarterback keep advancing.",
+        "rank": 6,
+        "teamName": "Son of a Swan"
+      },
+      {
+        "managerId": "MGR-008",
+        "manager": "Mike",
+        "headline": "Two Weekly Trophies to his name. Seventh Place in the Standings.",
+        "body": "Mike beat Rhea 113.24–105.90 and secured seventh place.\n\nThe offense spent the closing weeks making an increasingly persuasive argument that it belonged somewhere more important. Unfortunately, the playoff invitation had already been declined on his behalf.\n\nHe escaped the Sacko path, won his placement game, and finished as the highest-placed manager outside the championship field.\n\nThat is a very long-winded way to say \"seventh.\"\n\nThe two weekly trophies in the team name can remain.",
+        "next": "Season complete. Seventh place secured. No punishment, no championship, plenty to say anyway.",
+        "rank": 7,
+        "teamName": "The Trade Federation 🏆🏆"
+      },
+      {
+        "managerId": "MGR-004",
+        "manager": "Rhea",
+        "headline": "The Wine Is Still Better Than the Finish.",
+        "body": "Rhea scored 105.90 and lost to Mike by 7.34, finishing eighth.\n\nAfter back-to-back weekly high scores, the offense finally produced a result that matched the room it was playing in. She had already escaped the Sacko path, so the punishment tripod was somebody else’s problem.\n\nThere is no trophy coming. There is also no obligation to perform a dance for twelve idiots with smartphones. At least her first year in the league wasn't a complete disaster.\n\nThe wine glass is doing considerably better than the season’s final placement.",
+        "next": "Season complete. Eighth place. Free to watch both finals with a drink and absolutely no personal consequences.",
+        "rank": 8,
+        "teamName": "Catalina Wine Mixer"
+      },
+      {
+        "managerId": "MGR-007",
+        "manager": "Ely",
+        "headline": "A Five-Point Win. A Fifty-Point Celebration.",
+        "body": "Ely beat Craig 89.42–84.20 and escaped the Sacko final by 5.22.\n\nJudging by the arcade knockout celebration, you would think he had unplugged Craig’s controller, swept him in three rounds, and retired his franchise.\n\n5.22.\n\n“BACK TO THE SACKO!” is tremendous energy from a man who was one ordinary scoring play away from standing on the other side of that door.\n\nThe defending champion will not repeat. He will, however, avoid rehearsing in front of a phone. At this point, that qualifies as a successful title defense of his dignity.",
+        "next": "DJ in the ninth-place game. Both are safely out of the Sacko final; roster additions and drops are now locked.",
+        "rank": 9,
+        "teamName": "Bi-Polar Boyz"
+      },
+      {
+        "managerId": "MGR-011",
+        "manager": "DJ",
+        "headline": "The Mask Is Finally Hiding a Smile.",
+        "body": "DJ beat Henry 110.88–89.44, won by 21.44, and escaped the Sacko final.\n\nLast week, almost perfect lineup management still got him sent toward the punishment. This week, the scoreboard finally allowed him to leave.\n\nThe pink hat survived. The mask survived. The possibility of DJ becoming the league’s involuntary dance account did not.\n\nHe can now point at the tripod instead of standing in front of it. That is a meaningful improvement in postseason positioning.",
+        "next": "Ely for ninth place. No roster pickups or drops; lineup decisions and shit talk remain available.",
+        "rank": 10,
+        "teamName": "Free R Kelly"
+      },
+      {
+        "managerId": "MGR-003",
+        "manager": "Henry",
+        "headline": "The Bye Was a Head Start Toward the Wrong Final.",
+        "body": "Henry’s first played postseason matchup ended in a 110.88–89.44 loss to DJ.\n\nOne game. One loss. Sacko finalist.\n\nThe eleventh-place finish gave him a first-round bye, and the semifinal provided an express connection to the punishment game. Very efficient travel. Horrific destination.\n\nThe Eagles mascot can flap all he wants. That tripod is not taking off.\n\nCraig is the only thing standing between Henry and a season-ending video that the group chat will absolutely refuse to forget.",
+        "next": "Sacko final against Craig. Win the matchup and escape. Lose it and learn the dance.",
+        "rank": 11,
+        "teamName": "The Hurts Locker"
+      },
+      {
+        "managerId": "MGR-012",
+        "manager": "Craig",
+        "headline": "Your Next Opponent Is Henry. Your Next App Might Be TikTok.",
+        "body": "Craig lost 89.42–84.20 to Ely and reached the Sacko final.\n\nHe was only 5.22 points from escaping, which is close enough to spend the entire offseason locating individual plays to be furious about.\n\nEly has already celebrated it like an arcade fatality. Craig now gets one final opportunity to make that celebration somebody else’s lasting problem.\n\nBeat Henry, and the tripod belongs to an Eagles mascot. Lose, and “Run CMC” becomes a dance account with a deeply hostile audience.",
+        "next": "Sacko final against Henry. Higher score escapes. Lower score dances.",
+        "rank": 12,
+        "teamName": "Run CMC"
+      }
+    ],
+    "footer": "Week 17: Blank and Aniwar play for the championship. Craig and Henry play to avoid the punishment.\n\nOnly those four teams can still add or drop players. Placement-game managers can adjust their lineups, but their rosters are locked.\n\nFirst and second receive the league awards. Everybody else receives whatever the group chat decides to do with this information."
   }
 };

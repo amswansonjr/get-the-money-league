@@ -14,6 +14,7 @@ async function loadRecaps() {
         ids.add(g.managerA);ids.add(g.managerB);
       }
       if(r.artwork!==null&&(r.artwork!==`recap-week-${String(r.week).padStart(2,'0')}-${r.season}.png`||typeof r.artworkAlt!=='string'))throw new Error('Invalid artwork path');
+      if(r.previewArtwork!==undefined&&(!/^recap-week-\d{2}-\d{4}-preview\.png$/.test(r.previewArtwork)||typeof r.previewArtworkAlt!=='string'))throw new Error('Invalid preview artwork');
       if(r.artworkNotes!==undefined&&(!Array.isArray(r.artworkNotes)||!r.artworkNotes.every(note=>typeof note==='string')))throw new Error('Invalid artwork notes');
     }
     const recaps=[...data.recaps].sort((a,b)=>b.season-a.season||b.week-a.week),select=get('recap-week'),yearSelect=get('recap-year');
@@ -67,11 +68,12 @@ async function loadRecaps() {
         const article=document.createElement('article'),heading=document.createElement('h3'),list=document.createElement('ul');
         heading.textContent=dispatch.headline;article.appendChild(heading);
         if(dispatch.tagline){const tagline=document.createElement('p'),strong=document.createElement('strong');strong.textContent=dispatch.tagline;tagline.appendChild(strong);article.appendChild(tagline)}
-        if(dispatch.body){const paragraph=document.createElement('p');paragraph.textContent=dispatch.body;article.appendChild(paragraph)}
+        if(dispatch.body){for(const part of dispatch.body.split(/\n\s*\n/)){const paragraph=document.createElement('p');paragraph.textContent=part;article.appendChild(paragraph)}}
         for(const line of dispatch.lines){const item=document.createElement('li');item.textContent=line;list.appendChild(item)}
         article.appendChild(list);dispatches.appendChild(article);
       }
       get('weekly-banter').replaceChildren(dispatches);
+      if(editorial?.footer){const p=document.createElement('p');p.textContent=editorial.footer;p.style.whiteSpace='pre-line';get('weekly-banter').appendChild(p)}
       const reported=sleeperWeeklyAwards[`${r.season}-${r.week}`];
       const calculated=recapAwards(r).filter(a=>['Highest Scorer 😎','Lowest Scorer 💩'].includes(a.title));
       const marginAward=(title,g)=>({title,points:Math.abs(g.scoreA-g.scoreB),ids:[g.winner],description:'Point winning margin from the saved scoreboard.'});
@@ -88,6 +90,8 @@ async function loadRecaps() {
       tableRows('recap-standings',recapOrder(r.standings).map(t=>[{text:t.rank},{text:rankMovement(t,priorTeams.find(p=>p.managerId===t.managerId))},{text:t.manager,href:`./managers.html?manager=${t.managerId}`},{text:`${t.wins}–${t.losses}–${t.ties}`},{text:rankedPoints(r.standings,t,'pointsFor')},{text:rankedPoints(r.standings,t,'pointsAgainst')}]));
       if(r.season===2026){const ordered=recapOrder(r.standings);[...get('recap-standings').rows].forEach((row,i)=>appendPostseasonBadges(row.cells[2],r.standings,ordered[i],r.regularThroughWeek||Math.min(r.week,14)));showPostseasonLegend(get('recap-standings').closest('.scroll'),'recap-postseason-legend');}
       renderTransactionLedger(get('transaction-ledger'),transactions[`${r.season}-${r.week}`]);
+      document.getElementById('finals-preview-art')?.remove();
+      if(r.previewArtwork){const section=document.createElement('section');section.id='finals-preview-art';const heading=document.createElement('h2');heading.textContent=r.previewArtworkTitle||'Finals Preview';const link=document.createElement('a'),img=document.createElement('img');link.href='./'+r.previewArtwork;img.src=link.href;img.alt=r.previewArtworkAlt;img.loading='lazy';img.style.cssText='max-width:600px;width:100%;height:auto';link.appendChild(img);section.append(heading,link);get('art-figure').parentElement.appendChild(section)}
       get('art-figure').hidden=!r.artwork;get('art-unavailable').hidden=Boolean(r.artwork);
       get('art-unavailable').textContent=r.season===2026&&r.week<7?'Illustrated editions began with Week 7 of 2026. Written results are available for this week.':'No illustrated cover is attached to this archived week. Written results are available.';
       const notes=document.createDocumentFragment();

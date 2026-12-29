@@ -2343,6 +2343,26 @@ const sleeperWeeklyAwards = {
       "efficiencyPercent": 63.55866355866356
     },
     {
+      "title": "Overachiever 🤓",
+      "managerId": "MGR-005",
+      "points": 119.34,
+      "description": "+23.54% versus 96.60 projected points.",
+      "group": "team",
+      "source": "calculated_projection",
+      "projectedPoints": 96.6,
+      "projectionChangePercent": 23.540372670807454
+    },
+    {
+      "title": "Below Expectation 💀",
+      "managerId": "MGR-010",
+      "points": 64.9,
+      "description": "-47.28% versus 123.11 projected points.",
+      "group": "team",
+      "source": "calculated_projection",
+      "projectedPoints": 123.11,
+      "projectionChangePercent": -47.28291771586386
+    },
+    {
       "title": "QB of the Week ⭐",
       "managerId": "MGR-005",
       "points": 32.14,

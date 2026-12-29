@@ -4353,8 +4353,8 @@
         "MGR-004",
         "MGR-008"
       ],
-      "headline": "Week 16: Aniwar Ibrahim leads the scoring",
-      "story": "Aniwar Ibrahim posted the week's high score of 124.44. The closest matchup finished with a 1.10-point margin; the biggest margin was 59.54.",
+      "headline": "Crown Taken. Title Pending.",
+      "story": "Blank takes Ryan’s crown. Aniwar demolishes Bryan. The championship belongs to a first-time winner; Craig and Henry face the TikTok punishment. Fifth through eighth place are settled.",
       "highScore": {
         "managerId": "MGR-006",
         "manager": "Aniwar Ibrahim",
@@ -4615,15 +4615,19 @@
           "rank": 12
         }
       ],
-      "artwork": null,
-      "artworkAlt": null,
+      "artwork": "recap-week-16-2026.png",
+      "artworkAlt": "Week 16 Crown Taken Title Pending: twelve manager caricatures, verified semifinal results and all eight calculated team awards, including Blank +23.54% and Bryan −47.28%.",
       "placementManagerIds": [
         "MGR-009",
         "MGR-001",
         "MGR-004",
         "MGR-008"
       ],
-      "nextMatchups": []
+      "nextMatchups": [],
+      "artworkNotes": [],
+      "previewArtwork": "recap-week-17-2026-preview.png",
+      "previewArtworkAlt": "Week 17 Finals Preview: Blank versus Aniwar on the giant championship television, Craig versus Henry on the tiny Sacko television, eight eliminated managers watching, and verified matchup comparison tables.",
+      "previewArtworkTitle": "Week 17: Two Finals. Very Different Stakes."
     }
   ]
 }

@@ -20,11 +20,14 @@ if awards:html+='<h2>Weekly Awards</h2>'+table(['Award','Manager','Points','Deta
 html+='<h2>The Scoreboard</h2>'+table(['Manager','Score','Opponent','Score'],[[names[g['managerA']],f'{g["scoreA"]:.2f}',names[g['managerB']],f'{g["scoreB"]:.2f}'] for g in recap['games']])
 html+='<h2>'+('Final Regular-Season Standings (Through Week 14)' if recap.get('phase')=='Postseason' else 'Standings Watch')+'</h2>'+table(['Position','Manager','Record','Points For','Points Against'],[[t['rank'],t['manager'],f'{t["wins"]}–{t["losses"]}–{t["ties"]}',f'{t["pointsFor"]:,.2f} ({1+sum(o["pointsFor"]>t["pointsFor"] for o in recap["standings"])})',f'{t["pointsAgainst"]:,.2f} ({1+sum(o["pointsAgainst"]<t["pointsAgainst"] for o in recap["standings"])})'] for t in recap['standings']])
 if recap['artwork']:html+='<h2>Illustrated Edition</h2><p class="subtext">Illustrated Editions began with Week 7 of 2026.</p><figure><a href="./'+escape(art_url)+'"><img style="max-width:600px;width:100%;height:auto" src="./'+escape(art_url)+'" alt="'+escape(recap['artworkAlt'])+'" loading="lazy"></a></figure>'
+if recap.get('previewArtwork'):
+    html+='<h2>'+escape(recap.get('previewArtworkTitle','Finals Preview'))+'</h2><figure><a href="./'+escape(recap['previewArtwork'])+'"><img style="max-width:600px;width:100%;height:auto" src="./'+escape(recap['previewArtwork'])+'" alt="'+escape(recap['previewArtworkAlt'])+'" loading="lazy"></a></figure>'
 if editorial:
     html+='<h2>'+escape(editorial['title'])+'</h2><p class="subtext">'+escape(editorial['subtitle'])+'</p><div class="banter">'
     teams={t['managerId']:t for t in recap['standings']}
     for entry in editorial['entries']:
-        html+=f'<article><h3>{entry["rank"]:02d} · {escape(teams[entry["managerId"]]["team"])}</h3><p><strong>{escape(entry["headline"])}</strong></p><p>{escape(entry["body"])}</p></article>'
+        html+='<article><h3>'+escape(entry.get('teamName',teams[entry['managerId']]['team']))+' — '+escape(names[entry['managerId']])+'</h3><p><strong>'+escape(entry['headline'])+'</strong></p>'+''.join('<p>'+escape(part)+'</p>' for part in entry['body'].split('\n\n'))+'<p><strong>Next:</strong> '+escape(entry.get('next',''))+'</p></article>'
+    if editorial.get('footer'):html+='<p>'+escape(editorial['footer']).replace('\n\n','</p><p>')+'</p>'
     html+='</div>'
 if transactions:
     html+=f'<h2>Transactions</h2><p class="subtext">{transactions["start"]} through {transactions["end"]} · Central time · Saved collection {transactions["collectedAt"]}.</p>'

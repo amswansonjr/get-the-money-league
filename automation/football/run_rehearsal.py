@@ -51,7 +51,7 @@ def prepare(context,workspace,root,fixture=None):
     write(root/'website-publishing.json',{'remote':REPOSITORY})
     editorial=tools/'Website/editorial';editorial.mkdir()
     for p in workspace.iterdir():
-        if p.name in ('recaps.json','recap-editorials.js') or re.fullmatch(r'recap-week-\d{2}-2026\.png',p.name):shutil.copy2(p,editorial/p.name)
+        if p.name in ('recaps.json','recap-editorials.js') or re.fullmatch(r'recap-week-\d{2}-2026(?:-preview)?\.png',p.name):shutil.copy2(p,editorial/p.name)
     sys.path.insert(0,str(tools/'Website'));os.environ['GTM_HEADLESS_PREPARE']='1'
     from weekly_prepare import prepare as prepare_package,js_data
     # Existing tools print private paths and details; retain no stdout in public logs.
